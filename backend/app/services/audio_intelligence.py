@@ -1,5 +1,5 @@
 
-"""Unified audio intelligence pipeline for RagaVerse."""
+"""Unified audio intelligence pipeline for SHAANU."""
 
 import logging
 from typing import Any

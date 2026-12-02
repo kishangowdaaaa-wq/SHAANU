@@ -13,7 +13,7 @@ async def main():
             "Include its arohanam, avarohanam and melakarta number."
         )
 
-        print("\nRAGAVERSE AI RESPONSE:\n")
+        print("\nSHANU AI RESPONSE:\n")
         print(answer)
 
     finally:

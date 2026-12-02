@@ -1,3 +1,5 @@
+
+import LiveSwaraRecorder from "./LiveSwaraRecorder"
 import { useRef, useState } from 'react'
 import {
   Activity,
@@ -104,7 +106,7 @@ function AudioIntelligence() {
     formData.append('tonic_frequency', tonic)
 
     try {
-      const token = sessionStorage.getItem('ragaverse_token')
+      const token = sessionStorage.getItem('shanu_token')
       if (!token) throw new Error('Please log in to analyze audio.')
 
       const response = await fetch(`${API_BASE_URL}${API_PREFIX}/audio/analyze`, {
@@ -153,6 +155,12 @@ function AudioIntelligence() {
           </div>
         </div>
       </section>
+
+      {/* Live microphone recording and Carnatic swara/raga analysis */}
+        <div className="mb-5">
+            <LiveSwaraRecorder />
+
+        </div>
 
       <section className="rv-card overflow-hidden p-5 sm:p-7">
         <div className="flex flex-wrap items-start justify-between gap-4">
@@ -254,6 +262,8 @@ function AudioIntelligence() {
             {loading ? 'Analyzing recording…' : 'Analyze recording'}
           </button>
         </div>
+
+
 
         {loading && (
           <div className="mt-6 rounded-xl border border-[#e8dccb] bg-[#fcf8f2] p-4">

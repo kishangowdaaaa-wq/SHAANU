@@ -1,5 +1,5 @@
 
-"""Local Ollama embedding generation service for RagaVerse."""
+"""Local Ollama embedding generation service for SHAANU."""
 
 import logging
 

@@ -1,4 +1,4 @@
-
+﻿
 
 import { useEffect, useRef, useState } from "react"
 import {
@@ -248,7 +248,7 @@ export default function LiveSwaraRecorder() {
 
           const file = new File(
             [wavBlob],
-            "ragaverse-live-recording.wav",
+            "shanu-live-recording.wav",
             { type: "audio/wav" }
           )
 
@@ -312,7 +312,7 @@ export default function LiveSwaraRecorder() {
       return
     }
 
-    const token = sessionStorage.getItem("ragaverse_token")
+    const token = sessionStorage.getItem("shanu_token")
 
     if (!token) {
       setError("Please log in before analyzing your recording.")
@@ -379,7 +379,7 @@ export default function LiveSwaraRecorder() {
               </h2>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-[#81746f]">
                 Would you like to record your singing or instrument live?
-                RagaVerse can analyze the recording to identify swaras and
+                SHAANU can analyze the recording to identify swaras and
                 suggest possible ragas.
               </p>
             </div>
@@ -416,12 +416,12 @@ export default function LiveSwaraRecorder() {
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-[#81746f]">
                     If you agree, your browser will ask for microphone access.
-                    Recording starts only after you choose “Yes, start
-                    recording”. You can stop at any time. Your recording is
-                    then sent to RagaVerse for swara and raga analysis.
+                    Recording starts only after you choose â€œYes, start
+                    recordingâ€. You can stop at any time. Your recording is
+                    then sent to SHAANU for swara and raga analysis.
                   </p>
                   <p className="mt-2 text-xs leading-5 text-[#9a887d]">
-                    Choosing “Not now” will close this prompt without
+                    Choosing â€œNot nowâ€ will close this prompt without
                     activating your microphone.
                   </p>
                 </div>
@@ -464,7 +464,7 @@ export default function LiveSwaraRecorder() {
           </div>
 
           <div>
-            <p className="rv-eyebrow">Listen · Sing · Discover</p>
+            <p className="rv-eyebrow">Listen Â· Sing Â· Discover</p>
             <h2 className="rv-display mt-1 text-2xl text-[#39232a]">
               Live Swara Recorder
             </h2>
@@ -473,7 +473,7 @@ export default function LiveSwaraRecorder() {
 
         <p className="mt-3 max-w-2xl text-sm leading-6 text-[#81746f]">
           Record your singing or instrument directly through your microphone.
-          RagaVerse will identify the swaras and suggest possible ragas.
+          SHAANU will identify the swaras and suggest possible ragas.
         </p>
       </div>
 
@@ -551,7 +551,7 @@ export default function LiveSwaraRecorder() {
 
             {recordedFile && !processing && (
               <p className="mt-5 text-xs text-[#81746f]">
-                Recording ready ·{" "}
+                Recording ready Â·{" "}
                 {(recordedFile.size / (1024 * 1024)).toFixed(2)} MB
               </p>
             )}
@@ -592,10 +592,10 @@ export default function LiveSwaraRecorder() {
               </div>
 
               <ul className="mt-3 space-y-2 text-xs leading-5 text-[#81746f]">
-                <li>• Sing or play clearly near your microphone.</li>
-                <li>• Avoid loud background music.</li>
-                <li>• Record up to five minutes.</li>
-                <li>• Stop to prepare the analysis.</li>
+                <li>â€¢ Sing or play clearly near your microphone.</li>
+                <li>â€¢ Avoid loud background music.</li>
+                <li>â€¢ Record up to five minutes.</li>
+                <li>â€¢ Stop to prepare the analysis.</li>
               </ul>
             </div>
 
@@ -644,7 +644,7 @@ export default function LiveSwaraRecorder() {
               <div className="rounded-xl border border-[#eee5da] bg-[#faf7f1] p-4">
                 <Activity className="mb-3 text-[#986e45]" size={19} />
                 <p className="text-2xl font-semibold text-[#39232a]">
-                  {analysis.pitch.average_frequency ?? "—"} Hz
+                  {analysis.pitch.average_frequency ?? "â€”"} Hz
                 </p>
                 <p className="mt-1 text-xs text-[#91837b]">
                   Average detected pitch

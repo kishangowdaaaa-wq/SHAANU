@@ -1,5 +1,5 @@
 
-"""Structured learning paths for the RagaVerse Carnatic music academy."""
+"""Structured learning paths for the SHAANU Carnatic music academy."""
 
 LEARNING_MODULES = [
     {

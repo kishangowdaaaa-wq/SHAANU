@@ -1,5 +1,5 @@
 
-"""Intent detection for the RagaVerse Carnatic music assistant."""
+"""Intent detection for the SHAANU Carnatic music assistant."""
 
 import re
 
@@ -109,7 +109,7 @@ INTENT_INSTRUCTIONS = {
     ),
     "out_of_scope": (
         "The question appears unrelated to Carnatic music. Politely "
-        "explain that RagaVerse specializes in Carnatic music and "
+        "explain that SHAANU specializes in Carnatic music and "
         "invite the user to ask a related question. Do not invent "
         "an answer outside the assistant's intended domain."
     ),

@@ -1,8 +1,8 @@
-# RagaVerse
+# SHANU
 
 ### Your Intelligent Carnatic Music Companion
 
-RagaVerse is a multimodal AI-powered platform
+SHANU is a multimodal AI-powered platform
 designed for Carnatic musicians, students,
 teachers, composers and music researchers.
 
@@ -21,7 +21,7 @@ teachers, composers and music researchers.
 
 ## Core Features
 
-1. RagaVerse AI Assistant
+1. SHANU AI Assistant
 2. Intelligent Raga Identification
 3. AI Vocal Coach
 4. AI Composition Assistant

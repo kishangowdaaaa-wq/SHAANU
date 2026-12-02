@@ -1,5 +1,5 @@
 
-"""Audio intelligence API endpoints for RagaVerse."""
+"""Audio intelligence API endpoints for SHAANU."""
 
 from fastapi import (
     APIRouter,

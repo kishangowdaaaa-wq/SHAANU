@@ -1,5 +1,5 @@
 
-"""Hybrid semantic and keyword search for RagaVerse."""
+"""Hybrid semantic and keyword search for SHAANU."""
 
 import logging
 import re

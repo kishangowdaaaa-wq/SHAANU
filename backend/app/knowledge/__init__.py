@@ -1,5 +1,5 @@
 
-"""Unified Carnatic music knowledge base for RagaVerse."""
+"""Unified Carnatic music knowledge base for SHAANU."""
 
 from app.knowledge.catalog import (
     ALL_RAGAS,

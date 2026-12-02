@@ -75,14 +75,14 @@ def test_llm_service_includes_system_instructions():
     asyncio.run(
         service.generate_response(
             "Explain Kalyani.",
-            instructions="You are RagaVerse.",
+            instructions="You are SHANU.",
         )
     )
 
     messages = service.client.request_json["messages"]
 
     assert messages[0]["role"] == "system"
-    assert messages[0]["content"] == "You are RagaVerse."
+    assert messages[0]["content"] == "You are SHANU."
 
     assert messages[1]["role"] == "user"
 

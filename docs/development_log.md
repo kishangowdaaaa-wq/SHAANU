@@ -1,4 +1,4 @@
-# RagaVerse Development Log
+# SHANU Development Log
 
 ## Phase 1 - Foundation
 

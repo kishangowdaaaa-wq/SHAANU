@@ -1,5 +1,5 @@
 
-"""Fundamental frequency detection for RagaVerse."""
+"""Fundamental frequency detection for SHAANU."""
 
 from typing import Any
 

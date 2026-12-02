@@ -1,5 +1,5 @@
 
-"""Local Ollama LLM service for the RagaVerse Carnatic music assistant."""
+"""Local Ollama LLM service for the SHAANU Carnatic music assistant."""
 
 import logging
 from typing import Any

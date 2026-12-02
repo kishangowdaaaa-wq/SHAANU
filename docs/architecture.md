@@ -1,4 +1,4 @@
-# RagaVerse - System Architecture
+# SHANU - System Architecture
 
 ## 1. Frontend
 

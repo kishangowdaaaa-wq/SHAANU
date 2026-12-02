@@ -1,5 +1,5 @@
 
-"""Audio loading and preprocessing services for RagaVerse."""
+"""Audio loading and preprocessing services for SHAANU."""
 
 from io import BytesIO
 from pathlib import Path

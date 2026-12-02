@@ -1,5 +1,5 @@
 
-"""Pydantic schemas for RagaVerse learning modules."""
+"""Pydantic schemas for SHAANU learning modules."""
 
 from pydantic import BaseModel, ConfigDict, Field
 

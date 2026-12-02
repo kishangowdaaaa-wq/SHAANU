@@ -120,7 +120,21 @@ function App() {
   const [profileMessage, setProfileMessage] = useState('')
   const [profileError, setProfileError] = useState('')
 
-  const token = sessionStorage.getItem('ragaverse_token')
+  const [token, setToken] = useState<string | null>(
+    () => sessionStorage.getItem('shanu_token')
+  )
+
+  useEffect(() => {
+    const syncToken = () => {
+      setToken(sessionStorage.getItem('shanu_token'))
+    }
+
+    window.addEventListener('shanu-auth-changed', syncToken)
+
+    return () => {
+      window.removeEventListener('shanu-auth-changed', syncToken)
+    }
+  }, [])
 
   useEffect(() => {
     const apiUrl = import.meta.env.VITE_API_BASE_URL
@@ -266,7 +280,7 @@ function App() {
         <button onClick={() => openPage('Home')} className="flex items-center gap-2">
           <Music2 size={25} className="text-[#641F32]" />
           <span className="rv-display text-2xl font-bold text-[#641F32]">
-            RagaVerse
+            SHAANU
           </span>
         </button>
         <button
@@ -293,10 +307,10 @@ function App() {
             </div>
             <div>
               <p className="rv-display text-[27px] font-bold leading-none text-[#FFF7E9]">
-                RagaVerse
+                SHAANU
               </p>
               <p className="mt-1 text-[9px] uppercase tracking-[0.24em] text-[#E3C58C]">
-                The art of Carnatic music
+                Shaaradamba Naada University
               </p>
             </div>
           </button>
@@ -373,7 +387,7 @@ function App() {
           </div>
 
           <p className="mt-5 text-center text-[10px] text-[#D8BFC2]">
-            RagaVerse · Version 0.1
+            SHAANU · Version 0.1
           </p>
         </aside>
 
@@ -489,7 +503,7 @@ function App() {
                     Musician Profile
                   </h1>
                   <p className="mt-3 text-sm leading-6 text-[#81786E]">
-                    Tell RagaVerse about your musical journey so your learning experience
+                    Tell SHAANU about your musical journey so your learning experience
                     can reflect your interests and goals.
                   </p>
                 </div>
@@ -504,7 +518,7 @@ function App() {
                       Sign in to view your profile
                     </h2>
                     <p className="mt-2 text-sm text-[#81786E]">
-                      Your profile is linked to your RagaVerse account.
+                      Your profile is linked to your SHAANU account.
                     </p>
                   </div>
                 ) : (
@@ -660,7 +674,7 @@ function App() {
                     Settings
                   </h1>
                   <p className="mt-3 text-sm leading-6 text-[#81786E]">
-                    Your RagaVerse account and application information.
+                    Your SHAANU account and application information.
                   </p>
                 </div>
 
@@ -713,7 +727,7 @@ function App() {
                         <p className="mt-2 text-sm leading-6 text-[#81786E]">
                           Your account uses secure token-based authentication.
                           Password changes and multi-factor authentication are not
-                          currently available in this version of RagaVerse.
+                          currently available in this version of SHAANU.
                         </p>
                       </div>
                     </div>
@@ -729,7 +743,7 @@ function App() {
                           Application
                         </h2>
                         <p className="mt-2 text-sm text-[#81786E]">
-                          RagaVerse · Version 0.1.0
+                          SHAANU · Version 0.1.0
                         </p>
                         <p className="mt-2 text-sm leading-6 text-[#81786E]">
                           Personal preferences and notification controls will be
@@ -763,7 +777,7 @@ function App() {
                   <div>
                     <p className="rv-eyebrow">Your musical journey</p>
                     <h1 className="rv-display mt-2 text-4xl font-bold text-[#451523] sm:text-5xl">
-                      Discover the RagaVerse.
+                      Discover Carnatic music, your way.
                     </h1>
                     <p className="mt-3 max-w-xl text-sm leading-6 text-[#81786E]">
                       A space to explore the depth of Carnatic music, learn its
@@ -903,7 +917,7 @@ function App() {
                     </div>
                     <p className="text-sm leading-6 text-[#81786E]">
                       Add your musical background, favourite ragas and learning
-                      goals to your RagaVerse profile.
+                      goals to your SHAANU profile.
                     </p>
                     <button
                       onClick={() => openPage('Profile')}
@@ -915,7 +929,7 @@ function App() {
                 </section>
 
                 <section className="relative mt-5 overflow-hidden rounded-[20px] border border-[#E9DFD0] bg-[#F0E7D9] px-7 py-8 sm:px-10">
-                  <p className="rv-display text-5xl leading-none text-[#B58A45]">“</p>
+                  <p className="rv-display text-5xl leading-none text-[#B58A45]">â€œ</p>
                   <blockquote className="rv-display relative z-[1] max-w-3xl text-xl italic leading-9 text-[#641F32] sm:text-2xl">
                     Music is not merely heard; it is experienced, understood and
                     carried within.
@@ -926,7 +940,7 @@ function App() {
                 </section>
 
                 <footer className="mt-9 flex flex-wrap items-center justify-between gap-3 border-t border-[#E9DFD0] py-5 text-[10px] text-[#968A7D]">
-                  <span>RagaVerse · Explore. Learn. Practice. Evolve.</span>
+                  <span>SHAANU · Explore. Learn. Practice. Evolve.</span>
                   <span>Rooted in the heritage of Carnatic music.</span>
                 </footer>
               </>

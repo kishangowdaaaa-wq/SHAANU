@@ -18,7 +18,7 @@ def test_user_registration():
     response = client.post(
         "/api/v1/users/register",
         json={
-            "full_name": "RagaVerse Tester",
+            "full_name": "SHANU Tester",
             "email": email,
             "password": "SecurePass123!",
         },
@@ -28,7 +28,7 @@ def test_user_registration():
 
     data = response.json()
 
-    assert data["full_name"] == "RagaVerse Tester"
+    assert data["full_name"] == "SHANU Tester"
     assert data["email"] == email
     assert data["is_active"] is True
 

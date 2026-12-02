@@ -52,7 +52,7 @@ function PracticePlanner() {
   const [error, setError] = useState('')
   const [message, setMessage] = useState('')
 
-  const token = sessionStorage.getItem('ragaverse_token')
+  const token = sessionStorage.getItem('shanu_token')
 
   const loadSessions = useCallback(async () => {
     if (!token) {

@@ -15,7 +15,7 @@ router = APIRouter()
 )
 async def health_check() -> HealthResponse:
     """
-    Check whether the RagaVerse API is running.
+    Check whether the SHAANU API is running.
     """
 
     settings = get_settings()

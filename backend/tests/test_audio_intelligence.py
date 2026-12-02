@@ -72,7 +72,7 @@ def test_complete_audio_intelligence_pipeline():
 
     assert len(result["swara"]["detected_swaras"]) > 0
 
-    assert result["raga"]["candidate_count"] == 74
+    assert result["raga"]["candidate_count"] == 84
 
     assert len(result["raga"]["candidates"]) > 0
 

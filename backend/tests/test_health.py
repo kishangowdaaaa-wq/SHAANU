@@ -11,7 +11,7 @@ def test_root_endpoint():
     assert response.status_code == 200
 
     data = response.json()
-    assert data["message"] == "Welcome to RagaVerse!"
+    assert data["message"] == "Welcome to SHAANU!"
     assert data["status"] == "running"
 
 
@@ -22,7 +22,7 @@ def test_health_endpoint():
 
     data = response.json()
     assert data["status"] == "ok"
-    assert data["app_name"] == "RagaVerse"
+    assert data["app_name"] == "SHANU"
     assert data["version"] == "0.1.0"
 
 

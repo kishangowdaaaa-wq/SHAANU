@@ -62,7 +62,7 @@ INTENT_INSTRUCTIONS = {
         "relevant terminology and examples."
     ),
     "out_of_scope": (
-        "Politely explain that RagaVerse primarily specializes "
+        "Politely explain that SHAANU primarily specializes "
         "in Carnatic music and redirect the conversation when appropriate."
     ),
 }
@@ -155,7 +155,7 @@ def get_conversation(
     "/{conversation_id}/messages",
     response_model=ChatResponse,
     tags=["Conversations"],
-    summary="Send a message to the RagaVerse AI assistant",
+    summary="Send a message to the SHAANU AI assistant",
 )
 async def send_message(
     conversation_id: int,
@@ -302,7 +302,7 @@ async def send_message(
         import logging
 
         logging.getLogger(__name__).exception(
-            "RagaVerse AI generation failed."
+            "SHAANU AI generation failed."
         )
 
         raise HTTPException(

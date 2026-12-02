@@ -66,7 +66,7 @@ app.include_router(
 @app.get("/", tags=["System"])
 async def root() -> dict[str, str]:
     return {
-        "message": "Welcome to RagaVerse!",
+        "message": "Welcome to SHAANU!",
         "description": (
             "Your Intelligent Carnatic Music Companion."
         ),

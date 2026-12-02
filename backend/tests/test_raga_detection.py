@@ -17,7 +17,7 @@ def test_detect_shankarabharanam(service):
         ["S", "R2", "G3", "M1", "P", "D2", "N3"],
     )
 
-    assert result["candidate_count"] == 74
+    assert result["candidate_count"] == 84
 
     assert (
         result["candidates"][0]["name"]

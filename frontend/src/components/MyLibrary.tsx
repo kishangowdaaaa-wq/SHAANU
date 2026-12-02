@@ -44,7 +44,7 @@ function MyLibrary() {
   const [error, setError] = useState('')
   const [message, setMessage] = useState('')
 
-  const token = sessionStorage.getItem('ragaverse_token')
+  const token = sessionStorage.getItem('shanu_token')
 
   const loadItems = useCallback(async () => {
     if (!token) {

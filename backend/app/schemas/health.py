@@ -14,7 +14,7 @@ class HealthResponse(BaseModel):
         json_schema_extra={
             "example": {
                 "status": "ok",
-                "app_name": "RagaVerse",
+                "app_name": "SHAANU",
                 "version": "0.1.0",
             }
         }

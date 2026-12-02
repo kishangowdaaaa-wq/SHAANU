@@ -1,5 +1,5 @@
 
-"""API endpoints for RagaVerse Carnatic music learning modules."""
+"""API endpoints for SHAANU Carnatic music learning modules."""
 
 from fastapi import APIRouter, HTTPException, Query
 

@@ -4,7 +4,7 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: ragaverse-backend
+    container_name: shanu-backend
     ports:
       - "8765:8000"
     env_file:
@@ -24,7 +24,7 @@ services:
       dockerfile: Dockerfile
       args:
         VITE_API_BASE_URL: http://localhost:8765
-    container_name: ragaverse-frontend
+    container_name: shanu-frontend
     ports:
       - "80:80"
     depends_on:

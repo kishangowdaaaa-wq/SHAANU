@@ -12,7 +12,7 @@ class RagaDetectionError(Exception):
 
 
 class RagaDetectionService:
-    """Compare detected swaras against the RagaVerse raga catalogue."""
+    """Compare detected swaras against the SHAANU raga catalogue."""
 
     SWARA_PATTERN = re.compile(
         r"^(S|R[123]|G[123]|M[12]|P|D[123]|N[123])$"

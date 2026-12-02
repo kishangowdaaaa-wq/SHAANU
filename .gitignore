@@ -45,6 +45,11 @@ models/*.safetensors
 *.db
 *.sqlite3
 
+# Database backups
+backups/
+*.dump
+*.backup
+
 # Secrets and credentials
 secrets/
 credentials.json
