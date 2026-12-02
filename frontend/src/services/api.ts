@@ -22,10 +22,7 @@ async function request<T>(
 
   const response = await fetch(
     `${API_BASE_URL}${API_PREFIX}${path}`,
-    {
-      ...options,
-      headers,
-    }
+    { ...options, headers }
   )
 
   if (!response.ok) {
@@ -47,7 +44,6 @@ async function request<T>(
 
   return response.json() as Promise<T>
 }
-
 
 // Authentication
 
@@ -81,7 +77,6 @@ export async function registerUser(
 
 export async function login(email: string, password: string) {
   const form = new URLSearchParams()
-
   form.set("username", email)
   form.set("password", password)
 
@@ -91,6 +86,52 @@ export async function login(email: string, password: string) {
   })
 }
 
+export async function getCurrentUser(token: string) {
+  return request<User>("/auth/me", {}, token)
+}
+
+// Musician Profile
+
+export interface UserProfile {
+  user_id: number
+  experience_level: "beginner" | "intermediate" | "advanced"
+  musical_background: string | null
+  primary_instrument: string | null
+  years_of_experience: number | null
+  preferred_learning_level: "beginner" | "intermediate" | "advanced"
+  favorite_ragas: string[]
+  musical_goals: string[]
+  created_at: string
+  updated_at: string
+}
+
+export interface UserProfileUpdate {
+  experience_level: "beginner" | "intermediate" | "advanced"
+  musical_background: string | null
+  primary_instrument: string | null
+  years_of_experience: number | null
+  preferred_learning_level: "beginner" | "intermediate" | "advanced"
+  favorite_ragas: string[]
+  musical_goals: string[]
+}
+
+export async function getUserProfile(token: string) {
+  return request<UserProfile>("/users/me/profile", {}, token)
+}
+
+export async function updateUserProfile(
+  token: string,
+  profile: UserProfileUpdate
+) {
+  return request<UserProfile>(
+    "/users/me/profile",
+    {
+      method: "PUT",
+      body: JSON.stringify(profile),
+    },
+    token
+  )
+}
 
 // Conversations
 
@@ -167,13 +208,10 @@ export async function deleteConversation(
 ) {
   return request<void>(
     `/conversations/${id}`,
-    {
-      method: "DELETE",
-    },
+    { method: "DELETE" },
     token
   )
 }
-
 
 // Raga Explorer
 
@@ -187,6 +225,31 @@ export interface Raga {
   notes: string
   chakra?: string
   source?: string
+
+  parent_melakarta_number?: number | null
+  parent_melakarta_numbers?: number[]
+  alternate_parent_melakarta_numbers?: number[]
+  classification_status?: string
+}
+
+export interface SwaraMatchResponse {
+  exact_count: number
+  possible_count: number
+  exact_matches: Raga[]
+  possible_matches: Raga[]
+}
+
+export async function matchRagasBySwara(
+  arohanam: string[],
+  avarohanam: string[],
+) {
+  return request<SwaraMatchResponse>("/ragas/match", {
+    method: "POST",
+    body: JSON.stringify({
+      arohanam,
+      avarohanam,
+    }),
+  })
 }
 
 export interface RagaSearchResponse {
@@ -213,12 +276,17 @@ export async function searchRagas(
   )
 }
 
+export async function getJanyaRagas(melakartaNumber: number) {
+  return request<RagaSearchResponse>(
+    `/ragas/melakarta/${melakartaNumber}/janyas`
+  )
+}
+
 export async function getRaga(name: string) {
   return request<Raga>(
     `/ragas/${encodeURIComponent(name)}`
   )
 }
-
 
 // Music Learning
 
@@ -268,4 +336,157 @@ export async function getLearningModule(moduleId: string) {
   return request<LearningModule>(
     `/learning/${encodeURIComponent(moduleId)}`
   )
+}
+// Practice Planner
+
+export interface PracticeSession {
+  id: number
+  user_id: number
+  title: string
+  practice_date: string
+  start_time: string | null
+  duration_minutes: number
+  focus_area: string
+  raga: string | null
+  notes: string | null
+  completed: boolean
+  created_at: string
+  updated_at: string
+}
+
+export interface PracticeSessionCreate {
+  title: string
+  practice_date: string
+  start_time?: string | null
+  duration_minutes: number
+  focus_area: string
+  raga?: string | null
+  notes?: string | null
+}
+
+export type PracticeSessionUpdate = Partial<PracticeSessionCreate> & {
+  completed?: boolean
+}
+
+export async function getPracticeSessions(token: string) {
+  return request<PracticeSession[]>('/practice/', {}, token)
+}
+
+export async function createPracticeSession(
+  token: string,
+  session: PracticeSessionCreate,
+) {
+  return request<PracticeSession>(
+    '/practice/',
+    {
+      method: 'POST',
+      body: JSON.stringify(session),
+    },
+    token,
+  )
+}
+
+export async function updatePracticeSession(
+  token: string,
+  id: number,
+  session: PracticeSessionUpdate,
+) {
+  return request<PracticeSession>(
+    `/practice/${id}`,
+    {
+      method: 'PUT',
+      body: JSON.stringify(session),
+    },
+    token,
+  )
+}
+
+export async function completePracticeSession(token: string, id: number) {
+  return request<PracticeSession>(
+    `/practice/${id}/complete`,
+    { method: 'PATCH' },
+    token,
+  )
+}
+
+export async function deletePracticeSession(token: string, id: number) {
+  return request<void>(`/practice/${id}`, { method: 'DELETE' }, token)
+}
+
+// My Library
+
+export interface LibraryItem {
+  id: number
+  user_id: number
+  item_type: string
+  title: string
+  raga: string | null
+  artist: string | null
+  resource_url: string | null
+  notes: string | null
+  created_at: string
+  updated_at: string
+}
+
+export interface LibraryItemCreate {
+  item_type: string
+  title: string
+  raga?: string | null
+  artist?: string | null
+  resource_url?: string | null
+  notes?: string | null
+}
+
+export type LibraryItemUpdate = Partial<LibraryItemCreate>
+
+export async function getLibraryItems(
+  token: string,
+  itemType?: string,
+  search?: string,
+) {
+  const params = new URLSearchParams()
+
+  if (itemType) params.set('item_type', itemType)
+  if (search?.trim()) params.set('search', search.trim())
+
+  const query = params.toString()
+
+  return request<LibraryItem[]>(
+    `/library/${query ? `?${query}` : ''}`,
+    {},
+    token,
+  )
+}
+
+export async function createLibraryItem(
+  token: string,
+  item: LibraryItemCreate,
+) {
+  return request<LibraryItem>(
+    '/library/',
+    {
+      method: 'POST',
+      body: JSON.stringify(item),
+    },
+    token,
+  )
+}
+
+export async function updateLibraryItem(
+  token: string,
+  id: number,
+  item: LibraryItemUpdate,
+) {
+  return request<LibraryItem>(
+    `/library/${id}`,
+    {
+      method: 'PUT',
+      body: JSON.stringify(item),
+    },
+    token,
+  )
+}
+
+export async function deleteLibraryItem(token: string, id: number) {
+  return request<void>(`/library/${id}`, { method: 'DELETE' }, token)
 }

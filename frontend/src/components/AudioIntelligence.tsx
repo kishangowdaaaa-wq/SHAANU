@@ -1,13 +1,15 @@
-
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import {
-  AudioLines,
-  Upload,
-  Music2,
   Activity,
-  Sparkles,
-  LoaderCircle,
   AlertCircle,
+  AudioLines,
+  CheckCircle2,
+  Clock3,
+  FileAudio,
+  Music2,
+  Sparkles,
+  Upload,
+  X,
 } from 'lucide-react'
 
 const API_BASE_URL = (
@@ -15,6 +17,7 @@ const API_BASE_URL = (
 ).replace(/\/$/, '')
 
 const API_PREFIX = '/api/v1'
+const MAX_FILE_SIZE = 20 * 1024 * 1024
 
 type AudioAnalysis = {
   audio: {
@@ -51,11 +54,34 @@ type AudioAnalysis = {
 }
 
 function AudioIntelligence() {
+  const fileInputRef = useRef<HTMLInputElement>(null)
   const [file, setFile] = useState<File | null>(null)
   const [tonic, setTonic] = useState('261.63')
   const [analysis, setAnalysis] = useState<AudioAnalysis | null>(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+
+  const selectFile = (selected: File | null) => {
+    setError('')
+    setAnalysis(null)
+    if (!selected) {
+      setFile(null)
+      return
+    }
+
+    const validExtension = /\.(wav|flac|ogg|aiff|aif)$/i.test(selected.name)
+    if (!validExtension) {
+      setFile(null)
+      setError('Choose a WAV, FLAC, OGG or AIFF audio file.')
+      return
+    }
+    if (selected.size > MAX_FILE_SIZE) {
+      setFile(null)
+      setError('This file exceeds the 20 MB upload limit.')
+      return
+    }
+    setFile(selected)
+  }
 
   const analyzeAudio = async () => {
     if (!file) {
@@ -64,7 +90,6 @@ function AudioIntelligence() {
     }
 
     const tonicValue = Number(tonic)
-
     if (!Number.isFinite(tonicValue) || tonicValue <= 0) {
       setError('Enter a valid positive tonic frequency.')
       return
@@ -80,34 +105,25 @@ function AudioIntelligence() {
 
     try {
       const token = sessionStorage.getItem('ragaverse_token')
+      if (!token) throw new Error('Please log in to analyze audio.')
 
-if (!token) {
-  throw new Error('Please log in to analyze audio.')
-}
-
-const response = await fetch(
-  `${API_BASE_URL}${API_PREFIX}/audio/analyze`,
-  {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${token}`,
-    },
-    body: formData,
-  },
-)
+      const response = await fetch(`${API_BASE_URL}${API_PREFIX}/audio/analyze`, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${token}` },
+        body: formData,
+      })
 
       const data = await response.json()
-
       if (!response.ok) {
         throw new Error(data.detail || 'Audio analysis failed.')
       }
-
-      setAnalysis(data.analysis)
+      if (!data.analysis) {
+        throw new Error('The server returned an unexpected analysis response.')
+      }
+      setAnalysis(data.analysis as AudioAnalysis)
     } catch (err) {
       setError(
-        err instanceof Error
-          ? err.message
-          : 'Unable to analyze this recording.',
+        err instanceof Error ? err.message : 'Unable to analyze this recording.',
       )
     } finally {
       setLoading(false)
@@ -115,228 +131,255 @@ const response = await fetch(
   }
 
   return (
-    <div className="space-y-7">
-      <section>
-        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-amber-400">
-          Listen · Analyze · Discover
-        </p>
-
-        <h1 className="mt-2 text-3xl font-bold text-amber-200 sm:text-4xl">
-          Audio Intelligence
-        </h1>
-
-        <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-400">
-          Upload your Carnatic music recording and explore its
-          pitch, swaras and possible raga identities with RagaVerse AI.
-        </p>
-      </section>
-
-      <section className="rounded-2xl border border-amber-500/20 bg-[#0D172D] p-6">
-        <div className="mb-6 flex items-center gap-3">
-          <div className="rounded-xl bg-amber-400/10 p-3 text-amber-400">
-            <Upload size={23} />
-          </div>
-
-          <div>
-            <h2 className="font-semibold text-amber-100">
-              Upload your recording
-            </h2>
-            <p className="text-xs text-slate-400">
-              WAV, FLAC, OGG or AIFF · Maximum 20 MB · 5 minutes
-            </p>
+    <div className="space-y-8 pb-10">
+      <section className="relative overflow-hidden rounded-[2rem] border border-[#e8d9c4] bg-gradient-to-br from-[#fffaf1] via-[#f8efe2] to-[#f1e4d3] p-7 sm:p-9">
+        <div className="pointer-events-none absolute -right-12 -top-16 h-64 w-64 rounded-full border border-[#c39a55]/20" />
+        <div className="pointer-events-none absolute -right-2 -top-6 h-44 w-44 rounded-full border border-[#c39a55]/20" />
+        <div className="relative max-w-3xl">
+          <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#9a7138]">
+            Listen · Analyze · Discover
+          </p>
+          <h1 className="rv-display mt-3 text-3xl font-semibold tracking-tight text-[#552033] sm:text-4xl">
+            Audio Intelligence
+          </h1>
+          <p className="mt-3 max-w-2xl text-sm leading-7 text-[#786b60] sm:text-base">
+            Bring your music into focus. Explore pitch, identify swaras and
+            discover possible raga identities from your Carnatic recording.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-2 text-xs font-medium text-[#765b3c]">
+            <span className="rounded-full border border-[#d8c39f] bg-white/60 px-3 py-1.5">Pitch detection</span>
+            <span className="rounded-full border border-[#d8c39f] bg-white/60 px-3 py-1.5">Swara analysis</span>
+            <span className="rounded-full border border-[#d8c39f] bg-white/60 px-3 py-1.5">Raga suggestions</span>
           </div>
         </div>
+      </section>
 
-        <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border border-dashed border-amber-400/30 bg-[#101D36] px-5 py-10 text-center transition hover:border-amber-300 hover:bg-[#142442]">
-          <AudioLines size={38} className="mb-4 text-amber-400" />
+      <section className="rv-card overflow-hidden p-5 sm:p-7">
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#f4e8d7] text-[#76283e]">
+              <AudioLines size={23} />
+            </div>
+            <div>
+              <h2 className="text-lg font-semibold text-[#512033]">Analyze a recording</h2>
+              <p className="mt-1 text-sm text-[#81756a]">WAV, FLAC, OGG or AIFF · Maximum 20 MB · 5 minutes</p>
+            </div>
+          </div>
+          <span className="rounded-full border border-[#d9c8aa] bg-[#fbf6ed] px-3 py-1.5 text-xs font-semibold text-[#8a693c]">
+            <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-[#9b7540]" />
+            Audio workspace
+          </span>
+        </div>
 
-          <span className="font-semibold text-amber-100">
+        <input
+          ref={fileInputRef}
+          type="file"
+          accept=".wav,.flac,.ogg,.aiff,.aif,audio/wav,audio/flac,audio/ogg"
+          className="hidden"
+          onChange={(event) => selectFile(event.target.files?.[0] || null)}
+        />
+
+        <button
+          type="button"
+          onClick={() => fileInputRef.current?.click()}
+          onKeyDown={(event) => {
+            if (event.key === 'Enter' || event.key === ' ') fileInputRef.current?.click()
+          }}
+          className="mt-7 flex min-h-52 w-full flex-col items-center justify-center rounded-2xl border border-dashed border-[#c8ad83] bg-[#fcf8f1] px-5 py-8 text-center transition hover:border-[#76283e] hover:bg-[#f8efe3] focus:outline-none focus:ring-2 focus:ring-[#a77b42]/40"
+        >
+          <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#76283e] text-[#f4d99e] shadow-sm">
+            {file ? <FileAudio size={27} /> : <Upload size={27} />}
+          </div>
+          <span className="font-semibold text-[#552033]">
             {file ? file.name : 'Choose an audio recording'}
           </span>
-
-          <span className="mt-2 text-xs text-slate-400">
-            Select an audio file from your computer
+          <span className="mt-2 text-sm text-[#8a7b6d]">
+            {file ? 'Select another file or continue to analysis' : 'Browse your computer to select a music file'}
           </span>
-
-          <input
-            type="file"
-            accept=".wav,.flac,.ogg,.aiff,.aif,audio/wav,audio/flac,audio/ogg"
-            className="hidden"
-            onChange={(event) => {
-              setFile(event.target.files?.[0] || null)
-              setAnalysis(null)
-              setError('')
-            }}
-          />
-        </label>
+          {!file && <span className="mt-4 rounded-full border border-[#d8c5a7] bg-white px-4 py-2 text-xs font-semibold text-[#76283e]">Browse files</span>}
+        </button>
 
         {file && (
-          <div className="mt-4 flex flex-wrap justify-between gap-2 text-xs text-slate-400">
-            <span>{(file.size / (1024 * 1024)).toFixed(2)} MB</span>
-            <span>{file.type || 'Audio file'}</span>
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#e8dccb] bg-[#fcf8f2] px-4 py-3">
+            <div className="flex min-w-0 items-center gap-3">
+              <FileAudio className="shrink-0 text-[#8d6b3e]" size={20} />
+              <div className="min-w-0">
+                <p className="truncate text-sm font-semibold text-[#552033]">{file.name}</p>
+                <p className="text-xs text-[#8a7b6d]">{(file.size / (1024 * 1024)).toFixed(2)} MB · {file.type || 'Audio file'}</p>
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                setFile(null)
+                setAnalysis(null)
+                if (fileInputRef.current) fileInputRef.current.value = ''
+              }}
+              className="rounded-full p-2 text-[#8a7b6d] transition hover:bg-[#f0e4d7] hover:text-[#76283e]"
+              aria-label="Remove selected audio"
+            >
+              <X size={18} />
+            </button>
           </div>
         )}
 
-        <div className="mt-6 max-w-sm">
-          <label className="mb-2 block text-sm font-medium text-amber-100">
-            Reference tonic frequency (Sa)
-          </label>
-
-          <div className="relative">
-            <input
-              type="number"
-              min="1"
-              step="0.01"
-              value={tonic}
-              onChange={(event) => setTonic(event.target.value)}
-              className="w-full rounded-xl border border-white/10 bg-[#101A30] px-4 py-3 pr-16 text-white outline-none focus:border-amber-400"
-            />
-
-            <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-slate-500">
-              Hz
-            </span>
+        <div className="mt-7 grid gap-6 md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
+          <div className="max-w-sm">
+            <label htmlFor="tonic-frequency" className="mb-2 block text-sm font-semibold text-[#552033]">
+              Reference tonic frequency (Sa)
+            </label>
+            <div className="relative">
+              <input
+                id="tonic-frequency"
+                type="number"
+                min="1"
+                step="0.01"
+                value={tonic}
+                onChange={(event) => setTonic(event.target.value)}
+                className="rv-input w-full pr-14"
+              />
+              <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-[#938575]">Hz</span>
+            </div>
+            <p className="mt-2 text-xs leading-5 text-[#8a7b6d]">
+              Default: 261.63 Hz (approximately middle C). Enter the actual Sa frequency of your recording.
+            </p>
           </div>
-
-          <p className="mt-2 text-xs text-slate-500">
-            Default: 261.63 Hz (approximately middle C).
-            Enter the actual Sa frequency of your recording.
-          </p>
+          <button
+            type="button"
+            onClick={analyzeAudio}
+            disabled={loading || !file}
+            className="rv-button-primary inline-flex min-h-12 items-center justify-center gap-2 disabled:cursor-not-allowed disabled:opacity-50"
+          >
+            {loading ? <Activity size={18} className="animate-pulse" /> : <Sparkles size={18} />}
+            {loading ? 'Analyzing recording…' : 'Analyze recording'}
+          </button>
         </div>
 
-        <button
-          onClick={analyzeAudio}
-          disabled={loading || !file}
-          className="mt-7 inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-amber-300 to-amber-600 px-7 py-3 font-semibold text-slate-950 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-50"
-        >
-          {loading ? (
-            <LoaderCircle size={19} className="animate-spin" />
-          ) : (
-            <Sparkles size={19} />
-          )}
-
-          {loading ? 'Analyzing recording...' : 'Analyze Audio'}
-        </button>
+        {loading && (
+          <div className="mt-6 rounded-xl border border-[#e8dccb] bg-[#fcf8f2] p-4">
+            <div className="flex items-center gap-3 text-sm font-medium text-[#65243a]">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-[#a77b42]" />
+              Listening to your recording and analyzing its musical features…
+            </div>
+            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[#eadfce]">
+              <div className="h-full w-1/2 animate-pulse rounded-full bg-[#a77b42]" />
+            </div>
+          </div>
+        )}
 
         {error && (
-          <div className="mt-5 flex items-start gap-3 rounded-xl border border-red-400/20 bg-red-500/10 p-4 text-sm text-red-300">
-            <AlertCircle size={19} className="shrink-0" />
-            {error}
+          <div className="mt-5 flex items-start gap-3 rounded-xl border border-[#e7c8c5] bg-[#fff5f3] p-4 text-sm text-[#9a3d3d]">
+            <AlertCircle size={19} className="mt-0.5 shrink-0" />
+            <span>{error}</span>
           </div>
         )}
       </section>
 
       {analysis && (
         <>
-          <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-            <div className="rounded-2xl border border-amber-500/20 bg-[#0D172D] p-5">
-              <Activity className="mb-3 text-amber-400" />
-              <p className="text-2xl font-bold text-white">
-                {analysis.audio.duration_seconds}s
-              </p>
-              <p className="mt-1 text-sm text-slate-400">Duration</p>
+          <section>
+            <div className="mb-4">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#9a7138]">Analysis summary</p>
+              <h2 className="rv-display mt-1 text-2xl font-semibold text-[#552033]">Your recording at a glance</h2>
             </div>
-
-            <div className="rounded-2xl border border-amber-500/20 bg-[#0D172D] p-5">
-              <AudioLines className="mb-3 text-amber-400" />
-              <p className="text-2xl font-bold text-white">
-                {analysis.pitch.average_frequency ?? '—'} Hz
-              </p>
-              <p className="mt-1 text-sm text-slate-400">
-                Average detected pitch
-              </p>
-            </div>
-
-            <div className="rounded-2xl border border-amber-500/20 bg-[#0D172D] p-5">
-              <Music2 className="mb-3 text-amber-400" />
-              <p className="text-2xl font-bold text-white">
-                {analysis.swara.detected_swaras.length}
-              </p>
-              <p className="mt-1 text-sm text-slate-400">
-                Detected swara frames
-              </p>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+              <div className="rv-card p-5">
+                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#f4e8d7] text-[#8a693c]"><Clock3 size={20} /></div>
+                <p className="text-2xl font-semibold tabular-nums text-[#552033]">{analysis.audio.duration_seconds.toFixed(2)}s</p>
+                <p className="mt-1 text-sm text-[#81756a]">Recording duration</p>
+              </div>
+              <div className="rv-card p-5">
+                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#f4e8d7] text-[#8a693c]"><Activity size={20} /></div>
+                <p className="text-2xl font-semibold tabular-nums text-[#552033]">{analysis.pitch.average_frequency ?? '—'} <span className="text-sm font-medium">Hz</span></p>
+                <p className="mt-1 text-sm text-[#81756a]">Average detected pitch</p>
+              </div>
+              <div className="rv-card p-5">
+                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#f4e8d7] text-[#8a693c]"><Music2 size={20} /></div>
+                <p className="text-2xl font-semibold tabular-nums text-[#552033]">{analysis.swara.detected_swaras.length}</p>
+                <p className="mt-1 text-sm text-[#81756a]">Detected swara frames</p>
+              </div>
             </div>
           </section>
 
-          <section className="rounded-2xl border border-amber-500/20 bg-[#0D172D] p-6">
-            <h2 className="mb-5 text-lg font-semibold text-amber-100">
-              Audio waveform
-            </h2>
-
-            <div className="flex h-28 items-center gap-[2px] overflow-hidden">
+          <section className="rv-card p-5 sm:p-7">
+            <div className="mb-5 flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#f4e8d7] text-[#8a693c]"><Activity size={20} /></div>
+              <div>
+                <h2 className="font-semibold text-[#552033]">Audio waveform</h2>
+                <p className="text-xs text-[#8a7b6d]">Amplitude profile of the uploaded recording</p>
+              </div>
+            </div>
+            <div className="flex h-28 items-center gap-[2px] overflow-hidden rounded-xl bg-[#fbf7f0] px-3">
               {analysis.audio.waveform.map((value, index) => (
                 <div
                   key={index}
-                  className="min-w-[2px] flex-1 rounded-full bg-gradient-to-t from-amber-700 to-amber-300"
-                  style={{
-                    height: `${Math.max(3, value * 100)}%`,
-                  }}
+                  className="min-w-[2px] flex-1 rounded-full bg-gradient-to-t from-[#76283e] to-[#c49a56]"
+                  style={{ height: `${Math.max(3, Math.min(100, value * 100))}%` }}
                 />
               ))}
             </div>
           </section>
 
-          <section className="rounded-2xl border border-amber-500/20 bg-[#0D172D] p-6">
-            <h2 className="mb-4 text-lg font-semibold text-amber-100">
-              Detected swara sequence
-            </h2>
-
-            <div className="flex flex-wrap gap-2">
-              {analysis.swara.detected_swaras.map((swara, index) => (
-                <span
-                  key={`${swara}-${index}`}
-                  className="rounded-lg border border-amber-400/20 bg-amber-400/10 px-3 py-2 font-semibold text-amber-300"
-                >
-                  {swara}
-                </span>
-              ))}
+          <section className="rv-card p-5 sm:p-7">
+            <div className="mb-5 flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#f4e8d7] text-[#8a693c]"><Music2 size={20} /></div>
+              <div>
+                <h2 className="font-semibold text-[#552033]">Detected swara sequence</h2>
+                <p className="text-xs text-[#8a7b6d]">Swaras identified from the recording</p>
+              </div>
             </div>
+            {analysis.swara.detected_swaras.length ? (
+              <div className="flex flex-wrap gap-2">
+                {analysis.swara.detected_swaras.map((swara, index) => (
+                  <span key={`${swara}-${index}`} className="rounded-lg border border-[#dfcfb5] bg-[#fbf6ed] px-3 py-2 text-sm font-semibold text-[#76283e]">
+                    {swara}
+                  </span>
+                ))}
+              </div>
+            ) : (
+              <p className="rounded-xl bg-[#fbf7f0] p-4 text-sm text-[#81756a]">No swaras were detected in this recording.</p>
+            )}
           </section>
 
-          <section className="rounded-2xl border border-amber-500/20 bg-[#0D172D] p-6">
-            <div className="mb-5 flex items-center gap-3">
-              <Sparkles className="text-amber-400" />
-              <h2 className="text-lg font-semibold text-amber-100">
-                Raga candidates
-              </h2>
+          <section className="rv-card p-5 sm:p-7">
+            <div className="mb-2 flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#f4e8d7] text-[#8a693c]"><Sparkles size={20} /></div>
+              <div>
+                <h2 className="font-semibold text-[#552033]">Possible raga identities</h2>
+                <p className="text-xs text-[#8a7b6d]">Scale compatibility suggestions</p>
+              </div>
             </div>
-
-            <p className="mb-5 text-xs text-slate-400">
-              Preliminary scale compatibility results. These are
-              suggestions, not definitive raga identifications.
+            <p className="mb-5 text-sm leading-6 text-[#81756a]">
+              These are preliminary suggestions based on detected swaras, not definitive raga identifications.
             </p>
-
-            <div className="space-y-4">
-              {analysis.raga.candidates.map((candidate, index) => (
-                <div
-                  key={`${candidate.name}-${index}`}
-                  className="rounded-xl border border-white/10 bg-[#101A30] p-4"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h3 className="font-semibold text-amber-100">
-                      {index + 1}. {candidate.name}
-                    </h3>
-
-                    {candidate.match_percentage !== undefined && (
-                      <span className="text-sm font-semibold text-amber-400">
-                        {candidate.match_percentage}%
-                      </span>
-                    )}
-                  </div>
-
-                  {candidate.arohanam && (
-                    <p className="mt-3 text-sm text-slate-300">
-                      Arohanam: {candidate.arohanam}
-                    </p>
-                  )}
-
-                  {candidate.avarohanam && (
-                    <p className="mt-1 text-sm text-slate-300">
-                      Avarohanam: {candidate.avarohanam}
-                    </p>
-                  )}
-                </div>
-              ))}
-            </div>
+            {analysis.raga.warning && (
+              <p className="mb-4 rounded-xl border border-[#e8dccb] bg-[#fcf8f2] p-3 text-sm text-[#806b4c]">{analysis.raga.warning}</p>
+            )}
+            {analysis.raga.candidates.length ? (
+              <div className="grid gap-3 lg:grid-cols-2">
+                {analysis.raga.candidates.map((candidate, index) => (
+                  <article key={`${candidate.name}-${index}`} className="rounded-2xl border border-[#e8dccb] bg-[#fcf9f4] p-5">
+                    <div className="flex flex-wrap items-start justify-between gap-3">
+                      <div className="flex items-center gap-3">
+                        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#76283e] text-xs font-semibold text-[#fff8ed]">{index + 1}</span>
+                        <h3 className="font-semibold text-[#552033]">{candidate.name}</h3>
+                      </div>
+                      {candidate.match_percentage !== undefined && (
+                        <span className="rounded-full bg-[#f1e5d1] px-3 py-1 text-sm font-semibold text-[#805d2d]">{candidate.match_percentage}% match</span>
+                      )}
+                    </div>
+                    {candidate.arohanam && <p className="mt-4 text-sm leading-6 text-[#66584d]"><strong className="text-[#76283e]">Arohanam:</strong> {candidate.arohanam}</p>}
+                    {candidate.avarohanam && <p className="mt-1 text-sm leading-6 text-[#66584d]"><strong className="text-[#76283e]">Avarohanam:</strong> {candidate.avarohanam}</p>}
+                    {candidate.notes && <p className="mt-3 border-t border-[#eadfce] pt-3 text-sm leading-6 text-[#81756a]">{candidate.notes}</p>}
+                  </article>
+                ))}
+              </div>
+            ) : (
+              <div className="flex items-center gap-3 rounded-xl bg-[#fbf7f0] p-4 text-sm text-[#81756a]">
+                <CheckCircle2 size={18} className="text-[#9a7138]" />
+                No raga candidates were returned for this recording.
+              </div>
+            )}
           </section>
         </>
       )}

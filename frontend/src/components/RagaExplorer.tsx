@@ -1,40 +1,44 @@
 
 import { useEffect, useMemo, useState } from 'react'
+import type { FormEvent } from 'react'
 import {
   Search,
   Music2,
   ArrowDown,
   ArrowUp,
   Loader2,
-  Filter,
   X,
   BookOpen,
   Sparkles,
   CircleDot,
+  ExternalLink,
+  GitBranch,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react'
-import { searchRagas, type Raga } from '../services/api'
+
+import {
+  searchRagas,
+  getJanyaRagas,
+  type Raga,
+} from '../services/api'
 
 interface RagaExplorerProps {
   initialQuery?: string
 }
 
 const CHAKRAS = [
-  'Indu',
-  'Netra',
-  'Agni',
-  'Veda',
-  'Bana',
-  'Rutu',
-  'Rishi',
-  'Vasu',
-  'Brahma',
-  'Disi',
-  'Rudra',
-  'Aditya',
+  'Indu', 'Netra', 'Agni', 'Veda', 'Bana', 'Rutu',
+  'Rishi', 'Vasu', 'Brahma', 'Disi', 'Rudra', 'Aditya',
 ]
 
-function getChakraName(number: number | null, chakra?: string) {
-  if (number !== null && number >= 1 && number <= 72) {
+const FEATURED_JANYA_COUNT = 6
+
+function getChakraName(
+  number: number | null | undefined,
+  chakra?: string
+) {
+  if (number != null && number >= 1 && number <= 72) {
     return CHAKRAS[Math.floor((number - 1) / 6)]
   }
 
@@ -48,652 +52,964 @@ function getChakraRange(index: number) {
   }
 }
 
+function getParentNumbers(raga: Raga): number[] {
+  const legacy = (
+    raga as Raga & {
+      commonly_associated_melakarta?: number | null
+    }
+  ).commonly_associated_melakarta
+
+  const numbers = [
+    ...(raga.parent_melakarta_numbers ?? []),
+    ...(raga.parent_melakarta_number
+      ? [raga.parent_melakarta_number]
+      : []),
+    ...(raga.alternate_parent_melakarta_numbers ?? []),
+    ...(legacy ? [legacy] : []),
+  ]
+
+  return [...new Set(numbers)].sort((a, b) => a - b)
+}
+
+function getClassificationLabel(status?: string) {
+  if (!status) return null
+
+  const labels: Record<string, string> = {
+    traditional_association: 'Traditional association',
+    alternate_parent_attribution: 'Alternate parent attribution',
+    reference_listed_scale_pending: 'Reference listed · Scale pending',
+    scale_reference_verified: 'Scale reference verified',
+    verified: 'Verified',
+    historical: 'Historical reference',
+    scale_only: 'Scale reference only',
+    needs_review: 'Needs review',
+  }
+
+  return labels[status] ?? status.replaceAll('_', ' ')
+}
+
+function isWebUrl(value: string) {
+  return /^https?:\/\//i.test(value)
+}
+
 export default function RagaExplorer({
   initialQuery = '',
 }: RagaExplorerProps) {
-  const [query, setQuery] = useState(initialQuery)
-  const [ragas, setRagas] = useState<Raga[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState('')
+  const [searchInput, setSearchInput] = useState(initialQuery)
+  const [submittedQuery, setSubmittedQuery] = useState(initialQuery.trim())
 
-  const [category, setCategory] = useState('All')
-  const [melakartaNumber, setMelakartaNumber] = useState('all')
+  const [searchResults, setSearchResults] = useState<Raga[]>([])
+  const [searchLoading, setSearchLoading] = useState(false)
+  const [searchError, setSearchError] = useState('')
+
   const [selectedChakra, setSelectedChakra] = useState<number | null>(null)
+  const [chakraRagas, setChakraRagas] = useState<Raga[]>([])
+  const [chakraLoading, setChakraLoading] = useState(false)
+  const [chakraError, setChakraError] = useState('')
+
   const [selectedRaga, setSelectedRaga] = useState<Raga | null>(null)
 
+  const [janyaRagas, setJanyaRagas] = useState<Raga[]>([])
+  const [janyaLoading, setJanyaLoading] = useState(false)
+  const [janyaError, setJanyaError] = useState('')
+  const [showAllJanyas, setShowAllJanyas] = useState(false)
+
+  // Synchronise searches initiated by another component.
   useEffect(() => {
-    setQuery(initialQuery)
+    setSearchInput(initialQuery)
+    setSubmittedQuery(initialQuery.trim())
   }, [initialQuery])
 
+  // Search only after the user submits a non-empty query.
+  // Never fetch or display the entire catalogue on initial load.
   useEffect(() => {
+    if (!submittedQuery.trim()) {
+      setSearchResults([])
+      setSearchLoading(false)
+      setSearchError('')
+      return
+    }
+
     let active = true
 
-    const timer = window.setTimeout(async () => {
-      setLoading(true)
-      setError('')
+    async function loadSearchResults() {
+      setSearchLoading(true)
+      setSearchError('')
+      setSearchResults([])
+      setSelectedRaga(null)
 
       try {
-        const response = await searchRagas(query)
+        const response = await searchRagas(submittedQuery)
 
-        if (active) {
-          setRagas(response.results)
+        if (!active) return
+
+        const results = response.results ?? []
+        setSearchResults(results)
+
+        const exactMatch = results.find((raga) => {
+          const names = [raga.name, ...(raga.aliases ?? [])]
+          return names.some(
+            (name) => name.toLowerCase() === submittedQuery.toLowerCase()
+          )
+        })
+
+        if (exactMatch) {
+          setSelectedRaga(exactMatch)
+        } else if (results.length === 1) {
+          setSelectedRaga(results[0])
         }
       } catch {
         if (active) {
-          setError('Unable to load ragas. Please check your backend connection.')
-          setRagas([])
+          setSearchError(
+            'Unable to search ragas. Please check your backend connection.'
+          )
+          setSearchResults([])
         }
       } finally {
         if (active) {
-          setLoading(false)
+          setSearchLoading(false)
         }
       }
-    }, 300)
+    }
+
+    void loadSearchResults()
 
     return () => {
       active = false
-      window.clearTimeout(timer)
     }
-  }, [query])
+  }, [submittedQuery])
 
-  const melakartaRagas = useMemo(() => {
-    return ragas
-      .filter(
-        (raga) =>
-          raga.melakarta_number !== null &&
-          raga.melakarta_number >= 1 &&
-          raga.melakarta_number <= 72
+  // Fetch exactly six Melakarta records when a chakra is selected.
+  // Fetch exactly six Melakarta records when a chakra is selected.
+useEffect(() => {
+  if (selectedChakra === null) {
+    setChakraRagas([])
+    setChakraLoading(false)
+    setChakraError('')
+    return
+  }
+
+  // Capture the narrowed value for the async function.
+  const chakraIndex: number = selectedChakra
+
+  let active = true
+
+  async function loadChakraRagas() {
+    const { start, end } = getChakraRange(chakraIndex)
+
+    setChakraLoading(true)
+    setChakraError('')
+    setChakraRagas([])
+
+    try {
+      const requests = Array.from(
+        { length: 6 },
+        (_, index) => searchRagas('', start + index)
       )
-      .sort(
+
+      const responses = await Promise.all(requests)
+
+      if (!active) return
+
+      const records = responses.flatMap(
+        (response) => response.results ?? []
+      )
+
+      const uniqueRagas = Array.from(
+        new Map(
+          records
+            .filter(
+              (raga) =>
+                raga.melakarta_number != null &&
+                raga.melakarta_number >= start &&
+                raga.melakarta_number <= end
+            )
+            .map((raga) => [raga.melakarta_number, raga])
+        ).values()
+      )
+
+      uniqueRagas.sort(
         (a, b) =>
-          (a.melakarta_number ?? 0) - (b.melakarta_number ?? 0)
+          (a.melakarta_number ?? 0) -
+          (b.melakarta_number ?? 0)
       )
-  }, [ragas])
 
-  const filteredRagas = useMemo(() => {
-    return ragas.filter((raga) => {
-      const categoryText = raga.category.toLowerCase()
+      setChakraRagas(uniqueRagas)
+    } catch {
+      if (active) {
+        setChakraError(
+          'Unable to load this Chakra. Please try again.'
+        )
+      }
+    } finally {
+      if (active) {
+        setChakraLoading(false)
+      }
+    }
+  }
 
-      const matchesCategory =
-        category === 'All' ||
-        (category === 'Melakarta'
-          ? raga.melakarta_number !== null
-          : categoryText.includes('janya'))
+  void loadChakraRagas()
 
-      const matchesNumber =
-        melakartaNumber === 'all' ||
-        raga.melakarta_number === Number(melakartaNumber)
+  return () => {
+    active = false
+  }
+ }, [selectedChakra])
 
-      const matchesChakra =
-        selectedChakra === null ||
-        (raga.melakarta_number !== null &&
-          Math.floor((raga.melakarta_number - 1) / 6) === selectedChakra)
+  // Fetch the janya family only when a Melakarta is selected.
+ // Fetch the janya family only when a Melakarta is selected.
+useEffect(() => {
+  const parentNumber = selectedRaga?.melakarta_number
 
-      return matchesCategory && matchesNumber && matchesChakra
-    })
-  }, [ragas, category, melakartaNumber, selectedChakra])
+  setShowAllJanyas(false)
+  setJanyaError('')
 
-  const chakraRagas = useMemo(() => {
-    if (selectedChakra === null) return []
+  if (parentNumber == null) {
+    setJanyaRagas([])
+    setJanyaLoading(false)
+    return
+  }
 
-    const { start, end } = getChakraRange(selectedChakra)
+  // Capture the narrowed value for the async function.
+  const melakartaNumber: number = parentNumber
 
-    return melakartaRagas.filter(
-      (raga) =>
-        raga.melakarta_number !== null &&
-        raga.melakarta_number >= start &&
-        raga.melakarta_number <= end
-    )
-  }, [melakartaRagas, selectedChakra])
+  let active = true
+
+  async function loadJanyas() {
+    setJanyaLoading(true)
+
+    try {
+      const response = await getJanyaRagas(melakartaNumber)
+
+      if (active) {
+        setJanyaRagas(response.results ?? [])
+      }
+    } catch (err) {
+      console.error('Failed to load janya ragas:', err)
+
+      if (active) {
+        setJanyaRagas([])
+        setJanyaError('Unable to load this janya family.')
+      }
+    } finally {
+      if (active) {
+        setJanyaLoading(false)
+      }
+    }
+  }
+
+  void loadJanyas()
+
+  return () => {
+    active = false
+  }
+ }, [selectedRaga?.melakarta_number])
+
+  const visibleJanyas = useMemo(
+    () =>
+      showAllJanyas
+        ? janyaRagas
+        : janyaRagas.slice(0, FEATURED_JANYA_COUNT),
+    [janyaRagas, showAllJanyas]
+  )
+
+  const selectedParents = selectedRaga
+    ? getParentNumbers(selectedRaga)
+    : []
+
+  const selectedIsJanya =
+    selectedRaga?.category.toLowerCase().includes('janya') ?? false
+
+  const selectedClassification = selectedRaga
+    ? getClassificationLabel(selectedRaga.classification_status)
+    : null
+
+  const showWheel =
+    !submittedQuery.trim() && selectedChakra === null
+
+  const handleSearch = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault()
+
+    const query = searchInput.trim()
+
+    if (!query) {
+      setSubmittedQuery('')
+      setSelectedRaga(null)
+      setSearchResults([])
+      setSelectedChakra(null)
+      return
+    }
+
+    setSelectedChakra(null)
+    setSelectedRaga(null)
+    setSubmittedQuery(query)
+  }
+
+  const clearSearch = () => {
+    setSearchInput('')
+    setSubmittedQuery('')
+    setSearchResults([])
+    setSelectedRaga(null)
+    setSelectedChakra(null)
+    setChakraRagas([])
+  }
+
+  const selectChakra = (index: number) => {
+    setSubmittedQuery('')
+    setSearchInput('')
+    setSearchResults([])
+    setSelectedRaga(null)
+    setSelectedChakra((current) => current === index ? null : index)
+  }
 
   const openRaga = (raga: Raga) => {
     setSelectedRaga(raga)
   }
 
-  const clearFilters = () => {
-    setQuery('')
-    setCategory('All')
-    setMelakartaNumber('all')
-    setSelectedChakra(null)
-    setSelectedRaga(null)
+  const selectParentMelakarta = async (number: number) => {
+    const existing = chakraRagas.find(
+      (raga) => raga.melakarta_number === number
+    )
+
+    if (existing) {
+      setSelectedRaga(existing)
+      return
+    }
+
+    try {
+      const response = await searchRagas('', number)
+      const parent = response.results.find(
+        (raga) => raga.melakarta_number === number
+      )
+
+      if (parent) {
+        setSelectedRaga(parent)
+      }
+    } catch (err) {
+      console.error('Unable to load parent Melakarta:', err)
+    }
   }
 
-  const showWheel =
-    !query.trim() &&
-    category !== 'Janya' &&
-    melakartaNumber === 'all'
-
   return (
-    <div className="min-h-screen bg-[#080f20] px-4 py-8 text-slate-100 sm:px-6 lg:px-10">
+    <div className="min-h-full bg-[#f8f4ec] px-4 py-8 text-[#55463e] sm:px-6 lg:px-10">
       <div className="mx-auto max-w-7xl">
 
         {/* Header */}
         <div className="mb-8 text-center">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-400/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-amber-300">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#d9c7a8] bg-white/70 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#9a7138]">
             <Sparkles size={14} />
             Carnatic Music Knowledge
           </div>
 
-          <h1 className="text-3xl font-bold tracking-wide text-white sm:text-5xl">
+          <h1 className="rv-display text-3xl font-semibold tracking-tight text-[#552033] sm:text-5xl">
             Raga Explorer
           </h1>
 
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-slate-400 sm:text-base">
-            Explore the 72 Melakarta ragas through their traditional
-            twelve-Chakra arrangement.
+          <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-[#81756a] sm:text-base">
+            Discover Carnatic ragas through the 72 Melakarta system.
+            Explore a Chakra, select a parent raga, and discover its janyas.
           </p>
         </div>
 
         {/* Search */}
-        <div className="mx-auto mb-6 max-w-2xl">
-          <div className="flex items-center gap-3 rounded-2xl border border-slate-700 bg-[#111c32] px-4 py-3 shadow-lg shadow-black/20 focus-within:border-amber-400/60">
-            <Search className="shrink-0 text-amber-300" size={20} />
+        <form
+          onSubmit={handleSearch}
+          className="relative z-50 isolate mx-auto mb-10 max-w-3xl"
+        >
+          <div className="flex flex-col gap-2 rounded-2xl border border-[#e5d9c8] bg-[#fffdf9] p-2 shadow-lg shadow-black/10 sm:flex-row sm:items-center">
+            <div className="flex min-w-0 flex-1 items-center gap-3 px-3">
+              <Search className="shrink-0 text-[#9a7138]" size={21} />
 
-            <input
-              value={query}
-              onChange={(event) => {
-                setQuery(event.target.value)
-                setSelectedRaga(null)
-              }}
-              placeholder="Search for a raga..."
-              className="w-full bg-transparent text-sm text-white outline-none placeholder:text-slate-500"
-            />
+              <input
+                value={searchInput}
+                onChange={(event) => setSearchInput(event.target.value)}
+                placeholder="Search any Carnatic raga by name..."
+                className="w-full bg-transparent py-3 text-sm text-[#552033] outline-none placeholder:text-[#938575]"
+              />
 
-            {query && (
+              {searchInput && (
+                <button
+                  type="button"
+                  onClick={() => setSearchInput('')}
+                  className="shrink-0 text-[#81756a] transition hover:text-[#552033]"
+                  aria-label="Clear search input"
+                >
+                  <X size={18} />
+                </button>
+              )}
+            </div>
+
+            <button
+              type="submit"
+              disabled={searchLoading}
+              className="relative z-10 inline-flex items-center justify-center gap-2 rounded-xl bg-[#76283e] px-7 py-3 text-sm font-semibold text-[#fff8ed] transition hover:bg-[#5e1f32] disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              <Search size={17} />
+              Search Raga
+            </button>
+          </div>
+
+          <p className="relative z-10 mt-2 text-center text-xs text-[#938575]">
+            Search for a raga or select a Melakarta Chakra below.
+          </p>
+        </form>
+
+        {/* Search loading and error */}
+        {searchLoading && (
+          <div className="flex items-center justify-center gap-3 py-12 text-[#9a7138]">
+            <Loader2 className="animate-spin" size={22} />
+            Searching the Raga catalogue...
+          </div>
+        )}
+
+        {searchError && (
+          <div className="mb-6 rounded-xl border border-red-500/30 bg-red-500/10 p-5 text-center text-sm text-red-700">
+            {searchError}
+          </div>
+        )}
+
+        {/* Chakra Wheel */}
+        {showWheel && !searchLoading && (
+          <section className="relative z-0 isolate mb-12">
+            <div className="mb-8 text-center">
+              <h2 className="text-xl font-semibold tracking-wide text-[#76283e] sm:text-2xl">
+                The 72 Melakarta Chakra Wheel
+              </h2>
+              <p className="mt-2 text-sm text-[#81756a]">
+                Select a Chakra to reveal its six Melakarta ragas.
+              </p>
+            </div>
+
+            <div className="mx-auto max-w-[620px] pt-14">
+              <div className="relative mx-auto aspect-square w-full max-w-[560px]">
+                <svg
+                  viewBox="0 0 500 500"
+                  className="absolute inset-0 h-full w-full"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <radialGradient id="wheelGlow">
+                      <stop offset="0%" stopColor="#fbbf24" stopOpacity="0.12" />
+                      <stop offset="100%" stopColor="#fbbf24" stopOpacity="0" />
+                    </radialGradient>
+                  </defs>
+
+                  <circle cx="250" cy="250" r="240" fill="url(#wheelGlow)" />
+
+                  <circle
+                    cx="250"
+                    cy="250"
+                    r="218"
+                    fill="none"
+                    stroke="#d6a94b"
+                    strokeOpacity="0.65"
+                    strokeWidth="1.5"
+                  />
+
+                  <circle
+                    cx="250"
+                    cy="250"
+                    r="170"
+                    fill="none"
+                    stroke="#d6a94b"
+                    strokeOpacity="0.3"
+                    strokeWidth="1"
+                    strokeDasharray="4 7"
+                  />
+
+                  <circle
+                    cx="250"
+                    cy="250"
+                    r="112"
+                    fill="none"
+                    stroke="#d6a94b"
+                    strokeOpacity="0.35"
+                    strokeWidth="1.5"
+                  />
+
+                  {CHAKRAS.map((chakra, index) => {
+                    const angle = ((index * 30 - 90) * Math.PI) / 180
+
+                    return (
+                      <line
+                        key={chakra}
+                        x1={250 + Math.cos(angle) * 112}
+                        y1={250 + Math.sin(angle) * 112}
+                        x2={250 + Math.cos(angle) * 218}
+                        y2={250 + Math.sin(angle) * 218}
+                        stroke="#d6a94b"
+                        strokeOpacity="0.25"
+                        strokeWidth="1"
+                      />
+                    )
+                  })}
+                </svg>
+
+                {/* Center */}
+                <div className="absolute left-1/2 top-1/2 z-10 flex h-[31%] w-[31%] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-[#c6a36a] bg-gradient-to-br from-[#76283e] to-[#4e1b2d] text-center shadow-[0_0_45px_rgba(217,165,70,0.16)]">
+                  <Music2 size={25} className="mb-1 text-[#d6b36f] sm:size-8" />
+                  <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#e2c48b] sm:text-xs">
+                    Melakarta
+                  </span>
+                  <span className="mt-1 text-2xl font-bold text-[#fff8ed] sm:text-4xl">
+                    72
+                  </span>
+                  <span className="mt-1 text-[9px] uppercase tracking-widest text-[#ead8bd] sm:text-[10px]">
+                    12 Chakras
+                  </span>
+                </div>
+
+                {/* Chakra buttons */}
+                {CHAKRAS.map((chakra, index) => {
+                  const angle = ((index * 30 - 90) * Math.PI) / 180
+                  const radius = 43.5
+                  const left = 50 + Math.cos(angle) * radius
+                  const top = 50 + Math.sin(angle) * radius
+                  const { start, end } = getChakraRange(index)
+                  const isSelected = selectedChakra === index
+
+                  return (
+                    <button
+                      key={chakra}
+                      type="button"
+                      onClick={() => selectChakra(index)}
+                      style={{
+                        left: `${left}%`,
+                        top: `${top}%`,
+                        transform: 'translate(-50%, -50%)',
+                      }}
+                      className={`absolute z-10 flex h-[17%] w-[17%] flex-col items-center justify-center rounded-full border text-center transition-all duration-300 hover:scale-110 ${
+                        isSelected
+                          ? 'scale-110 border-[#76283e] bg-gradient-to-br from-[#76283e] to-[#542033] text-[#fff8ed] shadow-[0_0_25px_rgba(118,40,62,0.25)]'
+                          : 'border-[#c8ad83] bg-gradient-to-br from-[#fffdf9] to-[#f4eadb] text-[#76283e] shadow-[0_5px_18px_rgba(91,54,35,0.10)] hover:border-[#76283e] hover:shadow-[0_0_22px_rgba(118,40,62,0.16)]'
+                      }`}
+                    >
+                      <span className="text-[8px] font-bold uppercase tracking-wider opacity-75 sm:text-[10px]">
+                        Chakra {index + 1}
+                      </span>
+                      <span className="mt-0.5 text-[11px] font-bold sm:text-base">
+                        {chakra}
+                      </span>
+                      <span className="mt-0.5 text-[8px] opacity-75 sm:text-[10px]">
+                        {start}–{end}
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
+            </div>
+
+            <div className="mt-5 text-center text-xs text-[#938575]">
+              <CircleDot className="mr-1 inline text-[#9a7138]" size={13} />
+              12 Chakras · 6 ragas per Chakra · 72 Melakarta ragas
+            </div>
+          </section>
+        )}
+
+        {/* Selected Chakra */}
+        {selectedChakra !== null && !submittedQuery && (
+          <section className="mx-auto mb-8 max-w-5xl rounded-3xl border border-[#d8c5a7] bg-gradient-to-br from-[#fffaf2] to-[#f3e8d8] p-5 shadow-xl shadow-black/10 sm:p-8">
+            <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9a7138]">
+                  Selected Chakra
+                </p>
+                <h3 className="mt-1 text-2xl font-bold text-[#552033]">
+                  {CHAKRAS[selectedChakra]} Chakra
+                </h3>
+                <p className="mt-1 text-sm text-[#81756a]">
+                  Melakarta numbers {getChakraRange(selectedChakra).start}–
+                  {getChakraRange(selectedChakra).end}
+                </p>
+              </div>
+
               <button
-                onClick={() => setQuery('')}
-                className="text-slate-400 transition hover:text-white"
-                aria-label="Clear search"
+                type="button"
+                onClick={() => {
+                  setSelectedChakra(null)
+                  setSelectedRaga(null)
+                }}
+                className="rounded-full border border-[#d8c7ae] p-2 text-[#81756a] transition hover:border-[#9a7138] hover:text-[#9a7138]"
+                aria-label="Close Chakra selection"
               >
                 <X size={18} />
               </button>
-            )}
-          </div>
-        </div>
+            </div>
 
-        {/* Filters */}
-        <div className="mb-8 flex flex-wrap items-center justify-center gap-3">
-          <div className="flex items-center gap-2 text-sm text-slate-400">
-            <Filter size={16} />
-            Filters
-          </div>
-
-          <select
-            value={category}
-            onChange={(event) => {
-              setCategory(event.target.value)
-              setSelectedChakra(null)
-              setSelectedRaga(null)
-            }}
-            className="rounded-xl border border-slate-700 bg-[#111c32] px-4 py-2.5 text-sm text-slate-200 outline-none focus:border-amber-400"
-          >
-            <option value="All">All ragas</option>
-            <option value="Melakarta">Melakarta</option>
-            <option value="Janya">Janya</option>
-          </select>
-
-          <select
-            value={melakartaNumber}
-            onChange={(event) => {
-              setMelakartaNumber(event.target.value)
-              setSelectedRaga(null)
-            }}
-            className="rounded-xl border border-slate-700 bg-[#111c32] px-4 py-2.5 text-sm text-slate-200 outline-none focus:border-amber-400"
-          >
-            <option value="all">All Melakarta numbers</option>
-            {Array.from({ length: 72 }, (_, index) => (
-              <option key={index + 1} value={index + 1}>
-                Melakarta {index + 1}
-              </option>
-            ))}
-          </select>
-
-          <select
-            value={selectedChakra === null ? 'all' : selectedChakra}
-            onChange={(event) => {
-              setSelectedChakra(
-                event.target.value === 'all'
-                  ? null
-                  : Number(event.target.value)
-              )
-              setSelectedRaga(null)
-            }}
-            className="rounded-xl border border-slate-700 bg-[#111c32] px-4 py-2.5 text-sm text-slate-200 outline-none focus:border-amber-400"
-          >
-            <option value="all">All Chakras</option>
-            {CHAKRAS.map((chakra, index) => (
-              <option key={chakra} value={index}>
-                {chakra} Chakra
-              </option>
-            ))}
-          </select>
-
-          <button
-            onClick={clearFilters}
-            className="rounded-xl border border-slate-700 px-4 py-2.5 text-sm text-slate-400 transition hover:border-amber-400/50 hover:text-amber-300"
-          >
-            Reset
-          </button>
-        </div>
-
-        {loading && (
-          <div className="flex items-center justify-center gap-3 py-16 text-amber-300">
-            <Loader2 className="animate-spin" size={22} />
-            Loading Raga catalogue...
-          </div>
-        )}
-
-        {error && (
-          <div className="rounded-xl border border-red-500/30 bg-red-500/10 p-5 text-center text-sm text-red-300">
-            {error}
-          </div>
-        )}
-
-        {!loading && !error && (
-          <>
-            {/* Interactive Chakra Wheel */}
-            {showWheel && (
-              <section className="mb-12">
-                <div className="mb-8 text-center">
-                  <h2 className="text-xl font-semibold tracking-wide text-amber-200 sm:text-2xl">
-                    The 72 Melakarta Chakra Wheel
-                  </h2>
-                  <p className="mt-2 text-sm text-slate-400">
-                    Select any Chakra around the circle to explore its six ragas.
-                  </p>
-                </div>
-
-                <div className="mx-auto max-w-[620px]">
-                  <div className="relative mx-auto aspect-square w-full max-w-[560px]">
-
-                    {/* Decorative circular rings */}
-                    <svg
-                      viewBox="0 0 500 500"
-                      className="absolute inset-0 h-full w-full"
-                      aria-hidden="true"
-                    >
-                      <defs>
-                        <radialGradient id="wheelGlow">
-                          <stop offset="0%" stopColor="#fbbf24" stopOpacity="0.12" />
-                          <stop offset="100%" stopColor="#fbbf24" stopOpacity="0" />
-                        </radialGradient>
-                      </defs>
-
-                      <circle
-                        cx="250"
-                        cy="250"
-                        r="240"
-                        fill="url(#wheelGlow)"
-                      />
-
-                      <circle
-                        cx="250"
-                        cy="250"
-                        r="218"
-                        fill="none"
-                        stroke="#d6a94b"
-                        strokeOpacity="0.65"
-                        strokeWidth="1.5"
-                      />
-
-                      <circle
-                        cx="250"
-                        cy="250"
-                        r="170"
-                        fill="none"
-                        stroke="#d6a94b"
-                        strokeOpacity="0.3"
-                        strokeWidth="1"
-                        strokeDasharray="4 7"
-                      />
-
-                      <circle
-                        cx="250"
-                        cy="250"
-                        r="112"
-                        fill="none"
-                        stroke="#d6a94b"
-                        strokeOpacity="0.35"
-                        strokeWidth="1.5"
-                      />
-
-                      {CHAKRAS.map((chakra, index) => {
-                        const angle =
-                          ((index * 30 - 90) * Math.PI) / 180
-
-                        const x1 = 250 + Math.cos(angle) * 112
-                        const y1 = 250 + Math.sin(angle) * 112
-                        const x2 = 250 + Math.cos(angle) * 218
-                        const y2 = 250 + Math.sin(angle) * 218
-
-                        return (
-                          <line
-                            key={chakra}
-                            x1={x1}
-                            y1={y1}
-                            x2={x2}
-                            y2={y2}
-                            stroke="#d6a94b"
-                            strokeOpacity="0.25"
-                            strokeWidth="1"
-                          />
-                        )
-                      })}
-                    </svg>
-
-                    {/* Center */}
-                    <div className="absolute left-1/2 top-1/2 z-10 flex h-[31%] w-[31%] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-amber-300/60 bg-gradient-to-br from-[#26344d] to-[#111b30] text-center shadow-[0_0_45px_rgba(217,165,70,0.16)]">
-                      <Music2 size={25} className="mb-1 text-amber-300 sm:size-8" />
-
-                      <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-amber-300 sm:text-xs">
-                        Melakarta
-                      </span>
-
-                      <span className="mt-1 text-2xl font-bold text-white sm:text-4xl">
-                        72
-                      </span>
-
-                      <span className="mt-1 text-[9px] uppercase tracking-widest text-slate-400 sm:text-[10px]">
-                        12 Chakras
-                      </span>
-                    </div>
-
-                    {/* Twelve Chakra buttons */}
-                    {CHAKRAS.map((chakra, index) => {
-                      const angle =
-                        ((index * 30 - 90) * Math.PI) / 180
-
-                      const radius = 43.5
-                      const left =
-                        50 + Math.cos(angle) * radius
-                      const top =
-                        50 + Math.sin(angle) * radius
-
-                      const { start, end } = getChakraRange(index)
-                      const isSelected = selectedChakra === index
-
-                      return (
-                        <button
-                          key={chakra}
-                          onClick={() => {
-                            setSelectedChakra(
-                              isSelected ? null : index
-                            )
-                            setSelectedRaga(null)
-                          }}
-                          style={{
-                            left: `${left}%`,
-                            top: `${top}%`,
-                            transform: 'translate(-50%, -50%)',
-                          }}
-                          className={`absolute z-20 flex h-[17%] w-[17%] flex-col items-center justify-center rounded-full border text-center transition-all duration-300 hover:scale-110 ${
-                            isSelected
-                              ? 'border-amber-200 bg-gradient-to-br from-amber-300 to-amber-600 text-[#101a2b] shadow-[0_0_30px_rgba(251,191,36,0.5)] scale-110'
-                              : 'border-amber-400/60 bg-gradient-to-br from-[#24334d] to-[#111b30] text-amber-200 shadow-[0_5px_20px_rgba(0,0,0,0.35)] hover:border-amber-200 hover:shadow-[0_0_25px_rgba(251,191,36,0.3)]'
-                          }`}
-                        >
-                          <span className="text-[8px] font-bold uppercase tracking-wider opacity-75 sm:text-[10px]">
-                            Chakra {index + 1}
-                          </span>
-
-                          <span className="mt-0.5 text-[11px] font-bold sm:text-base">
-                            {chakra}
-                          </span>
-
-                          <span className="mt-0.5 text-[8px] opacity-75 sm:text-[10px]">
-                            {start}–{end}
-                          </span>
-                        </button>
-                      )
-                    })}
-                  </div>
-                </div>
-
-                <div className="mt-5 text-center text-xs text-slate-500">
-                  <CircleDot className="mr-1 inline text-amber-400" size={13} />
-                  12 Chakras · 6 ragas per Chakra · 72 Melakarta ragas
-                </div>
-
-                {/* Selected Chakra Ragas */}
-                {selectedChakra !== null && (
-                  <div className="mx-auto mt-10 max-w-4xl rounded-3xl border border-amber-400/30 bg-gradient-to-br from-[#17243b] to-[#0e182b] p-5 shadow-xl shadow-black/20 sm:p-8">
-                    <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-                      <div>
-                        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">
-                          Selected Chakra
-                        </p>
-
-                        <h3 className="mt-1 text-2xl font-bold text-white">
-                          {CHAKRAS[selectedChakra]} Chakra
-                        </h3>
-
-                        <p className="mt-1 text-sm text-slate-400">
-                          Melakarta numbers{' '}
-                          {getChakraRange(selectedChakra).start}–
-                          {getChakraRange(selectedChakra).end}
-                        </p>
-                      </div>
-
-                      <button
-                        onClick={() => {
-                          setSelectedChakra(null)
-                          setSelectedRaga(null)
-                        }}
-                        className="rounded-full border border-slate-600 p-2 text-slate-400 transition hover:border-amber-400 hover:text-amber-300"
-                        aria-label="Close Chakra selection"
-                      >
-                        <X size={18} />
-                      </button>
-                    </div>
-
-                    {chakraRagas.length === 0 ? (
-                      <p className="rounded-xl bg-black/20 p-5 text-center text-sm text-slate-400">
-                        Chakra selected. Its raga records have not loaded from the catalogue.
-                      </p>
-                    ) : (
-                      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                        {chakraRagas.map((raga) => (
-                          <button
-                            key={raga.name}
-                            onClick={() => openRaga(raga)}
-                            className={`rounded-2xl border p-4 text-left transition-all hover:-translate-y-1 hover:border-amber-300/70 hover:bg-amber-400/10 ${
-                              selectedRaga?.name === raga.name
-                                ? 'border-amber-300 bg-amber-400/10'
-                                : 'border-slate-700 bg-[#0d1729]'
-                            }`}
-                          >
-                            <div className="mb-2 flex items-center justify-between">
-                              <span className="text-xs font-semibold text-amber-400">
-                                Melakarta {raga.melakarta_number}
-                              </span>
-                              <Music2 size={16} className="text-amber-300" />
-                            </div>
-
-                            <h4 className="font-semibold text-white">
-                              {raga.name}
-                            </h4>
-
-                            <p className="mt-2 text-xs text-slate-400">
-                              View raga details →
-                            </p>
-                          </button>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                )}
-              </section>
-            )}
-
-            {/* Raga Details */}
-            {selectedRaga && (
-              <section className="mb-8 rounded-3xl border border-amber-400/30 bg-gradient-to-br from-[#192740] to-[#101a2d] p-6 shadow-xl shadow-black/20 sm:p-8">
-                <div className="mb-5 flex items-start justify-between gap-4">
-                  <div>
-                    <div className="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-amber-400">
-                      <BookOpen size={15} />
-                      Raga Details
-                    </div>
-
-                    <h2 className="text-2xl font-bold text-white sm:text-3xl">
-                      {selectedRaga.name}
-                    </h2>
-
-                    {selectedRaga.melakarta_number !== null && (
-                      <p className="mt-2 text-sm text-amber-300">
-                        Melakarta {selectedRaga.melakarta_number}
-                        {' · '}
-                        {getChakraName(
-                          selectedRaga.melakarta_number,
-                          selectedRaga.chakra
-                        )}{' '}
-                        Chakra
-                      </p>
-                    )}
-                  </div>
-
-                  <button
-                    onClick={() => setSelectedRaga(null)}
-                    className="rounded-full border border-slate-600 p-2 text-slate-400 transition hover:border-amber-400 hover:text-amber-300"
-                    aria-label="Close raga details"
-                  >
-                    <X size={18} />
-                  </button>
-                </div>
-
-                <div className="grid gap-4 md:grid-cols-2">
-                  <div className="rounded-2xl border border-slate-700 bg-[#0b1527] p-5">
-                    <div className="mb-3 flex items-center gap-2 text-sm font-semibold text-emerald-300">
-                      <ArrowUp size={17} />
-                      Arohanam
-                    </div>
-                    <p className="text-lg font-medium leading-8 text-white">
-                      {selectedRaga.arohanam || 'Not available'}
-                    </p>
-                  </div>
-
-                  <div className="rounded-2xl border border-slate-700 bg-[#0b1527] p-5">
-                    <div className="mb-3 flex items-center gap-2 text-sm font-semibold text-sky-300">
-                      <ArrowDown size={17} />
-                      Avarohanam
-                    </div>
-                    <p className="text-lg font-medium leading-8 text-white">
-                      {selectedRaga.avarohanam || 'Not available'}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="mt-4 rounded-2xl border border-slate-700 bg-[#0b1527] p-5">
-                  <h4 className="mb-2 text-sm font-semibold text-amber-300">
-                    Characteristics
-                  </h4>
-                  <p className="text-sm leading-7 text-slate-300">
-                    {selectedRaga.notes || 'No additional notes available.'}
-                  </p>
-                </div>
-
-                {selectedRaga.aliases?.length > 0 && (
-                  <div className="mt-4">
-                    <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
-                      Also known as
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      {selectedRaga.aliases.map((alias) => (
-                        <span
-                          key={alias}
-                          className="rounded-full border border-slate-700 bg-[#0b1527] px-3 py-1.5 text-xs text-slate-300"
-                        >
-                          {alias}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
-                <p className="mt-5 text-xs text-slate-500">
-                  Category: {selectedRaga.category}
-                </p>
-              </section>
-            )}
-
-            {/* Search and Filter Results */}
-            {!showWheel && (
-              <div className="mb-5">
-                <h2 className="text-xl font-semibold text-white">
-                  Raga Results
-                </h2>
-                <p className="mt-1 text-sm text-slate-400">
-                  {filteredRagas.length} ragas found
-                </p>
+            {chakraLoading && (
+              <div className="flex items-center justify-center gap-3 py-10 text-[#9a7138]">
+                <Loader2 className="animate-spin" size={21} />
+                Loading the six Melakarta ragas...
               </div>
             )}
 
-            {filteredRagas.length > 0 && (
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {filteredRagas.map((raga) => (
+            {chakraError && (
+              <p className="rounded-xl bg-red-50 p-4 text-sm text-red-700">
+                {chakraError}
+              </p>
+            )}
+
+            {!chakraLoading && !chakraError && chakraRagas.length === 0 && (
+              <p className="rounded-xl bg-[#f7f0e6] p-5 text-center text-sm text-[#81756a]">
+                No Melakarta records were returned for this Chakra.
+              </p>
+            )}
+
+            {!chakraLoading && !chakraError && chakraRagas.length > 0 && (
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {chakraRagas.map((raga) => (
                   <button
                     key={raga.name}
+                    type="button"
                     onClick={() => openRaga(raga)}
-                    className={`rounded-2xl border p-5 text-left transition-all hover:-translate-y-1 hover:border-amber-400/60 hover:bg-[#17243b] ${
+                    className={`rounded-2xl border p-4 text-left transition-all hover:-translate-y-1 hover:border-[#b58b4d] hover:bg-[#f4eadb] ${
                       selectedRaga?.name === raga.name
-                        ? 'border-amber-400 bg-[#17243b]'
-                        : 'border-slate-700 bg-[#111c32]'
+                        ? 'border-[#9a7138] bg-[#f4eadb]'
+                        : 'border-[#e5d9c8] bg-[#fbf7f0]'
                     }`}
                   >
-                    <div className="mb-3 flex items-center justify-between">
-                      <span className="rounded-full border border-amber-400/20 bg-amber-400/10 px-3 py-1 text-xs font-medium text-amber-300">
-                        {raga.category}
-                      </span>
-                      <Music2 size={18} className="text-amber-300" />
-                    </div>
-
-                    <h3 className="text-lg font-semibold text-white">
-                      {raga.name}
-                    </h3>
-
-                    {raga.melakarta_number !== null && (
-                      <p className="mt-2 text-xs text-amber-300">
+                    <div className="mb-2 flex items-center justify-between">
+                      <span className="text-xs font-semibold text-[#9a7138]">
                         Melakarta {raga.melakarta_number}
-                        {' · '}
-                        {getChakraName(
-                          raga.melakarta_number,
-                          raga.chakra
-                        )}{' '}
-                        Chakra
-                      </p>
-                    )}
-
-                    <p className="mt-3 line-clamp-2 text-sm leading-6 text-slate-400">
-                      {raga.notes}
-                    </p>
-
-                    <p className="mt-4 text-xs font-semibold text-amber-300">
-                      Explore raga →
+                      </span>
+                      <Music2 size={16} className="text-[#9a7138]" />
+                    </div>
+                    <h4 className="font-semibold text-[#552033]">
+                      {raga.name}
+                    </h4>
+                    <p className="mt-2 text-xs text-[#81756a]">
+                      Explore raga and janya family →
                     </p>
                   </button>
                 ))}
               </div>
             )}
+          </section>
+        )}
 
-            {filteredRagas.length === 0 && (
-              <div className="rounded-2xl border border-slate-700 bg-[#111c32] px-5 py-14 text-center">
-                <Music2 className="mx-auto mb-4 text-slate-500" size={32} />
-                <h3 className="text-lg font-semibold text-white">
-                  No ragas found
-                </h3>
-                <p className="mt-2 text-sm text-slate-400">
-                  Try a different search term or clear your filters.
+        {/* Search results: shown only after an explicit search */}
+        {submittedQuery && !searchLoading && !searchError && (
+          <section className="mx-auto mb-8 max-w-5xl">
+            <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 className="text-xl font-semibold text-[#552033]">
+                  Search results
+                </h2>
+                <p className="mt-1 text-sm text-[#81756a]">
+                  {searchResults.length} matching catalogue records for "{submittedQuery}"
                 </p>
-                <button
-                  onClick={clearFilters}
-                  className="mt-5 rounded-xl bg-amber-400 px-5 py-2.5 text-sm font-semibold text-[#101a2b] transition hover:bg-amber-300"
-                >
-                  Clear filters
-                </button>
+              </div>
+
+              <button
+                type="button"
+                onClick={clearSearch}
+                className="inline-flex items-center gap-2 rounded-xl border border-[#e5d9c8] bg-white px-4 py-2 text-sm text-[#81756a] transition hover:border-[#9a7138] hover:text-[#76283e]"
+              >
+                <X size={15} />
+                Clear search
+              </button>
+            </div>
+
+            {searchResults.length > 1 && !selectedRaga && (
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {searchResults.map((raga) => {
+                  const parents = getParentNumbers(raga)
+
+                  return (
+                    <button
+                      key={raga.name}
+                      type="button"
+                      onClick={() => openRaga(raga)}
+                      className="rounded-2xl border border-[#e5d9c8] bg-[#fffdf9] p-5 text-left transition-all hover:-translate-y-1 hover:border-[#b58b4d] hover:bg-[#f5eadb]"
+                    >
+                      <div className="mb-3 flex items-center justify-between">
+                        <span className="rounded-full border border-[#e4d5bd] bg-[#f4eadb] px-3 py-1 text-xs font-medium text-[#9a7138]">
+                          {raga.category}
+                        </span>
+                        <Music2 size={18} className="text-[#9a7138]" />
+                      </div>
+
+                      <h3 className="text-lg font-semibold text-[#552033]">
+                        {raga.name}
+                      </h3>
+
+                      {raga.melakarta_number != null ? (
+                        <p className="mt-2 text-xs text-[#9a7138]">
+                          Melakarta {raga.melakarta_number}
+                        </p>
+                      ) : parents.length > 0 ? (
+                        <p className="mt-2 text-xs text-[#9a7138]">
+                          Parent Melakarta: {parents.join(', ')}
+                        </p>
+                      ) : null}
+
+                      <p className="mt-4 text-xs font-semibold text-[#9a7138]">
+                        Explore raga →
+                      </p>
+                    </button>
+                  )
+                })}
               </div>
             )}
-          </>
+
+            {searchResults.length === 0 && !selectedRaga && (
+              <div className="rounded-2xl border border-[#e5d9c8] bg-[#fffdf9] px-5 py-12 text-center">
+                <Music2 className="mx-auto mb-4 text-[#938575]" size={32} />
+                <h3 className="text-lg font-semibold text-[#552033]">
+                  No ragas found
+                </h3>
+                <p className="mt-2 text-sm text-[#81756a]">
+                  Check the spelling or try another Carnatic raga name.
+                </p>
+              </div>
+            )}
+          </section>
         )}
+
+        {/* Selected Raga Details */}
+        {selectedRaga && (
+          <section className="mx-auto mb-8 max-w-5xl rounded-3xl border border-[#d8c5a7] bg-gradient-to-br from-[#fffaf2] to-[#f3e8d8] p-6 shadow-xl shadow-black/10 sm:p-8">
+            <div className="mb-5 flex items-start justify-between gap-4">
+              <div>
+                <div className="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#9a7138]">
+                  <BookOpen size={15} />
+                  Raga Details
+                </div>
+
+                <h2 className="text-2xl font-bold text-[#552033] sm:text-3xl">
+                  {selectedRaga.name}
+                </h2>
+
+                {selectedRaga.melakarta_number != null && (
+                  <p className="mt-2 text-sm text-[#9a7138]">
+                    Melakarta {selectedRaga.melakarta_number}
+                    {' · '}
+                    {getChakraName(
+                      selectedRaga.melakarta_number,
+                      selectedRaga.chakra
+                    )}{' '}
+                    Chakra
+                  </p>
+                )}
+
+                {selectedIsJanya && selectedParents.length > 0 && (
+                  <div className="mt-3 flex flex-wrap items-center gap-2 text-sm text-[#8a693c]">
+                    <GitBranch size={15} />
+                    <span>Parent Melakarta:</span>
+                    {selectedParents.map((number) => (
+                      <button
+                        key={number}
+                        type="button"
+                        onClick={() => selectParentMelakarta(number)}
+                        className="rounded-full border border-[#d8c5a7] bg-white/70 px-3 py-1 font-semibold transition hover:border-[#9a7138] hover:text-[#76283e]"
+                      >
+                        {number}
+                      </button>
+                    ))}
+                  </div>
+                )}
+
+                {selectedClassification && (
+                  <span className="mt-3 inline-flex rounded-full border border-[#d8c5a7] bg-white/70 px-3 py-1 text-xs font-medium text-[#8a693c]">
+                    {selectedClassification}
+                  </span>
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setSelectedRaga(null)}
+                className="rounded-full border border-[#d8c7ae] p-2 text-[#81756a] transition hover:border-[#9a7138] hover:text-[#9a7138]"
+                aria-label="Close raga details"
+              >
+                <X size={18} />
+              </button>
+            </div>
+
+            {/* Arohanam and Avarohanam */}
+            <div className="grid gap-4 md:grid-cols-2">
+              <div className="rounded-2xl border border-[#e5d9c8] bg-[#fbf7f0] p-5">
+                <div className="mb-3 flex items-center gap-2 text-sm font-semibold text-[#8a693c]">
+                  <ArrowUp size={17} />
+                  Arohanam
+                </div>
+                <p className="text-lg font-medium leading-8 text-[#552033]">
+                  {selectedRaga.arohanam || 'Not yet verified / unavailable'}
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-[#e5d9c8] bg-[#fbf7f0] p-5">
+                <div className="mb-3 flex items-center gap-2 text-sm font-semibold text-[#8a693c]">
+                  <ArrowDown size={17} />
+                  Avarohanam
+                </div>
+                <p className="text-lg font-medium leading-8 text-[#552033]">
+                  {selectedRaga.avarohanam || 'Not yet verified / unavailable'}
+                </p>
+              </div>
+            </div>
+
+            {/* Characteristics */}
+            <div className="mt-4 rounded-2xl border border-[#e5d9c8] bg-[#fbf7f0] p-5">
+              <h4 className="mb-2 text-sm font-semibold text-[#9a7138]">
+                Characteristics
+              </h4>
+              <p className="text-sm leading-7 text-[#66584d]">
+                {selectedRaga.notes || 'No additional notes available.'}
+              </p>
+            </div>
+
+            {/* Janya family for a Melakarta */}
+            {selectedRaga.melakarta_number != null && (
+              <div className="mt-5 rounded-2xl border border-[#b58a45]/40 bg-[#fffaf2] p-5">
+                <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <h4 className="text-lg font-semibold text-[#4b2030]">
+                      Janya Raga Family
+                    </h4>
+                    <p className="mt-1 text-xs text-[#88796d]">
+                      Available Carnatic janya associations for {selectedRaga.name}
+                    </p>
+                  </div>
+
+                  <span className="rounded-full bg-[#b58a45]/10 px-3 py-1 text-xs font-semibold text-[#9b7132]">
+                    {janyaRagas.length} records
+                  </span>
+                </div>
+
+                {janyaLoading && (
+                  <div className="flex items-center justify-center gap-2 py-5 text-sm text-[#9a7138]">
+                    <Loader2 size={17} className="animate-spin" />
+                    Loading janya family...
+                  </div>
+                )}
+
+                {janyaError && (
+                  <p className="py-4 text-sm text-red-600">
+                    {janyaError}
+                  </p>
+                )}
+
+                {!janyaLoading && !janyaError && janyaRagas.length === 0 && (
+                  <p className="py-4 text-sm text-[#88796d]">
+                    No janya records have been added for this Melakarta yet.
+                  </p>
+                )}
+
+                {!janyaLoading && !janyaError && janyaRagas.length > 0 && (
+                  <>
+                    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                      {visibleJanyas.map((janya) => (
+                        <button
+                          key={janya.name}
+                          type="button"
+                          onClick={() => openRaga(janya)}
+                          className="rounded-xl border border-[#dfd2c1] bg-[#f7f0e6] p-4 text-left transition hover:border-[#9b7132] hover:bg-[#f1e5d5]"
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-semibold text-[#4b2030]">
+                              {janya.name}
+                            </span>
+                            <Music2 size={16} className="shrink-0 text-[#9b7132]" />
+                          </div>
+                          <p className="mt-2 text-xs text-[#88796d]">
+                            View raga details →
+                          </p>
+                        </button>
+                      ))}
+                    </div>
+
+                    {janyaRagas.length > FEATURED_JANYA_COUNT && (
+                      <button
+                        type="button"
+                        onClick={() => setShowAllJanyas((value) => !value)}
+                        className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#d8c5a7] bg-white/70 px-4 py-3 text-sm font-semibold text-[#76283e] transition hover:border-[#9a7138] hover:bg-[#f7f0e6]"
+                      >
+                        {showAllJanyas ? (
+                          <>
+                            <ChevronUp size={17} />
+                            Show featured ragas
+                          </>
+                        ) : (
+                          <>
+                            <ChevronDown size={17} />
+                            View all {janyaRagas.length} janya ragas
+                          </>
+                        )}
+                      </button>
+                    )}
+                  </>
+                )}
+              </div>
+            )}
+
+            {/* Aliases */}
+            {selectedRaga.aliases?.length > 0 && (
+              <div className="mt-4">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-[#938575]">
+                  Also known as
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {selectedRaga.aliases.map((alias) => (
+                    <span
+                      key={alias}
+                      className="rounded-full border border-[#e5d9c8] bg-[#fbf7f0] px-3 py-1.5 text-xs text-[#66584d]"
+                    >
+                      {alias}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Source */}
+            {selectedRaga.source && (
+              <div className="mt-4">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-[#938575]">
+                  Reference
+                </p>
+
+                {isWebUrl(selectedRaga.source) ? (
+                  <a
+                    href={selectedRaga.source}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 break-all text-xs text-[#9a7138] underline underline-offset-2 hover:text-[#76283e]"
+                  >
+                    View source <ExternalLink size={13} />
+                  </a>
+                ) : (
+                  <p className="text-xs leading-6 text-[#81756a]">
+                    {selectedRaga.source}
+                  </p>
+                )}
+              </div>
+            )}
+
+            <p className="mt-5 text-xs text-[#938575]">
+              Category: {selectedRaga.category}
+            </p>
+          </section>
+        )}
+
+        {/* Search result with one non-exact match */}
+        {submittedQuery &&
+          !searchLoading &&
+          !searchError &&
+          searchResults.length === 1 &&
+          !selectedRaga && (
+            <div className="mx-auto max-w-5xl rounded-2xl border border-[#e5d9c8] bg-[#fffdf9] p-5 text-center">
+              <p className="text-sm text-[#81756a]">
+                One matching raga was found. Select it to view its details.
+              </p>
+              <button
+                type="button"
+                onClick={() => openRaga(searchResults[0])}
+                className="mt-3 font-semibold text-[#76283e] hover:underline"
+              >
+                {searchResults[0].name} →
+              </button>
+            </div>
+          )}
       </div>
     </div>
   )
