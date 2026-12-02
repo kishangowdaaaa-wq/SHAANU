@@ -1,0 +1,55 @@
+{
+  "source_file": "data\\staging\\all_melakarta_ragas.json",
+  "output_file": "data\\staging\\all_melakarta_ragas_clean.json",
+  "page_range": [
+    64,
+    277
+  ],
+  "entries": 4114,
+  "variants": 5381,
+  "removed_entries": 473,
+  "removed_variants": 0,
+  "removed_entry_names_sample": [
+    "Kalyan",
+    "Bilawal",
+    "Kamaj",
+    "Bhairav",
+    "Bhairavi",
+    "Asaveri",
+    "Thodi",
+    "Purvi",
+    "Marva",
+    "Kapi",
+    "Abhogi Kanada",
+    "Adbutkalyan",
+    "Alaiya Bilawal",
+    "Ambika",
+    "Anand, Anandkalyan.",
+    "Audhava Bilawal",
+    "Bagaesree",
+    "Bagaesrae Kanada",
+    "Bahar",
+    "Bairagi Bhairav",
+    "Bangla Bhairav",
+    "Basant",
+    "Basant Mukhari",
+    "Bhativari",
+    "Bhativari",
+    "Bhimplasi",
+    "Bhoop",
+    "Suddhakalyan",
+    "Bhoop Kalyan",
+    "Bibhas"
+  ],
+  "removed_variants_sample": [],
+  "yazhisai_arasu": {
+    "arohanam": "S G M P N S",
+    "avarohanam": "S N P M G R S",
+    "source_codes": [
+      "AB"
+    ],
+    "pages": [
+      277
+    ]
+  }
+}

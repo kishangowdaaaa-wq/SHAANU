@@ -1,0 +1,6704 @@
+[
+  {
+    "raga": "Bhogi",
+    "melakarta": 7,
+    "variant": 3,
+    "issues": [
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      76
+    ],
+    "arohanam_raw": "S G M P D N D S S",
+    "avarohanam_raw": "N D P M·G RS"
+  },
+  {
+    "raga": "Panchamam (Ahiri)",
+    "melakarta": 8,
+    "variant": 1,
+    "issues": [
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      81
+    ],
+    "arohanam_raw": "R S G M P N S S",
+    "avarohanam_raw": "N D P M G R S V &"
+  },
+  {
+    "raga": "Meghavali",
+    "melakarta": 15,
+    "variant": 1,
+    "issues": [
+      "Missing source code"
+    ],
+    "pages": [
+      104
+    ],
+    "arohanam_raw": "S R M P D N S S",
+    "avarohanam_raw": "N D N P M R M"
+  },
+  {
+    "raga": "Swarashtra",
+    "melakarta": 16,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      113
+    ],
+    "arohanam_raw": "S R G M P D N S (BOTH KAISIKA & KAKALI",
+    "avarohanam_raw": "S N D P M G R S NISHADA USED)"
+  },
+  {
+    "raga": "Malkali",
+    "melakarta": 20,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      126
+    ],
+    "arohanam_raw": "S G M -P P - G M - N D - S",
+    "avarohanam_raw": "S G N S - S N D M P P M P G M S"
+  },
+  {
+    "raga": "Phala Ranjani",
+    "melakarta": 22,
+    "variant": 1,
+    "issues": [
+      "Missing source code"
+    ],
+    "pages": [
+      143
+    ],
+    "arohanam_raw": "S G M P M D S",
+    "avarohanam_raw": "S N D P M G M R S"
+  },
+  {
+    "raga": "Suddha Hindolam",
+    "melakarta": 22,
+    "variant": 1,
+    "issues": [
+      "Missing source code"
+    ],
+    "pages": [
+      145
+    ],
+    "arohanam_raw": "S G M D N S",
+    "avarohanam_raw": "S N D M G S"
+  },
+  {
+    "raga": "Navaneetha Pancha",
+    "melakarta": 24,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      149
+    ],
+    "arohanam_raw": "am S G M D P D N S",
+    "avarohanam_raw": "S N P M R S"
+  },
+  {
+    "raga": "Aparupam",
+    "melakarta": 28,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      159
+    ],
+    "arohanam_raw": "CHAYALAKA RAGA NATTAKURINJI, HARIKAMBOJI,",
+    "avarohanam_raw": "KAMAS CHAYA"
+  },
+  {
+    "raga": "Chenchu Kamboji",
+    "melakarta": 28,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      161
+    ],
+    "arohanam_raw": "G R G M P M",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Sankara Lalith",
+    "melakarta": 29,
+    "variant": 1,
+    "issues": [
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      182
+    ],
+    "arohanam_raw": "S R G M M D N S",
+    "avarohanam_raw": "S N D M M G R S M Prathimadyamam"
+  },
+  {
+    "raga": "Indhu Kesari",
+    "melakarta": 53,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      236
+    ],
+    "arohanam_raw": "Chayalaka Raga",
+    "avarohanam_raw": "—"
+  },
+  {
+    "raga": "Anandhi",
+    "melakarta": 65,
+    "variant": 1,
+    "issues": [
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      262
+    ],
+    "arohanam_raw": "D N S M M P D N P D M P S",
+    "avarohanam_raw": "N S - S - N P - D M - P - G M D P"
+  },
+  {
+    "raga": "Anandh Kalyani",
+    "melakarta": 65,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      262
+    ],
+    "arohanam_raw": "D N S - M M P - D N P - -D M P S",
+    "avarohanam_raw": "N S - S - N P - D M - P - G M D P"
+  },
+  {
+    "raga": "Nand",
+    "melakarta": 65,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      264
+    ],
+    "arohanam_raw": "D N S H - M M P - D N P - D M P S",
+    "avarohanam_raw": "N S - S - N P - D M - P G - M P S"
+  },
+  {
+    "raga": "Anjanaadri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code"
+    ],
+    "pages": [
+      276
+    ],
+    "arohanam_raw": "S G M P D N S",
+    "avarohanam_raw": "S N P M G R S"
+  },
+  {
+    "raga": "Priyasri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      276
+    ],
+    "arohanam_raw": "S R G M M D N S",
+    "avarohanam_raw": "S N D M M G R S M Prathi Madyama"
+  },
+  {
+    "raga": "Yazhisai Arasu",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      277,
+      278
+    ],
+    "arohanam_raw": "S G M P N S * * * RAGAS ALLIED OR",
+    "avarohanam_raw": "S N P M G R S EQUIVALENT"
+  },
+  {
+    "raga": "Kalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Mecha Kalyani"
+  },
+  {
+    "raga": "Bilawal",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Dheera Sankarabaranam"
+  },
+  {
+    "raga": "Kamaj",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Hari Kambhoji"
+  },
+  {
+    "raga": "Bhairav",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Mayamalava Gowla"
+  },
+  {
+    "raga": "Bhairavi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "8",
+    "avarohanam_raw": "Hanuma Thodi"
+  },
+  {
+    "raga": "Asaveri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Nata Bairavi"
+  },
+  {
+    "raga": "Thodi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "45",
+    "avarohanam_raw": "Subhapanthuvarali"
+  },
+  {
+    "raga": "Purvi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "51",
+    "avarohanam_raw": "Kamavardani"
+  },
+  {
+    "raga": "Marva",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "53",
+    "avarohanam_raw": "Gamanasrama"
+  },
+  {
+    "raga": "Kapi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Karaharapriya"
+  },
+  {
+    "raga": "Abhogi Kanada",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Abhogi"
+  },
+  {
+    "raga": "Adbutkalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Niroshta"
+  },
+  {
+    "raga": "Alaiya Bilawal",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Bilahari"
+  },
+  {
+    "raga": "Ambika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "59",
+    "avarohanam_raw": "Dharmavati"
+  },
+  {
+    "raga": "Anand, Anandkalyan.",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "Nand 65",
+    "avarohanam_raw": "Anand, Anandkalyan"
+  },
+  {
+    "raga": "Audhava Bilawal",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Lalitha, Hindolam (Type"
+  },
+  {
+    "raga": "Bagaesree",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Bagaeshree-Suddha Bairavi"
+  },
+  {
+    "raga": "Bagaesrae Kanada",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Kanada"
+  },
+  {
+    "raga": "Bahar",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Kanada"
+  },
+  {
+    "raga": "Bairagi Bhairav",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "2",
+    "avarohanam_raw": "Revathi"
+  },
+  {
+    "raga": "Bangla Bhairav",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Kannada Bangala"
+  },
+  {
+    "raga": "Basant",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Vasantha"
+  },
+  {
+    "raga": "Basant Mukhari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "14",
+    "avarohanam_raw": "Vasantha Mukhari"
+  },
+  {
+    "raga": "Bhativari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Chaya Tarangini"
+  },
+  {
+    "raga": "Bhativari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Sama (Shyama)"
+  },
+  {
+    "raga": "Bhimplasi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Bhimpalas. Abheri"
+  },
+  {
+    "raga": "Bhoop",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Mohanam"
+  },
+  {
+    "raga": "Suddhakalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Mohanam"
+  },
+  {
+    "raga": "Bhoop Kalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Mohan Kalyan"
+  },
+  {
+    "raga": "Bibhas",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Bibhas"
+  },
+  {
+    "raga": "Bibhas",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Bhauli"
+  },
+  {
+    "raga": "Bibhas",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "53",
+    "avarohanam_raw": "Purvi Kalyani"
+  },
+  {
+    "raga": "Behag",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Behag"
+  },
+  {
+    "raga": "Brindavani Sarang",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Pushpalatika"
+  },
+  {
+    "raga": "Champok",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      278
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Balahamsa"
+  },
+  {
+    "raga": "& 3 Champakali",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "64",
+    "avarohanam_raw": "Ketaka Priya"
+  },
+  {
+    "raga": "Chanchaldas Malhar",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Aro, Madhyamavati Avro. Pushpalatika"
+  },
+  {
+    "raga": "Chandra Kauns",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Varam"
+  },
+  {
+    "raga": "Chaya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29 & 65",
+    "avarohanam_raw": "Begadasarang"
+  },
+  {
+    "raga": "Dheepak",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "51",
+    "avarohanam_raw": "Deepaka"
+  },
+  {
+    "raga": "Desh",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Kedara Gaula"
+  },
+  {
+    "raga": "Desh Goud",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Desya Gaula"
+  },
+  {
+    "raga": "Desakshi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Bilahari"
+  },
+  {
+    "raga": "Deshkar",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Mohanam"
+  },
+  {
+    "raga": "Devaranji",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Devaranji"
+  },
+  {
+    "raga": "Dhanasri (Bhimplas",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "type) 20 22",
+    "avarohanam_raw": "Aberi Karnataka Devagandhari"
+  },
+  {
+    "raga": "Dhanasari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "8",
+    "avarohanam_raw": "Dhanyasi"
+  },
+  {
+    "raga": "Durbari Kannada",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Durbari Kanada"
+  },
+  {
+    "raga": "Durga",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Suddha Saveri"
+  },
+  {
+    "raga": "Durga",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Matura Dhwani, Varam"
+  },
+  {
+    "raga": "Gara",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Dhana Kapi"
+  },
+  {
+    "raga": "Gauri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Gauri"
+  },
+  {
+    "raga": "Girija",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Vasantha"
+  },
+  {
+    "raga": "Gopi Kambhodi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Jaya Narayani"
+  },
+  {
+    "raga": "Gopikavasant",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Gopika Vasantha"
+  },
+  {
+    "raga": "Goud Sarang",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Goud Sarang"
+  },
+  {
+    "raga": "Gound Giri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Pushpalatika, Suddha Dhanyasi"
+  },
+  {
+    "raga": "Hamir Kalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Hamir Kalyani,"
+  },
+  {
+    "raga": "Hamsdhwani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Hamsadhwani,"
+  },
+  {
+    "raga": "Hamsakalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29 65",
+    "avarohanam_raw": "Hamsadhwani Kalyani"
+  },
+  {
+    "raga": "Hamsa Narayani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "51",
+    "avarohanam_raw": "Hamsa Narayani"
+  },
+  {
+    "raga": "Hema Kalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Begada"
+  },
+  {
+    "raga": "Hemant",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Hemant"
+  },
+  {
+    "raga": "Hindol",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Sunadavinodini"
+  },
+  {
+    "raga": "Kalavati",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "16",
+    "avarohanam_raw": "Malayamarutham"
+  },
+  {
+    "raga": "Hindusthani Kapi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Hindusthan Kapi"
+  },
+  {
+    "raga": "Jait",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "53",
+    "avarohanam_raw": "Gamanashrama"
+  },
+  {
+    "raga": "Jhaitkalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Mohanam"
+  },
+  {
+    "raga": "Jayajayavanti",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Javajavavanti (Dwijavanti)"
+  },
+  {
+    "raga": "Jayanth",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Javantasena"
+  },
+  {
+    "raga": "Jeevanpuri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Jounpuri, Suddha Desi"
+  },
+  {
+    "raga": "Jinjoti",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      279
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Jinjuti, Navroj"
+  },
+  {
+    "raga": "[ogid",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Padi"
+  },
+  {
+    "raga": "Kafi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Hindusthani Kapi"
+  },
+  {
+    "raga": "Kamalamanohari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "27",
+    "avarohanam_raw": "Kamala Manohari"
+  },
+  {
+    "raga": "Kokila Pancham",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "8",
+    "avarohanam_raw": "Prabhu Priya"
+  },
+  {
+    "raga": "Kedai",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Kedar - Neelambari"
+  },
+  {
+    "raga": "Gunasree",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Malahari"
+  },
+  {
+    "raga": "Kamajee",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Kamajee"
+  },
+  {
+    "raga": "Kusuma Ranjani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Gauli Panthu"
+  },
+  {
+    "raga": "Lavanti",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Suddha Saveri"
+  },
+  {
+    "raga": "Lalit",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "17 & 53",
+    "avarohanam_raw": "Surya Lalith"
+  },
+  {
+    "raga": "Lalita Pancham",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Lalitha Panchamam"
+  },
+  {
+    "raga": "Lankadhhan Sarang",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Sri, Kanakavarali, Suddha Velavali,"
+  },
+  {
+    "raga": "Madhumadsarang",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Madhyamavati"
+  },
+  {
+    "raga": "Madhyamadi Sarang",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Madhyamavati"
+  },
+  {
+    "raga": "Madhu Ranjani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "36 36 36",
+    "avarohanam_raw": "Udaya Ravi Chandrika Gambirnata Nata"
+  },
+  {
+    "raga": "Madhu Vanthi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "59",
+    "avarohanam_raw": "Dharmavati"
+  },
+  {
+    "raga": "Malakosh",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "8",
+    "avarohanam_raw": "Hindola"
+  },
+  {
+    "raga": "Malarani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "60",
+    "avarohanam_raw": "Hamsanadam"
+  },
+  {
+    "raga": "Manavi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Manavi"
+  },
+  {
+    "raga": "Mand",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Mand"
+  },
+  {
+    "raga": "Manohari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Manohari"
+  },
+  {
+    "raga": "Marga Behag",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Suddha Kosala"
+  },
+  {
+    "raga": "Megha Ranji",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Megha Ranjani"
+  },
+  {
+    "raga": "Multani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "45",
+    "avarohanam_raw": "Gamaka Samantham"
+  },
+  {
+    "raga": "Nagavari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Nagaswaravali"
+  },
+  {
+    "raga": "Nand",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Nand"
+  },
+  {
+    "raga": "Narayani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Narayani"
+  },
+  {
+    "raga": "Natabairav",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "27",
+    "avarohanam_raw": "Sarasangi"
+  },
+  {
+    "raga": "Natakuranji",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Natakurinji"
+  },
+  {
+    "raga": "Pahadi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Pahadi Mohana Kalyani"
+  },
+  {
+    "raga": "Palasi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Pushpalatika"
+  },
+  {
+    "raga": "Pancham Malakoh",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "[ayantasri"
+  },
+  {
+    "raga": "Paraju",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Parasu"
+  },
+  {
+    "raga": "Patadeep",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Patadeep"
+  },
+  {
+    "raga": "Patamanjari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      280
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Phalamanjari"
+  },
+  {
+    "raga": "Piloo",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Piloo"
+  },
+  {
+    "raga": "Pooria",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "53",
+    "avarohanam_raw": "Hamsa Nandi"
+  },
+  {
+    "raga": "Pooria Dhanashree",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "53",
+    "avarohanam_raw": "Hamsanandi- Kamavardni"
+  },
+  {
+    "raga": "Poorvi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Poorvi"
+  },
+  {
+    "raga": "Poorva Kalyani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "53",
+    "avarohanam_raw": "Poorvi Kalyani"
+  },
+  {
+    "raga": "Pratapavarali",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Pratapavarali"
+  },
+  {
+    "raga": "Pulindika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Nagavalli"
+  },
+  {
+    "raga": "Ravichandrika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Ravi Chandrika"
+  },
+  {
+    "raga": "Rudra Priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Rudra Priya"
+  },
+  {
+    "raga": "Sahana",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Sahana"
+  },
+  {
+    "raga": "Saindavi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Saindavi"
+  },
+  {
+    "raga": "Sindhura",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "22",
+    "avarohanam_raw": "Salaga Bairavi"
+  },
+  {
+    "raga": "Sanjh",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Sunada Vinodhini"
+  },
+  {
+    "raga": "Shankara",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Shankara"
+  },
+  {
+    "raga": "Shankaramohan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Shankara & Mohanam"
+  },
+  {
+    "raga": "Shobavari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Sutradari"
+  },
+  {
+    "raga": "Shree Kalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "64",
+    "avarohanam_raw": "Sarasvati"
+  },
+  {
+    "raga": "Shuddha Bibas",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "Type) 65",
+    "avarohanam_raw": "Mohanam"
+  },
+  {
+    "raga": "Suddha Bilaval",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Sankara Baranam"
+  },
+  {
+    "raga": "Shuddha Kalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Mohana Kalyani"
+  },
+  {
+    "raga": "Sindhu Bairavi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "10 63",
+    "avarohanam_raw": "Sindhu Bairavi Skanda Manorama"
+  },
+  {
+    "raga": "Sohoni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "53",
+    "avarohanam_raw": "Hamsanandi"
+  },
+  {
+    "raga": "Sorat",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Surati"
+  },
+  {
+    "raga": "Bairav",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "17",
+    "avarohanam_raw": "Sourashtram"
+  },
+  {
+    "raga": "Suhakannada",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Pushpalatika"
+  },
+  {
+    "raga": "Takka",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "15",
+    "avarohanam_raw": "Takka"
+  },
+  {
+    "raga": "Tilakkamod",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "27",
+    "avarohanam_raw": "Nalinakanti"
+  },
+  {
+    "raga": "Tilang",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "28",
+    "avarohanam_raw": "Tilang-36 Vedanta Gamana"
+  },
+  {
+    "raga": "Varati",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "52",
+    "avarohanam_raw": "Patalambari, Hamsanandi"
+  },
+  {
+    "raga": "Vibhavari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "2",
+    "avarohanam_raw": "Revati"
+  },
+  {
+    "raga": "Vyjayanthi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "59",
+    "avarohanam_raw": "Varata"
+  },
+  {
+    "raga": "Yamakalyan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "65",
+    "avarohanam_raw": "Yamuna Kalyani"
+  },
+  {
+    "raga": "Todi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "39",
+    "avarohanam_raw": "Varali"
+  },
+  {
+    "raga": "Ahimohini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Bairavi"
+  },
+  {
+    "raga": "Chapagantarava",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Chapagantarava"
+  },
+  {
+    "raga": "Indumati",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "51",
+    "avarohanam_raw": "Indumati"
+  },
+  {
+    "raga": "Kausika Dwani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "29",
+    "avarohanam_raw": "Dhaka"
+  },
+  {
+    "raga": "Malkali",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281
+    ],
+    "arohanam_raw": "20",
+    "avarohanam_raw": "Malkali"
+  },
+  {
+    "raga": "Suryakauns",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      281,
+      282
+    ],
+    "arohanam_raw": "23 Varja Ragas",
+    "avarohanam_raw": "Kamala by D. Pattammal"
+  },
+  {
+    "raga": "Kanakangi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Kanagasri",
+    "avarohanam_raw": "(Shubasri)"
+  },
+  {
+    "raga": "Rathnangi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Rathnasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ganamurthy",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Ganasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Vanaspathy",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Vanasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Manavathi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Manasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Thanarupi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Thanasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Senavati",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Sunadhasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Hanuma Thodi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Hanumasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Dhenuka",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Dhensri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Natakapriya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Natakasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kokilapriya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Kokilasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Roopavathi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Roopasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Gayakapriya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Gayakasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Vakulabharanam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Vakulasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Mayamalavagowla",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Mayasri",
+    "avarohanam_raw": "(Maya Lalith)"
+  },
+  {
+    "raga": "Chakravakam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Chakrasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Suryakantham",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Suryasri",
+    "avarohanam_raw": "(Surya Lalith)"
+  },
+  {
+    "raga": "Hatakambari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Hatasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Jhankaradhwani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Jhankarasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Natabhairavi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Natasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kiravani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Kiranasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kharaharapriya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Kharasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Gowrimanohari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Gowrisri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Varuna Priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Varuna Sri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Mararanjani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Marasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Charukesi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      282
+    ],
+    "arohanam_raw": "Charusri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Sarasangi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Sarasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Harikamboji",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Harisri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Dheerasankarabharana",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Dheerasri",
+    "avarohanam_raw": "(Sankara Lalith)"
+  },
+  {
+    "raga": "Naganandhini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Nagasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Yagapriya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Yagasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ragavardhini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Raghasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Gangeyabooshani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Gangasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Vaghadheeswari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Vaghasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Sulini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Sulasri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Chalanata",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Chalasri Nomenclature as OF KARNATAK 2. Vanaspathi-Bhanumathi V 1. Desyagauri",
+    "avarohanam_raw": "(Priya Sri) RAGAS - Desika Gauri"
+  },
+  {
+    "raga": "Karnataka Suddha",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Saveri- 2. Manavathi Saveri VI 1. Dhanarupi-",
+    "avarohanam_raw": "- Manoranjani Thanukirthi"
+  },
+  {
+    "raga": "Malayamarutham-Gauthami",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "1. Bhoga",
+    "avarohanam_raw": "Chintamani-Bhoga- ranjani"
+  },
+  {
+    "raga": "Phenadhyuthi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "3. Senagrani-Senavathi 4. Sindhugauri-Sindhu",
+    "avarohanam_raw": "Mukhari"
+  },
+  {
+    "raga": "Ratnavali-Rathnavari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "VIII 1. Ambhikai lalitha, 2. Amrutha",
+    "avarohanam_raw": "Priyan-Sukla- manjari Dhanyasi-Nadagiri,"
+  },
+  {
+    "raga": "Ganamurthi-Gana",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "Samavarali Samavarali,",
+    "avarohanam_raw": "Kalahamsa Gamini, Sama Vasantham."
+  },
+  {
+    "raga": "Madhu Ranjani-Sukuranjani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "3. Asaveri",
+    "avarohanam_raw": "-Kanakasaveri"
+  },
+  {
+    "raga": "Mangala Gaula-Mangalagauri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      283
+    ],
+    "arohanam_raw": "4. Bhaskaran-Kalasaveri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Desya Thodi-Renga",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Thodi, XIV 1. Ahiri Mallika",
+    "avarohanam_raw": "- Panchamam Chandhrika"
+  },
+  {
+    "raga": "Hanuma Thodi-jana",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Thodi 3. Chandrasekhara Thodi",
+    "avarohanam_raw": "Priya- Sri Kalkada"
+  },
+  {
+    "raga": "Hindolam- Adbhodham,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "5. Lasaki-Palini",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Khadgadharini-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "7. Thapam-Sudalaiyadi",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Khadyotha Priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Vitasokam XV 1. Anamayan-Binna",
+    "avarohanam_raw": "Kaisiki,"
+  },
+  {
+    "raga": "Rajachinthamani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Vasantha- lilavathi 2. Ardhradesi-Ardha",
+    "avarohanam_raw": "Nepala Gaula, Lalitha, Desi,"
+  },
+  {
+    "raga": "Lalitha Srikarni-Lalitha-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Mitrakirani,"
+  },
+  {
+    "raga": "Gaja Sri-Gaja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "3. Bauli-Bhoopalam,",
+    "avarohanam_raw": "Bibhasu,"
+  },
+  {
+    "raga": "Gangalan- Mathangagamani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Puranirmai"
+  },
+  {
+    "raga": "Madhava Kalyani-Niranjani,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "4. Brahma",
+    "avarohanam_raw": "Leela-Purvi Sindhu,"
+  },
+  {
+    "raga": "Maudha Dhanyasi-Muhurta",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "5. Chandrikadhavali- dhanyasi",
+    "avarohanam_raw": "Chandrika Gaula"
+  },
+  {
+    "raga": "Naga Sugandhi-Raga-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "6. Charuvardhani-Megha",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Nataka Thodi-Idaikkan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "7. Chayagula-Syaya",
+    "avarohanam_raw": "Gaula"
+  },
+  {
+    "raga": "Santhva Bhashini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Vijayanthi 8. Gopika",
+    "avarohanam_raw": "Kusumam-Mudavan"
+  },
+  {
+    "raga": "Natya Bharanam-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Natya 9. Giraja",
+    "avarohanam_raw": "- Vasantha Bauli"
+  },
+  {
+    "raga": "Kokila Priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "11. Hamsa",
+    "avarohanam_raw": "Manjari-Nasamanjari"
+  },
+  {
+    "raga": "Manmagan-Payasvini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Hasamanjari"
+  },
+  {
+    "raga": "Mukha Priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Priya 12. Krishnaveni-",
+    "avarohanam_raw": "Samanthadeeparam"
+  },
+  {
+    "raga": "Raubya-Raubya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "13. Kannadabangala-Saveri,",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Dheva Mukhari-Kalakanti",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "14. Lalitha-Nepala",
+    "avarohanam_raw": "Gaula,"
+  },
+  {
+    "raga": "Geya Hejjajji-Gayaka",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "Priya",
+    "avarohanam_raw": "Anamayan, Vinodhini,"
+  },
+  {
+    "raga": "jujahuli-jujavali",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Binna Kaisiki,"
+  },
+  {
+    "raga": "Kalkada - Kalthada",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      284
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Sevvazhi Palai"
+  },
+  {
+    "raga": "Mallikavasantham-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "2. Ashtavadam",
+    "avarohanam_raw": "- Bhagarathi"
+  },
+  {
+    "raga": "Mangala Kausika-Mangala-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "4. Bhairavi Kaisika 5. Gomethaka",
+    "avarohanam_raw": "- Kausikam Priya-Iarangi,"
+  },
+  {
+    "raga": "Mayamalavagaula-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "Indalam. 6. Gopikavasantham",
+    "avarohanam_raw": "Pannuvalatti. - Iavantha-"
+  },
+  {
+    "raga": "Nisakaran-Hamsa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "sri,"
+  },
+  {
+    "raga": "Pavini-Chandrachuda,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "8. Hindolam-Ramyamukhi.",
+    "avarohanam_raw": "Pancham Malakosh."
+  },
+  {
+    "raga": "Prataparanjani-Pratapa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "10. Kannadasalavi",
+    "avarohanam_raw": "- Kannada-"
+  },
+  {
+    "raga": "Rasa Sindhu-Santva",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "Kesari 11. Kamlatarangini-",
+    "avarohanam_raw": "Varnikadari"
+  },
+  {
+    "raga": "Saurashtram-Vyazha",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "Kurinji 12. Maruva",
+    "avarohanam_raw": "Ranjani-Rama- ranjani."
+  },
+  {
+    "raga": "Bhujangini-Kokilam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "13. Nata",
+    "avarohanam_raw": "Bhairavi-"
+  },
+  {
+    "raga": "Chakravakam-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "hini",
+    "avarohanam_raw": "Nari Ritigowla, Manji, Pudumalaipalai."
+  },
+  {
+    "raga": "Ganitha Vinodhini-Gunitha-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "14. Nutabhashitham-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Guha Priya-Gunapriya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "15. Raja",
+    "avarohanam_raw": "Mandari-Raja Manjari"
+  },
+  {
+    "raga": "Karna Bhushani-Karnika-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "16. Sarva 17. Saramathi 18. Sivakumpuri-",
+    "avarohanam_raw": "Gandhari- Swara- - Kalidasapriya, Thamohini"
+  },
+  {
+    "raga": "Haridharbaha-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Udayaravichandrika."
+  },
+  {
+    "raga": "Nagachandrika-Naga-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "XXI 1. Chandra-Kadaram,",
+    "avarohanam_raw": "Chandra-"
+  },
+  {
+    "raga": "Tuniradharani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "2. Kuvalayanandam- velavali, 3. Uka XXII ranjani 1. Abheri-Devagandharam,",
+    "avarohanam_raw": "kauns. Dipakam Vani- Vasantha-"
+  },
+  {
+    "raga": "Iankara Bramari-Iankara-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      285
+    ],
+    "arohanam_raw": "dwani 2. Andholika-",
+    "avarohanam_raw": "Vijayaganthi. Mayuradhwani,"
+  },
+  {
+    "raga": "Bhuyomathi-Lalitha-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "2. Varunanidhi-",
+    "avarohanam_raw": "Vasantha mukhari"
+  },
+  {
+    "raga": "Gopi Kambhoji-Jaya-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "XXV Samantha- 1. Charavathi",
+    "avarohanam_raw": "- Karadhvathi"
+  },
+  {
+    "raga": "Hindola Gamini-Madhura-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "mukhari"
+  },
+  {
+    "raga": "Inakara Priya-Sriranjini,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "4. Saradvathi",
+    "avarohanam_raw": "- Saradyuthi"
+  },
+  {
+    "raga": "Janandholika-Janadholi.",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "XXVI 1. Charukesi-",
+    "avarohanam_raw": "Tarangini"
+  },
+  {
+    "raga": "Kalika-Maddimavarali,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "2. Chitswarupi-Chitraswarupi",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Pushpalatika-Pushpalata,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "3. Komalangi-Soman",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kodumugan-Nadatarangini,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "4. Maravi",
+    "avarohanam_raw": "- Marupi"
+  },
+  {
+    "raga": "Kundamalika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "XXVII",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Mahanandi -Sangrananda-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "1. Kedarnatta-Kesaranatta priya 2. Komalangi-",
+    "avarohanam_raw": "Sarasanana"
+  },
+  {
+    "raga": "Manohari-Omkari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "3. Sarasangi",
+    "avarohanam_raw": "- Sourasena"
+  },
+  {
+    "raga": "Mayapratipa-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "4. Vidambamathi",
+    "avarohanam_raw": "- Vidamba"
+  },
+  {
+    "raga": "Madhyamavathi-Madhya-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "XXVIII",
+    "avarohanam_raw": "Chandrahasitham,"
+  },
+  {
+    "raga": "Nirvitham-Nirmitham",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Nata Kurinji,"
+  },
+  {
+    "raga": "Salaga Bhairavi-Pancham",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Vara Vardhini,"
+  },
+  {
+    "raga": "Suddha Dhanyasi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "2. Andhali-Andholi",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Varam-Suddhahindolam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "3. Andholika- 4. Bahudari 5. Balahamsa-Champak 6. Chandra",
+    "avarohanam_raw": "Mayuradwani - Bahudaya, Ganavaridhi Herali-Manda- herali"
+  },
+  {
+    "raga": "Ambamanohari-Gaurilalitha",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "7. Dwijavanthi-Jujavanthi",
+    "avarohanam_raw": "Ragapancharam,"
+  },
+  {
+    "raga": "Gauri Manohari-Gauri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Rajamanjari."
+  },
+  {
+    "raga": "Gambirani -Gamabarani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Purna Kambhoj"
+  },
+  {
+    "raga": "Hamsa Deepakam-Hasya-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "10. Indugaulika-Indukausika",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kamala-Lavanika,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      286
+    ],
+    "arohanam_raw": "Surya- kauns 12. Kamas-Karnataka",
+    "avarohanam_raw": "Darardhari, Ragaprata Kamas, Manohari,"
+  },
+  {
+    "raga": "Khamboji-Thakkesi,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "13. Ianaranjani-Ianasa",
+    "avarohanam_raw": "Ranjani,"
+  },
+  {
+    "raga": "Kanaka Chandrika-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "14. Karnataka",
+    "avarohanam_raw": "Kannada -Hemant,"
+  },
+  {
+    "raga": "Karanjakam-Sakunthalavarali",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "16. Neelambari-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kedaragaula-Gandhara-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "17. Navroj-Biyandai",
+    "avarohanam_raw": "Megharagakurinji Gandharam, Kolli."
+  },
+  {
+    "raga": "Muduvan-Gopika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "Kusumam, 18. Pateeradhwani.",
+    "avarohanam_raw": "Pateeravani,"
+  },
+  {
+    "raga": "Nartaki-Iana",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "19. Purna",
+    "avarohanam_raw": "Katikam- Purapurika, Pazhampanjaram."
+  },
+  {
+    "raga": "Narayani-Sudha,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "21. Sarva",
+    "avarohanam_raw": "Rathi-Swara Rathi,"
+  },
+  {
+    "raga": "Ragam-Sarva",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "22. Vira",
+    "avarohanam_raw": "Sankarabaranam-"
+  },
+  {
+    "raga": "Sama- Natanarayani.",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Rukmadhwaja."
+  },
+  {
+    "raga": "Yadhukula Kambhoji-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "2. Naganandini-Samantham,",
+    "avarohanam_raw": "Trilochana Priya."
+  },
+  {
+    "raga": "Anandarupam-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "XXXI 2. Kalahamsa-Yogini",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Bhavabaranam-Iankarasila.",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "3. Yaga Vinodhini, XXXII 1. Ragachudamani-Ragavardini",
+    "avarohanam_raw": "Priya-Kalavathi"
+  },
+  {
+    "raga": "Bilawali-Bhoop",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "1. Gangeyabhushani-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Bhadragandhari-Mayuran",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Githamurthi,"
+  },
+  {
+    "raga": "Bhuvanasudaram-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "2. Nagahindolam-",
+    "avarohanam_raw": "Gangatarangini."
+  },
+  {
+    "raga": "Bhoop- Dheshkar",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Nadahindolam"
+  },
+  {
+    "raga": "Chengalvarai",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "XXXIV",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Chandra Kauns-Kadaram,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "1. Maghadi-Srutinata,",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Chandrika- Purnachandrika,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Chaya Nattai,"
+  },
+  {
+    "raga": "Durga- Pazham",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "2. Suddha",
+    "avarohanam_raw": "Kampitham-"
+  },
+  {
+    "raga": "Dheera Sankarabaranam-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "3. Vagadheeswari-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Daka-Kausikadhwani,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      287
+    ],
+    "arohanam_raw": "4. Vikavathi-Vivadiva",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Nalina Mukhi-Nalina",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "Sukhi 4. Raghupriya-Ravi XLIII",
+    "avarohanam_raw": "Priya"
+  },
+  {
+    "raga": "Hamsa Gantana-Hamsa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "1. Devakeernava",
+    "avarohanam_raw": "- Dhruva"
+  },
+  {
+    "raga": "Kinnaravali-Mrudani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "2. Kala",
+    "avarohanam_raw": "Vasantham-Kalika"
+  },
+  {
+    "raga": "Mrugendra-Mrugendrama-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "Vasantham,",
+    "avarohanam_raw": "Kali Vasantham,"
+  },
+  {
+    "raga": "Saila Desakshi-Sulini,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "XLIV 2. Bhavapriya",
+    "avarohanam_raw": "- Bhavani"
+  },
+  {
+    "raga": "Chalanata-Manjula,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "3. Sarasiruham-",
+    "avarohanam_raw": "Sarangamaruva"
+  },
+  {
+    "raga": "Gambiranattai",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "1. Bhaumukhi Gamana, 2. Divya",
+    "avarohanam_raw": "- Bhanumukhi Kunthala- Taralam"
+  },
+  {
+    "raga": "Nattai- Nattapadai,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "3. Gamakasamantham",
+    "avarohanam_raw": "-Multani, Naga Panchamam,"
+  },
+  {
+    "raga": "Alapi-Salagam,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "4. Govardhani-",
+    "avarohanam_raw": "Ramakali"
+  },
+  {
+    "raga": "Salavi-Salvakam,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "5. Maladharini-Mayadharini 6. Nama",
+    "avarohanam_raw": "Prabha-Subhali"
+  },
+  {
+    "raga": "Deva Mukhi-Deva",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "Ranjani, 7. Natta",
+    "avarohanam_raw": "Ragam- Pantuvarali"
+  },
+  {
+    "raga": "Ialarnavam-Iagan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "Mohana, 8. Subhapanthuvarali Bhogi, XLVI 1. Iaya",
+    "avarohanam_raw": "-Siva- Panthu Varali. Sri Kanti-Sri Kanthi"
+  },
+  {
+    "raga": "Amrutha Varshini-Karna-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "2. Shadvidhamargini-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ialavarali-Dhalivarali",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Raja,"
+  },
+  {
+    "raga": "Naga Bhogi-Raga",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "3. Ekandholi-Enandholi,",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Varalitilaka-Sumabauri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "XLVII",
+    "avarohanam_raw": "Esandholi."
+  },
+  {
+    "raga": "Divyakunthala-Divyamathi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "1. Amrutha",
+    "avarohanam_raw": "Gowri-Manini"
+  },
+  {
+    "raga": "Navaneetham-Nabomani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "2. Dheerga",
+    "avarohanam_raw": "Mangali-Diksha Mangali"
+  },
+  {
+    "raga": "Pavani - Kumbhini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "3. Marmakesari-Marmakshari",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Natana Diparam-Pavanakari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "4. Swarnangi-Savveera",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Prabhavali-Prabhavathi.",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "XLVIII 1. Ama",
+    "avarohanam_raw": "Panchamam-Anna- Panchamam, Amra- Panchamam,"
+  },
+  {
+    "raga": "Gomathi-Gopathi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "2. Divya",
+    "avarohanam_raw": "Mani -Ieevanthini"
+  },
+  {
+    "raga": "Lalithadiparam-Lalithadi-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "XLIX pakam 1. Binnaherali",
+    "avarohanam_raw": "- Binna Paurali"
+  },
+  {
+    "raga": "Nilamani - Nilasuri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      288
+    ],
+    "arohanam_raw": "2. Devagiri-Deepakriya,",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Dharmani-Dharman,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "Thamari 3. Jayamohanam",
+    "avarohanam_raw": "- Padavai,"
+  },
+  {
+    "raga": "Dhavalambari-Dhavalanga",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "4. Sirodhi-Shubika,",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Navarasa Chandrika-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "LIV Chandrika. 1. Indira 2. Vamsavathi",
+    "avarohanam_raw": "priya-Indupriya - Visvambari"
+  },
+  {
+    "raga": "Madhukari-Namanarayani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "LV 1. Hemambari- 2. Shyamala-Shyamalangi",
+    "avarohanam_raw": "Haimambari"
+  },
+  {
+    "raga": "Gaganamayuri-Ganamayuri,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "LVI",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kaltava Priya-Stava",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "Priya, 1. Shanmuki-",
+    "avarohanam_raw": "Tri Murthi,"
+  },
+  {
+    "raga": "Kamavardhini-Kasirama-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Tri Sakthi,"
+  },
+  {
+    "raga": "Kamalapta Priya-Suddha-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "LVII Kriya, 1. Anandavalli-Saudamani",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kamalaptam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "2. Gantanam-Gobinam 3. Simhendramadayamam-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kandajwalana-Maruthi,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Sumadhyuthi,"
+  },
+  {
+    "raga": "Kumudakriya-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "Priya,",
+    "avarohanam_raw": "Seshanadam,"
+  },
+  {
+    "raga": "Mandari-Omkara",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Simanthini,"
+  },
+  {
+    "raga": "Sarangi-Sarangamani,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "4. Sunada LVIII 1. Bhukti",
+    "avarohanam_raw": "Priya-Sunadana Priya-Yaksha Priya, Yava Priya,"
+  },
+  {
+    "raga": "Nitichandrika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "2. Desi",
+    "avarohanam_raw": "Simharava-Hemavathi,"
+  },
+  {
+    "raga": "Patalambari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "3. Hemambari-Haimambari,",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Rajamanohari-Rasa-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "LIX",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Reethi Chandrika-Neethi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "2. Sailapadi-Sailavathi",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Singaramani-Chintaramani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "1. Nishada-Needhimathi",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Vishnupathi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "1. Kantamani- LXII",
+    "avarohanam_raw": "Kunthala"
+  },
+  {
+    "raga": "Daureyani - Hamsanandi,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "1. Abradesi",
+    "avarohanam_raw": "-Abrakethi, Arambadesi,"
+  },
+  {
+    "raga": "Gamanasrama-Gamaka",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      289
+    ],
+    "arohanam_raw": "Priya, 2. Kanaka",
+    "avarohanam_raw": "Nagamani-Kanaka"
+  },
+  {
+    "raga": "Katyayini-Omkara",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "Swarupini, 6. Maithra",
+    "avarohanam_raw": "Pavini-Sarasa Kalyan"
+  },
+  {
+    "raga": "Rishabha Priya-Rati",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "Priya, 7. Nishadi-Saranga 8. Mohanam-",
+    "avarohanam_raw": "Tarangini. Bhoop, Jethalya,"
+  },
+  {
+    "raga": "Chandradhari-Sutradhari,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing source code",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": "Dheshkar."
+  },
+  {
+    "raga": "Latangi-Geeta",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "9. Sunadhavinodhini-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Sruthi Prakasini-Adan",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "10. Seelangi-Amrutha LXVI",
+    "avarohanam_raw": "Varshini"
+  },
+  {
+    "raga": "Giridharini -",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "1. Chathurangini-Chitrambari",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Gurupriya - Parameshti,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "1. Mayarupini-Mayaswarupini",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Puttari-Uttari.",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "2. Santanamanjari-Sarpavathi,",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Sarabindumukhi.",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "LXVIII",
+    "avarohanam_raw": "Sucharitra,"
+  },
+  {
+    "raga": "Sudhalahari-Vidata",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "1. Jaudagandhari-",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Vachaspathi-Bhushavali",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "2. Jyothi",
+    "avarohanam_raw": "Gaula Gandhari, Raga-"
+  },
+  {
+    "raga": "Anand-Anandkalyan,",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "Nand,",
+    "avarohanam_raw": "Jyothi Swarupini,"
+  },
+  {
+    "raga": "Bhoop Kalyan-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "LXIX Kalyan, 1. Dhathuvardini- Kalyan,",
+    "avarohanam_raw": "Dhauta Panchamam."
+  },
+  {
+    "raga": "Gnanappan-",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "LXX 1. Harinakshi-Shadpadadhwani Kunthali, LXXI",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kalyani-Mecha",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290
+    ],
+    "arohanam_raw": "1. Kosalam-Kusumakara: LXXII 1. Harichandana",
+    "avarohanam_raw": "Priya-"
+  },
+  {
+    "raga": "Kiradharini -",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      290,
+      292,
+      293,
+      294
+    ],
+    "arohanam_raw": "2. Rasika ALPHABETICAL LIST 11 Dheera 21 Desya 47 Durga 53 E 32 14 Enkannan 28 Esa 15 G 28 Gaana 22 Gaana Ganga Gaula 20 Gnana 22 13 H 17 Hamsa 20 Haripriya 7 Hindolam I 36 Indirai 66 Iniya 9 Iyakki J Jayachoodamani 36 Jayasri 22 68 13 Neelambari 51 P 23 Padmakalyan 45 Parameswarpriya 43 Pankajalochani 1 Ponni 22 Poorani 11 Prathidhwani 14 Purna 23 Purva 43 Rajarajeswari 15 Rangamanohari 19 Ratna Rishabasaranga 28 Revati 64 S 15 Saadhrupi 28 Salilapriya 70 Sampadvesini 28 Sangamaendhi 22 Sankarahari 45 Sarangapani 23 Sarpavathi Shanmuganbhagawati 3 Sindhumukhi 30 Sivadurbar 7 Sri Balamurali Sri Gopalakrishnan Saama 28 u 28 udaya 63 V 57 Vasantha 34 Vasantha 23 Vasantha 50 Vanamali Veeraprathapam 69 Vidhya 70 Vidrakshi 15 Vijayamalavi 28 Vijayarupi Virodhi OF CARNATIC RAGAS",
+    "avarohanam_raw": "Priya-Rasa Manjari. Hindolam 35 Kalyani 65 28 14 Tarangini 72 Hemavathi 46 Mukhari 2 Lahari 29 Panchamam 21 Chintamani 11 Keervani 56 11 8 8 Saadari 28 9 57 8 29 53 28 28 51 23 63 Saveri 62 Dhanyasi 63 R 20 26 Saranga 60 62 8 10 22 20 9,16 Gaula 29 64 67 64 29 22 29 16 Kaadambari 29 Ravichandrika 23 Malai 29 Malli 11 Thodi 9 9 29 65 46 55 4 1 - ADDENDA"
+  },
+  {
+    "raga": "Lakshmi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      294
+    ],
+    "arohanam_raw": "Manolayam",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Bharani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      294
+    ],
+    "arohanam_raw": "Suddha Gaula",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "[apaneeya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      294
+    ],
+    "arohanam_raw": "Katyayini",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Madhyamavati",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      294
+    ],
+    "arohanam_raw": "Hemakaraharapriya Poorna Shadjam Siva Karnbhoji",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Gambeera Ranjani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      294
+    ],
+    "arohanam_raw": "Amba Manohari Vasantha Sri",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Supra Bedam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      294
+    ],
+    "arohanam_raw": "Arunagiri Iniya Saadhaari",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Masilamani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      294
+    ],
+    "arohanam_raw": "Mayuradhwani",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kalyani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      294,
+      295
+    ],
+    "arohanam_raw": "Hamveeru JANYA RAGAS AROHANAM",
+    "avarohanam_raw": "AVAROHANAM"
+  },
+  {
+    "raga": "Gaana Mukhari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      295
+    ],
+    "arohanam_raw": "S R M D S S R M D S 5 S R M P D P N S",
+    "avarohanam_raw": "S N D M R S S D M R S S N D P M G R S"
+  },
+  {
+    "raga": "Bhinnapanchamam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      295
+    ],
+    "arohanam_raw": "6 S R G R M P D P D S S R M D S S R M D N S 3 S R M P D S",
+    "avarohanam_raw": "S N D P M G R S S D M R S S N D M G R S S N D P M G R S"
+  },
+  {
+    "raga": "Bhanumathi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      295
+    ],
+    "arohanam_raw": "4 S G M P D N S S R M P D S",
+    "avarohanam_raw": "S N D P M G R S S D P M G R S"
+  },
+  {
+    "raga": "Saadhrupi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      295
+    ],
+    "arohanam_raw": "S R G P D S 4 S G M P N P N S",
+    "avarohanam_raw": "S D P G R S S N D N P N P M G G R S"
+  },
+  {
+    "raga": "Kunthala",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      297
+    ],
+    "arohanam_raw": "3 S R G M P D S P S S R G M D S S G M D S 3 S R G P D N S",
+    "avarohanam_raw": "S N D P M G R S S N D M R S S N D M G R S S N D P M G R S"
+  },
+  {
+    "raga": "Bharani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      297
+    ],
+    "arohanam_raw": "S R M P N S 3 S R G M D N S",
+    "avarohanam_raw": "S N P M R S S N D P M G R S"
+  },
+  {
+    "raga": "Anandhabhairavi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      297
+    ],
+    "arohanam_raw": "8 S G R G M P D P N S S R G P D S S R M D N S 6 S G M P N S 3 S G M N D N S S R M P D S 3 S R P N D S 5 S G G M P M D N S S R G M P D N S 3 S G M N S S R M G M P G R S",
+    "avarohanam_raw": "S N D P M G R S S D P M G R S S N D M R S D P M G R S N S N D M G S S N D P M G R S S N D P M G R S S D M G S R S S N D P M G S S G M P N S S N D M G R S"
+  },
+  {
+    "raga": "Avarohanam",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      297,
+      298
+    ],
+    "arohanam_raw": "S P S 3 S R M P N S 2 S R G G M P N N S S G M P N S 3 S R G M P D S 6 S R G M P D N S 3 S M G M P G M N P N S 4 S R G M P M D N S 4 S R G G M P N N S 3 S G M P N S 5 S R G M P D N S S R G M P D N S S G M P M D P N S 3 S R G M P D S 3 S G M P N S S R M P D S",
+    "avarohanam_raw": "S N D P M G R S S N P M R S S N D P M M G R S S N D M R S S N D M G S S N D P M G R S S N D N P D P M G M R S N D P M G R S S N N P M P M G S S N D M G S N P N D M G S N D P M G R S S N D M G S S N D M G R S S N D P M G R S S N P M G S S D P M G S"
+  },
+  {
+    "raga": "Veeravasantham",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      298
+    ],
+    "arohanam_raw": "6 S R M P N D N S",
+    "avarohanam_raw": "S N P M G R S"
+  },
+  {
+    "raga": "Sourasena",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      298
+    ],
+    "arohanam_raw": "3 S R G M P D N S",
+    "avarohanam_raw": "S N D P M G R G S"
+  },
+  {
+    "raga": "Arunagiri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      298
+    ],
+    "arohanam_raw": "S G M D N S S G M D S 5 S R G M P M G M P D N S S G M P N S 5 S R G M P D N S N S S G M D N S 5 S R G M P D N 3 S R M D S P D S 6 S M G M P D N S 2 S R G M P D N S",
+    "avarohanam_raw": "S N P M R S S N D M R S S N D P M G R S S N D M G S S N D P M G R S S N P M R S N D P M G R S S N D P M G R S S N D P M G R S S N S D P G M D P M G R S"
+  },
+  {
+    "raga": "Esa Tharangini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      301
+    ],
+    "arohanam_raw": "S R M P N S ADDITION",
+    "avarohanam_raw": "S N D P M G R S"
+  },
+  {
+    "raga": "Saamakaadambari",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      301,
+      302
+    ],
+    "arohanam_raw": "S M G M P D S NIROSHTA 'Raja Raja Virajite' by",
+    "avarohanam_raw": "S N D M G R S Muthiaih Bhagavathar"
+  },
+  {
+    "raga": "Oushadeesa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "19. Thiraskarini",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kumbini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "20. Bhagirathi",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Kumara priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "21. Bhanupriya",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Gnana Dayaki",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "22. Niroshta",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Jyotsna priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "23. Palika",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Karuni priya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "24. Mukurakapola",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Dheergika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "25. Bhargapriya",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Nava Soothika",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "26. Mrudani",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Trimurthi",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "27. Mattakasini",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Gnana Bodhini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "28. Madhuralopa",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Thittippadhwani",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "29. Putrika",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Thamasa Ranjini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "30. Bharvidhwaja",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Thridasi Ranjini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "31. Bhidajapriya",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Palini",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "32. Maboni",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Makurantha",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "33. Barmangi",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Trinetrapriya",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "34. Mayavinodini",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Bhadrasri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      302
+    ],
+    "arohanam_raw": "35. Mrigendra",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Natchatramala",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      302,
+      303
+    ],
+    "arohanam_raw": "36. Reva A Scientific Approach of these swaras Avarohana",
+    "avarohanam_raw": "(all except Panchama Number"
+  },
+  {
+    "raga": "Sampurna",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Eka-swarja-varja",
+    "avarohanam_raw": "6"
+  },
+  {
+    "raga": "Eka-swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Sampurna",
+    "avarohanam_raw": "6"
+  },
+  {
+    "raga": "Eka-swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Eka-swara-varja",
+    "avarohanam_raw": "36"
+  },
+  {
+    "raga": "Sampurna",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Dwi-swara-varja",
+    "avarohanam_raw": "15"
+  },
+  {
+    "raga": "Dwi-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Sampurna",
+    "avarohanam_raw": "15"
+  },
+  {
+    "raga": "Eka-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Dwi-Swar a-varja",
+    "avarohanam_raw": "90"
+  },
+  {
+    "raga": "Dwi-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Eka-Swar a-varja",
+    "avarohanam_raw": "90"
+  },
+  {
+    "raga": "Dwi-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Dwi-Swara-varja",
+    "avarohanam_raw": "225"
+  },
+  {
+    "raga": "Sampurna",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Tri-Swara-varja",
+    "avarohanam_raw": "20"
+  },
+  {
+    "raga": "Tri-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Sampurna",
+    "avarohanam_raw": "20"
+  },
+  {
+    "raga": "Eka-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Tri-Swara-varja",
+    "avarohanam_raw": "120"
+  },
+  {
+    "raga": "Tri-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Eka-Swara-varja",
+    "avarohanam_raw": "120"
+  },
+  {
+    "raga": "Dwi-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Tri-Swara-varja",
+    "avarohanam_raw": "300"
+  },
+  {
+    "raga": "Tri-Swara-varja",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303
+    ],
+    "arohanam_raw": "Dwi-Swara-varja",
+    "avarohanam_raw": "300"
+  },
+  {
+    "raga": "Tri-Swara-vajra",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      303,
+      304
+    ],
+    "arohanam_raw": "Tri-Swara-varja (avarohana) are in the",
+    "avarohanam_raw": "400 1763 same (reverse) order"
+  },
+  {
+    "raga": "Varja ragas are formed",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      304,
+      305,
+      306
+    ],
+    "arohanam_raw": "by leaving out either in persons, so that the same the names of all the children but may not recall the name. of which are possible an attitude that shows to find a method or develop Instead we could call Mohanam and Ranganayaki as could be the proposal is: to is sampurna. We call the is varja swara in both logic is therefore proposed which encompass",
+    "avarohanam_raw": "arohana or avarohana raga is known by more in your neighbour's Nor is it necessary. - can well be imagined. lack of foresight. If a system for naming as 28 Mohanam, 1 Mohanam. This would chosen. state the number of raga 28-nishada poojya; arohana and avarohana for these five kinds 435 kramas."
+  },
+  {
+    "raga": "- the varja swara",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "or sets could be any logic, remembering the names in the following: Name Explanation",
+    "avarohanam_raw": "of the following fifteen: would become even"
+  },
+  {
+    "raga": "ri - ga",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Mukha Mukha",
+    "avarohanam_raw": "(Face) is one"
+  },
+  {
+    "raga": "ri - ma",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Kara Kara-s",
+    "avarohanam_raw": "(hand) are two"
+  },
+  {
+    "raga": "ri - pa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Rudra Rudra eyes",
+    "avarohanam_raw": "(siva) has three"
+  },
+  {
+    "raga": "ri - da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Kala -s Kalas",
+    "avarohanam_raw": "(seasons) are four"
+  },
+  {
+    "raga": "ri - ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Bhoota Bhoota-s five",
+    "avarohanam_raw": "(elements) are"
+  },
+  {
+    "raga": "ga - ma",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Guha Guha",
+    "avarohanam_raw": "(Muruga) has 6 heads"
+  },
+  {
+    "raga": "ga - pa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Swara Swaras",
+    "avarohanam_raw": "(note) are seven"
+  },
+  {
+    "raga": "ga - da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Lakshni There",
+    "avarohanam_raw": "are Ashta Lakshmis"
+  },
+  {
+    "raga": "ga - ri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Graha Graha",
+    "avarohanam_raw": "(houses) are nine"
+  },
+  {
+    "raga": "ma - pa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Gamaka Gamakas",
+    "avarohanam_raw": "are of ten kinds"
+  },
+  {
+    "raga": "ma - da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Kumbha Kumbha",
+    "avarohanam_raw": "is 11th rasi"
+  },
+  {
+    "raga": "ma - ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Chakra Melachakra number",
+    "avarohanam_raw": "are 12 in"
+  },
+  {
+    "raga": "pa - da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Pramodi Pramodi (of 60",
+    "avarohanam_raw": "is 13th year )"
+  },
+  {
+    "raga": "pa - ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing source code",
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307
+    ],
+    "arohanam_raw": "Loka There",
+    "avarohanam_raw": "are 14 Lokas-worlds"
+  },
+  {
+    "raga": "da - ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      307,
+      308
+    ],
+    "arohanam_raw": "Purnima Poornima 15th is suggested: The first For instance if a raga's the varja swaras are",
+    "avarohanam_raw": "- full moon day swara (of the three varja arohana - avarohana is ri-ma-da. The name"
+  },
+  {
+    "raga": "Ri-ga-ma",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-ga-pa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-ga-da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-ga-ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-ma-pa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-ma-da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-ma-ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-pa-da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-pa-ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ri-pa-ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ga-ma-pa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ga-ma-da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ga-ma-ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ga-pa-da",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ga-pa-ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      308
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ca-da-ni :",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      309
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ma-pa-da :",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      309
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ma-pa-ni :",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      309
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Ma-da-ni :",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing arohanam",
+      "Missing avarohanam",
+      "Missing source code"
+    ],
+    "pages": [
+      309
+    ],
+    "arohanam_raw": "",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Pa-da-ni :",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      309
+    ],
+    "arohanam_raw": "is the same,we use the place. Similarly if either",
+    "avarohanam_raw": "word Ubhaya followed arohana or avarohana"
+  },
+  {
+    "raga": "Suddha Saveri: Sa ri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      310
+    ],
+    "arohanam_raw": "sa",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Malayamarutam: Sa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      310
+    ],
+    "arohanam_raw": "da ni sa",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Saraswathi: Sa ri ma",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      310
+    ],
+    "arohanam_raw": "sa",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Saramathi: Sa ri ga",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      310
+    ],
+    "arohanam_raw": "da ni sa",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Jayamanohari: Sa ri",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      310
+    ],
+    "arohanam_raw": "da sa",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Madhyamavathi: Sa",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Missing avarohanam",
+      "Missing source code",
+      "Unusual arohanam characters"
+    ],
+    "pages": [
+      310
+    ],
+    "arohanam_raw": "pa ni sa",
+    "avarohanam_raw": ""
+  },
+  {
+    "raga": "Mahati: Sa ga pa ni",
+    "melakarta": 72,
+    "variant": 1,
+    "issues": [
+      "Unusual arohanam characters",
+      "Unusual avarohanam characters"
+    ],
+    "pages": [
+      310,
+      311,
+      312,
+      313
+    ],
+    "arohanam_raw": "and avarohana are re-ma-da and Suddha Dhanyasi them by the new scheme BIBLIOGRAPHY ... 1. His composition. S. Kalyana V. Ramachandran, 2. His personal ... K. V. Srinivasa 1906. ... Perungulam Iyengar, ... Tachur ... Part II, Tachur 1906. ... Yoga Narasimham,Canarese. ... Personal ... Dandapani ... Part II, Abraham Tamil. Pradipika ... Krishnamachariar, ... His complete ... B. M. Sundaram, ... Personal ... R. R. Kesavamurthi, ... Subbarao, ... N. S. Ramachandran, ... Personal Ambattur. ... Sivarama ... Canarese ... V. Sreenivasa ... Manicka ... N.S.Ramachandran, Pradarsini ... Subbarama ... M. G. Kuppusami, ... Personal ... Telugu ... Prof. Tamil ... Vol. 29, Annamalai ... Dandapani Dr. S. Ramanathan ... Sangitha Canarese. ... Personal ... Personal ... Personal ... Dhanapandian ... Rangaramanuja ... Sruti Nov. ... Tiruvattiyur ... Kaufmann Pg. 44 ...Asthana Tirumala Devasthanam",
+    "avarohanam_raw": "and Sivaranjani? Do as well. Time alone by Thanjavur Raman & Tamil. notes. Iyengar, Telugu, Sreenivasa Telugu, 1910. Bros, Telugu, 1906. Bros, Telugu, Desigar, Tamil. Pandithar, Telugu. Works, Tamil. English 1979 communication Canarese English. English communicatlon, Dikshitar,Tamil Iyengar, Telugu Mudaliar,Tamil Tamil Dikshitar,Telugu 1910 Tamil 1970 Communication, Tamil University. Desigar & Saramrita Sara, Communication Iyengar 84 Pg 36 Thyagiah Vidushi of Tirupati"
+  }
+]

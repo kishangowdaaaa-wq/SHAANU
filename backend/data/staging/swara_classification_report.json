@@ -1,0 +1,42 @@
+{
+  "total_classified_variants": 5378,
+  "classification_distribution": {
+    "Audava-Audava": 680,
+    "Audava-Four-swara": 20,
+    "Audava-Sampoorna": 561,
+    "Audava-Shadava": 475,
+    "Four-swara-Audava": 37,
+    "Four-swara-Four-swara": 23,
+    "Four-swara-Sampoorna": 36,
+    "Four-swara-Shadava": 45,
+    "Other (1)-Sampoorna": 1,
+    "Other (3)-Audava": 1,
+    "Other (3)-Other (3)": 4,
+    "Other (3)-Sampoorna": 1,
+    "Other (3)-Shadava": 2,
+    "Sampoorna-Audava": 188,
+    "Sampoorna-Four-swara": 5,
+    "Sampoorna-Sampoorna": 801,
+    "Sampoorna-Shadava": 503,
+    "Shadava-Audava": 221,
+    "Shadava-Four-swara": 18,
+    "Shadava-Sampoorna": 820,
+    "Shadava-Shadava": 936
+  },
+  "missing_sa_records": [
+    {
+      "name": "Meghavali",
+      "melakarta": 15,
+      "variant": 1,
+      "direction": "avarohanam",
+      "scale": "N D N P M R M"
+    },
+    {
+      "name": "Komali",
+      "melakarta": 63,
+      "variant": 3,
+      "direction": "arohanam",
+      "scale": "G R G M P N D M P"
+    }
+  ]
+}

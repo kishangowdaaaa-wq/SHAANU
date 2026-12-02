@@ -1,0 +1,2031 @@
+
+==========================================================================================
+Sama Vasantham | Mela 8 | Pages [81]
+Current Aro: S
+Current Ava: R G M P N S S N D P M
+
+RAW ROW: 78. Sama Vasantham S R G M P N SS N D P M G R
+COORDINATES:
+  x=   93.36  78.
+  x=  120.36  Sama
+  x=  152.04  Vasantham
+  x=  359.88  S
+  x=  369.12  R
+  x=  380.16  G
+  x=  392.28  M
+  x=  406.68  P
+  x=  416.88  N
+  x=  429.84  SS
+  x=  445.92  N
+  x=  459.48  D
+  x=  472.20  P
+  x=  483.00  M
+  x=  497.88  G
+  x=  510.60  R
+
+==========================================================================================
+Raubyanayakam | Mela 12 | Pages [90]
+Current Aro: S M P D N S
+Current Ava: S N D N D P M G R
+
+RAW ROW: 3 S M P D N S S N D N D P M G R S R
+COORDINATES:
+  x=  228.36  3
+  x=  269.16  S
+  x=  278.40  M
+  x=  292.80  P
+  x=  303.00  D
+  x=  315.24  N
+  x=  328.32  S
+  x=  385.44  S
+  x=  394.68  N
+  x=  407.64  D
+  x=  419.88  N
+  x=  432.96  D
+  x=  445.20  P
+  x=  455.40  M
+  x=  469.80  G
+  x=  481.92  R
+  x=  492.96  S
+  x=  507.72  R
+
+==========================================================================================
+Kalkada | Mela 13 | Pages [93]
+Current Aro: S R G P D N S S G M D N S S R G M R G M P D N S S R M G R G M P D N S
+Current Ava: S N D P G R S S N D M G R S S N P D N D P M G R S N P D N D P M G R
+
+RAW ROW: 16. Kalkada S R G P D N S S N D P G R S AE
+COORDINATES:
+  x=   93.36  16.
+  x=  120.36  Kalkada
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  P
+  x=  283.32  D
+  x=  295.68  N
+  x=  308.64  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  413.04  G
+  x=  425.16  R
+  x=  436.20  S
+  x=  499.08  AE
+
+RAW ROW: 2 S G M D N S S N D M G R S R
+COORDINATES:
+  x=  189.60  2
+  x=  240.72  S
+  x=  249.96  G
+  x=  262.08  M
+  x=  276.48  D
+  x=  288.72  N
+  x=  301.68  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  M
+  x=  417.12  G
+  x=  429.24  R
+  x=  440.28  S
+  x=  507.72  R
+
+RAW ROW: 3 S R G M R G M
+COORDINATES:
+  x=  189.60  3
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  M
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  276.72  P
+  x=  286.92  D
+  x=  299.16  N
+  x=  312.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+RAW ROW: 4 S R M G R G M
+COORDINATES:
+  x=  189.60  4
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  M
+  x=  275.40  G
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  276.72  P
+  x=  286.92  D
+  x=  299.16  N
+  x=  312.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+RAW ROW: 2 S G M D N S S N D M G R S R
+COORDINATES:
+  x=  189.60  2
+  x=  240.72  S
+  x=  249.96  G
+  x=  262.08  M
+  x=  276.48  D
+  x=  288.72  N
+  x=  301.68  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  M
+  x=  417.12  G
+  x=  429.24  R
+  x=  440.28  S
+  x=  507.72  R
+
+RAW ROW: 3 S R G M R G M
+COORDINATES:
+  x=  189.60  3
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  M
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  279.72  P
+  x=  289.92  D
+  x=  302.16  N
+  x=  315.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+RAW ROW: 4 S R M G R G M
+COORDINATES:
+  x=  189.60  4
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  M
+  x=  275.40  G
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  276.72  P
+  x=  286.92  D
+  x=  299.16  N
+  x=  312.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+==========================================================================================
+Kaltada | Mela 13 | Pages [93]
+Current Aro: S R G P D N S S G M D N S S R G M R G M P D N S S R M G R G M P D N S
+Current Ava: S N D P G R S S N D M G R S S N P D N D P M G R S N P D N D P M G R
+
+RAW ROW: 2 S G M D N S S N D M G R S R
+COORDINATES:
+  x=  189.60  2
+  x=  240.72  S
+  x=  249.96  G
+  x=  262.08  M
+  x=  276.48  D
+  x=  288.72  N
+  x=  301.68  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  M
+  x=  417.12  G
+  x=  429.24  R
+  x=  440.28  S
+  x=  507.72  R
+
+RAW ROW: 3 S R G M R G M
+COORDINATES:
+  x=  189.60  3
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  M
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  276.72  P
+  x=  286.92  D
+  x=  299.16  N
+  x=  312.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+RAW ROW: 4 S R M G R G M
+COORDINATES:
+  x=  189.60  4
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  M
+  x=  275.40  G
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  276.72  P
+  x=  286.92  D
+  x=  299.16  N
+  x=  312.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+RAW ROW: 17. Kaltada S R G P D N S S N D P G R S R
+COORDINATES:
+  x=   93.36  17.
+  x=  120.36  Kaltada
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  P
+  x=  283.32  D
+  x=  295.68  N
+  x=  308.64  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  413.04  G
+  x=  425.16  R
+  x=  436.20  S
+  x=  507.72  R
+
+RAW ROW: 2 S G M D N S S N D M G R S R
+COORDINATES:
+  x=  189.60  2
+  x=  240.72  S
+  x=  249.96  G
+  x=  262.08  M
+  x=  276.48  D
+  x=  288.72  N
+  x=  301.68  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  M
+  x=  417.12  G
+  x=  429.24  R
+  x=  440.28  S
+  x=  507.72  R
+
+RAW ROW: 3 S R G M R G M
+COORDINATES:
+  x=  189.60  3
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  M
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  279.72  P
+  x=  289.92  D
+  x=  302.16  N
+  x=  315.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+RAW ROW: 4 S R M G R G M
+COORDINATES:
+  x=  189.60  4
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  M
+  x=  275.40  G
+  x=  287.52  R
+  x=  298.56  G
+  x=  310.68  M
+
+RAW ROW: P D N S S N P D N D P M G R S R
+COORDINATES:
+  x=  276.72  P
+  x=  286.92  D
+  x=  299.16  N
+  x=  312.12  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  D
+  x=  438.24  P
+  x=  448.44  M
+  x=  462.84  G
+  x=  474.96  R
+  x=  486.12  S
+  x=  507.60  R
+
+==========================================================================================
+Vasantha Bhairavi | Mela 14 | Pages [97]
+Current Aro: S R G M D N S
+Current Ava: S N D N G M P M G
+
+RAW ROW: 5 S R G M D N S S N D N G M P M G R S P
+COORDINATES:
+  x=  228.36  5
+  x=  249.24  S
+  x=  258.48  R
+  x=  269.52  G
+  x=  281.64  M
+  x=  296.04  D
+  x=  308.28  N
+  x=  321.24  S
+  x=  376.80  S
+  x=  386.04  N
+  x=  399.00  D
+  x=  411.24  N
+  x=  424.20  G
+  x=  436.32  M
+  x=  450.72  P
+  x=  460.92  M
+  x=  475.32  G
+  x=  487.44  R
+  x=  498.60  S
+  x=  508.32  P
+
+==========================================================================================
+Deerga Tarangini | Mela 20 | Pages [122]
+Current Aro: S G M P D N S
+Current Ava: S N D P M G M R G R
+
+RAW ROW: 29. Deerga Tarangini S G M P D N S S N D P M G M R G R S R
+COORDINATES:
+  x=   93.36  29.
+  x=  120.36  Deerga
+  x=  161.64  Tarangini
+  x=  235.08  S
+  x=  244.32  G
+  x=  256.44  M
+  x=  270.84  P
+  x=  281.04  D
+  x=  293.28  N
+  x=  306.36  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  G
+  x=  439.44  M
+  x=  453.84  R
+  x=  464.88  G
+  x=  477.00  R
+  x=  488.16  S
+  x=  507.60  R
+
+==========================================================================================
+Indu Ghantaravam | Mela 20 | Pages [124]
+Current Aro: S R M P D N D S
+Current Ava: S N D N P D M R G
+
+RAW ROW: 68. Indu Ghantaravam S R M P D N D S S N D N P D M G
+COORDINATES:
+  x=   93.36  68.
+  x=  118.92  Indu
+  x=  147.48  Ghantaravam
+  x=  244.68  S
+  x=  253.92  R
+  x=  264.96  M
+  x=  279.36  P
+  x=  289.56  D
+  x=  301.80  N
+  x=  314.76  D
+  x=  327.12  S
+  x=  402.36  S
+  x=  411.60  N
+  x=  424.56  D
+  x=  436.80  N
+  x=  449.88  P
+  x=  460.08  D
+  x=  472.32  M
+  x=  486.72  G
+
+RAW ROW: R G S AE
+COORDINATES:
+  x=  464.16  R
+  x=  475.20  G
+  x=  487.32  S
+  x=  499.08  AE
+
+==========================================================================================
+Manavali | Mela 20 | Pages [126]
+Current Aro: S G M N D N S
+Current Ava: S D P M G R S N D N
+
+RAW ROW: 118. Manavali S G M N D N S S D P M G R S N D N S R
+COORDINATES:
+  x=   93.36  118.
+  x=  118.92  Manavali
+  x=  243.72  S
+  x=  252.96  G
+  x=  265.08  M
+  x=  279.48  N
+  x=  292.44  D
+  x=  304.68  N
+  x=  317.76  S
+  x=  371.16  S
+  x=  380.40  D
+  x=  392.64  P
+  x=  402.84  M
+  x=  417.24  G
+  x=  429.36  R
+  x=  440.52  S
+  x=  449.76  N
+  x=  462.72  D
+  x=  474.96  N
+  x=  488.04  S
+  x=  507.72  R
+
+==========================================================================================
+Sweeya | Mela 20 | Pages [130]
+Current Aro: S R G R M P N D N S
+Current Ava: S N P N D P M G R M G M R G
+
+RAW ROW: 206. Sweeya S R G R M P N D N S S N P N D P M G R M R
+COORDINATES:
+  x=   93.36  206.
+  x=  118.92  Sweeya
+  x=  243.60  S
+  x=  252.84  R
+  x=  263.88  G
+  x=  276.00  R
+  x=  287.04  M
+  x=  301.44  P
+  x=  311.64  N
+  x=  324.60  D
+  x=  336.96  N
+  x=  349.92  S
+  x=  371.04  S
+  x=  380.28  N
+  x=  393.36  P
+  x=  403.56  N
+  x=  416.52  D
+  x=  428.88  P
+  x=  439.08  M
+  x=  453.48  G
+  x=  465.60  R
+  x=  476.64  M
+  x=  491.04  R
+
+RAW ROW: G M R G S R
+COORDINATES:
+  x=  440.28  G
+  x=  452.40  M
+  x=  466.80  R
+  x=  477.84  G
+  x=  489.96  S
+  x=  507.72  R
+
+==========================================================================================
+Veera Gantaravam | Mela 20 | Pages [131]
+Current Aro: S M P D N S
+Current Ava: S N D P M G R G M G
+
+RAW ROW: 219. Veera Gantaravam S M P D N S S N D P M G R G M G S R
+COORDINATES:
+  x=   93.36  219.
+  x=  118.92  Veera
+  x=  152.88  Gantaravam
+  x=  243.60  S
+  x=  252.84  M
+  x=  267.24  P
+  x=  277.44  D
+  x=  289.68  N
+  x=  302.76  S
+  x=  371.28  S
+  x=  380.52  N
+  x=  393.48  D
+  x=  405.72  P
+  x=  415.92  M
+  x=  430.32  G
+  x=  442.44  R
+  x=  453.48  G
+  x=  465.60  M
+  x=  480.00  G
+  x=  492.24  S
+  x=  507.72  R
+
+==========================================================================================
+Bhagae Sri Kannada | Mela 22 | Pages [134]
+Current Aro: S G M D N S
+Current Ava: S N D D N P M G M R
+
+RAW ROW: 13. Bhagae Sri Kannada S G M D N S S N D D N P M G M R S M
+COORDINATES:
+  x=   93.36  13.
+  x=  120.36  Bhagae
+  x=  162.00  Sri
+  x=  179.40  Kannada
+  x=  235.08  S
+  x=  244.32  G
+  x=  256.44  M
+  x=  270.84  D
+  x=  283.08  N
+  x=  296.04  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  D
+  x=  415.08  N
+  x=  428.04  P
+  x=  438.24  M
+  x=  452.64  G
+  x=  464.76  M
+  x=  479.16  R
+  x=  490.20  S
+  x=  504.36  M
+
+==========================================================================================
+Bhoga Kannada | Mela 22 | Pages [135]
+Current Aro: R G M P D P N S
+Current Ava: S N D N P M G M R G
+
+RAW ROW: 21. Bhoga Kannada S R G M P D P N S S N D N P M G M R G S R
+COORDINATES:
+  x=   93.36  21.
+  x=  120.36  Bhoga
+  x=  156.72  Kannada
+  x=  234.96  S
+  x=  244.20  R
+  x=  255.24  G
+  x=  267.36  M
+  x=  281.76  P
+  x=  291.96  D
+  x=  304.20  P
+  x=  314.52  N
+  x=  327.48  S
+  x=  368.16  S
+  x=  377.40  N
+  x=  390.36  D
+  x=  402.60  N
+  x=  415.68  P
+  x=  425.88  M
+  x=  440.28  G
+  x=  452.40  M
+  x=  466.80  R
+  x=  477.84  G
+  x=  489.96  S
+  x=  507.72  R
+
+==========================================================================================
+Chaya Sopitha | Mela 22 | Pages [135]
+Current Aro: S R G M P D S
+Current Ava: S N D P M D M R G R
+
+RAW ROW: 2 S R G M P D S S N D P M D M R G R S P
+COORDINATES:
+  x=  215.28  2
+  x=  235.08  S
+  x=  244.32  R
+  x=  255.36  G
+  x=  267.48  M
+  x=  281.88  P
+  x=  292.08  D
+  x=  304.44  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  D
+  x=  439.56  M
+  x=  453.96  R
+  x=  465.00  G
+  x=  477.12  R
+  x=  488.28  S
+  x=  508.44  P
+
+==========================================================================================
+Deva Mukhari | Mela 22 | Pages [136]
+Current Aro: S R G M P D N S
+Current Ava: S N D M P M R G M R
+
+RAW ROW: 44. Deva Mukhari S R G M P D N S S N D M P M R G M R S R
+COORDINATES:
+  x=   93.36  44.
+  x=  116.04  Deva
+  x=  146.88  Mukhari
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  M
+  x=  287.52  P
+  x=  297.72  D
+  x=  309.96  N
+  x=  323.04  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  M
+  x=  417.12  P
+  x=  427.32  M
+  x=  441.72  R
+  x=  452.76  G
+  x=  464.88  M
+  x=  479.28  R
+  x=  490.32  S
+  x=  507.72  R
+
+==========================================================================================
+Dhana Kapi | Mela 22 | Pages [136]
+Current Aro: D N S R G R G M P R
+Current Ava: G P M G R S N D P D N
+
+RAW ROW: 50. Dhana Kapi M P D N S R G R G M P R G P M G R S N D P D N S S
+COORDINATES:
+  x=   93.36  50.
+  x=  116.04  Dhana
+  x=  154.08  Kapi
+  x=  215.16  M
+  x=  229.56  P
+  x=  239.88  D
+  x=  252.12  N
+  x=  265.08  S
+  x=  274.32  R
+  x=  285.36  G
+  x=  297.48  R
+  x=  308.52  G
+  x=  320.64  M
+  x=  335.04  P
+  x=  354.48  R
+  x=  365.52  G
+  x=  377.64  P
+  x=  387.84  M
+  x=  402.24  G
+  x=  414.36  R
+  x=  425.40  S
+  x=  434.64  N
+  x=  447.60  D
+  x=  459.96  P
+  x=  470.28  D
+  x=  482.52  N
+  x=  495.48  S
+  x=  509.28  S
+
+==========================================================================================
+Hanokaha | Mela 22 | Pages [137]
+Current Aro: S R G R M P M D N S
+Current Ava: S N D N P M R G M R
+
+RAW ROW: 67. Hanokaha S R G R M P M D N S S N D N P M R G M R S AE
+COORDINATES:
+  x=   93.36  67.
+  x=  116.04  Hanokaha
+  x=  240.84  S
+  x=  250.08  R
+  x=  261.12  G
+  x=  273.24  R
+  x=  284.28  M
+  x=  298.68  P
+  x=  308.88  M
+  x=  323.28  D
+  x=  335.52  N
+  x=  348.48  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  N
+  x=  415.80  P
+  x=  426.00  M
+  x=  440.40  R
+  x=  451.44  G
+  x=  463.56  M
+  x=  477.96  R
+  x=  489.00  S
+  x=  499.20  AE
+
+==========================================================================================
+Huseni | Mela 22 | Pages [137]
+Current Aro: S R G M P N D N S
+Current Ava: S N D P M D P M G R
+
+RAW ROW: 77. Huseni S R G M P N D N S S N D P M D P M G R S AE
+COORDINATES:
+  x=   93.36  77.
+  x=  116.04  Huseni
+  x=  240.72  S
+  x=  249.96  R
+  x=  261.00  G
+  x=  273.12  M
+  x=  287.52  P
+  x=  297.72  N
+  x=  310.68  D
+  x=  322.92  N
+  x=  336.00  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  D
+  x=  439.68  P
+  x=  449.88  M
+  x=  464.28  G
+  x=  476.40  R
+  x=  487.56  S
+  x=  499.20  AE
+
+==========================================================================================
+Patta Deep | Mela 22 | Pages [143]
+Current Aro: N S G M P N S
+Current Ava: S N D P M G R S N S G
+
+RAW ROW: 182. Patta Deep N S G M P N S S N D P M G R S N S G R S
+COORDINATES:
+  x=   93.36  182.
+  x=  121.56  Patta
+  x=  151.68  Deep
+  x=  240.72  N
+  x=  253.68  S
+  x=  262.92  G
+  x=  275.04  M
+  x=  289.44  P
+  x=  299.64  N
+  x=  312.72  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  G
+  x=  439.44  R
+  x=  450.60  S
+  x=  459.84  N
+  x=  472.80  S
+  x=  482.16  G
+  x=  494.28  R
+  x=  509.28  S
+
+==========================================================================================
+Rithi Gaula | Mela 22 | Pages [144]
+Current Aro: S G R G M N D N S
+Current Ava: S N D M G P M G R
+
+RAW ROW: 2 S G R G M N D N S S N D M G P M G R S P
+COORDINATES:
+  x=  215.28  2
+  x=  246.48  S
+  x=  255.72  G
+  x=  267.84  R
+  x=  278.88  G
+  x=  291.00  M
+  x=  305.40  N
+  x=  318.36  D
+  x=  330.60  N
+  x=  343.68  S
+  x=  379.68  S
+  x=  388.92  N
+  x=  401.88  D
+  x=  414.12  M
+  x=  428.52  G
+  x=  440.64  P
+  x=  450.84  M
+  x=  465.24  G
+  x=  477.36  R
+  x=  488.52  S
+  x=  508.56  P
+
+==========================================================================================
+Saindavi | Mela 22 | Pages [144]
+Current Aro: N D N S R G M P D N
+Current Ava: D P M G R S N D N
+
+RAW ROW: 4 N D N S R G M P D N D P M G R S N D N S R
+COORDINATES:
+  x=  215.28  4
+  x=  246.48  N
+  x=  259.44  D
+  x=  271.68  N
+  x=  284.64  S
+  x=  293.88  R
+  x=  304.92  G
+  x=  317.04  M
+  x=  331.44  P
+  x=  341.76  D
+  x=  354.00  N
+  x=  379.80  D
+  x=  392.04  P
+  x=  402.24  M
+  x=  416.64  G
+  x=  428.76  R
+  x=  439.80  S
+  x=  449.04  N
+  x=  462.12  D
+  x=  474.36  N
+  x=  487.32  S
+  x=  507.84  R
+
+==========================================================================================
+Sri | Mela 22 | Pages [145]
+Current Aro: R M P N S
+Current Ava: S N P D N P M R G R
+
+RAW ROW: 2 R M P N S S N P D N P M R G R S AC
+COORDINATES:
+  x=  215.28  2
+  x=  235.08  R
+  x=  246.12  M
+  x=  260.52  P
+  x=  270.72  N
+  x=  283.68  S
+  x=  371.16  S
+  x=  380.40  N
+  x=  393.36  P
+  x=  403.56  D
+  x=  415.92  N
+  x=  428.88  P
+  x=  439.08  M
+  x=  453.48  R
+  x=  464.52  G
+  x=  476.64  R
+  x=  487.80  S
+  x=  497.76  AC
+
+==========================================================================================
+Suddha Madhyamam | Mela 22 | Pages [146]
+Current Aro: S R M P D N S
+Current Ava: S D P D N D P M G R
+
+RAW ROW: 2 S R M P D N S S D P D N D P M G R S P
+COORDINATES:
+  x=  215.28  2
+  x=  246.48  S
+  x=  255.72  R
+  x=  266.76  M
+  x=  281.16  P
+  x=  291.36  D
+  x=  303.60  N
+  x=  316.56  S
+  x=  371.16  S
+  x=  380.40  D
+  x=  392.64  P
+  x=  402.96  D
+  x=  415.20  N
+  x=  428.16  D
+  x=  440.52  P
+  x=  450.84  M
+  x=  465.24  G
+  x=  477.36  R
+  x=  488.40  S
+  x=  508.32  P
+
+==========================================================================================
+Gamakyam | Mela 23 | Pages [147]
+Current Aro: R M P D N S
+Current Ava: S N D P M G P M G R
+
+RAW ROW: 9. Gamakyam S R M P D N S S N D P M G P M G R S P
+COORDINATES:
+  x=   98.52  9.
+  x=  120.36  Gamakyam
+  x=  234.96  S
+  x=  244.20  R
+  x=  255.24  M
+  x=  269.64  P
+  x=  279.84  D
+  x=  292.08  N
+  x=  305.04  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  G
+  x=  439.56  P
+  x=  449.76  M
+  x=  464.16  G
+  x=  476.28  R
+  x=  487.32  S
+  x=  508.56  P
+
+==========================================================================================
+Kamakya | Mela 23 | Pages [147]
+Current Aro: R M P D N S
+Current Ava: S N D P M G P M R G
+
+RAW ROW: 21. Kamakya S R M P D N S S N D P M G P M R G S AE
+COORDINATES:
+  x=   93.36  21.
+  x=  120.36  Kamakya
+  x=  234.96  S
+  x=  244.20  R
+  x=  255.24  M
+  x=  269.64  P
+  x=  279.84  D
+  x=  292.08  N
+  x=  305.04  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  G
+  x=  439.56  P
+  x=  449.76  M
+  x=  464.16  R
+  x=  475.20  G
+  x=  487.32  S
+  x=  496.92  AE
+
+==========================================================================================
+Veera Vasantham | Mela 24 | Pages [150]
+Current Aro: S G R M P S
+Current Ava: S N D N P M G R G R
+
+RAW ROW: 35. Veera Vasantham S G R M P S S N D N P M G R G R S AE
+COORDINATES:
+  x=   93.36  35.
+  x=  120.36  Veera
+  x=  154.20  Vasantham
+  x=  260.52  S
+  x=  269.76  G
+  x=  281.88  R
+  x=  292.92  M
+  x=  307.32  P
+  x=  317.52  S
+  x=  368.16  S
+  x=  377.40  N
+  x=  390.36  D
+  x=  402.60  N
+  x=  415.68  P
+  x=  425.88  M
+  x=  440.28  G
+  x=  452.40  R
+  x=  463.44  G
+  x=  475.56  R
+  x=  486.60  S
+  x=  499.20  AE
+
+==========================================================================================
+Jaya Sekara | Mela 28 | Pages [164]
+Current Aro: S R G M P D N S
+Current Ava: S N D P M N D M G R M G S R
+
+RAW ROW: 103. Jaya Sekara S R G M P D N S S N D P M N D M G R
+COORDINATES:
+  x=   93.36  103.
+  x=  121.56  Jaya
+  x=  147.24  Sekara
+  x=  237.84  S
+  x=  247.08  R
+  x=  258.12  G
+  x=  270.24  M
+  x=  284.64  P
+  x=  294.84  D
+  x=  307.08  N
+  x=  320.16  S
+  x=  373.44  S
+  x=  382.68  N
+  x=  395.64  D
+  x=  407.88  P
+  x=  418.08  M
+  x=  432.48  N
+  x=  445.56  D
+  x=  457.80  M
+  x=  472.20  G
+  x=  484.32  R
+
+RAW ROW: M G S R S R
+COORDINATES:
+  x=  439.44  M
+  x=  453.84  G
+  x=  465.96  S
+  x=  475.20  R
+  x=  486.24  S
+  x=  507.72  R
+
+==========================================================================================
+Mahurin | Mela 28 | Pages [165]
+Current Aro: S R M G R M P D S
+Current Ava: S N D P M G R S G R
+
+RAW ROW: 137. Mahurin S R M G R M P D S S N D PM G R S G R S AC
+COORDINATES:
+  x=   93.36  137.
+  x=  121.68  Mahurin
+  x=  237.96  S
+  x=  247.20  R
+  x=  258.24  M
+  x=  272.64  G
+  x=  284.76  R
+  x=  295.80  M
+  x=  310.20  P
+  x=  320.40  D
+  x=  332.64  S
+  x=  373.32  S
+  x=  382.56  N
+  x=  395.52  D
+  x=  407.76  PM
+  x=  429.36  G
+  x=  441.48  R
+  x=  452.64  S
+  x=  461.88  G
+  x=  474.00  R
+  x=  485.04  S
+  x=  497.88  AC
+
+==========================================================================================
+Nayaki | Mela 28 | Pages [167]
+Current Aro: S G M P D S
+Current Ava: S D P D N D P M G R
+
+RAW ROW: 2 S G M P D S S D P D N D P M G R S R
+COORDINATES:
+  x=  206.76  2
+  x=  237.96  S
+  x=  247.20  G
+  x=  259.32  M
+  x=  273.72  P
+  x=  283.92  D
+  x=  296.28  S
+  x=  373.44  S
+  x=  382.68  D
+  x=  394.92  P
+  x=  405.24  D
+  x=  417.48  N
+  x=  430.44  D
+  x=  442.80  P
+  x=  453.00  M
+  x=  467.40  G
+  x=  479.52  R
+  x=  490.56  S
+  x=  507.84  R
+
+==========================================================================================
+Palaranjani | Mela 28 | Pages [168]
+Current Aro: S G P D S
+Current Ava: S N D P M G M R S
+
+RAW ROW: 184. Palaranjani S G P D S S N D P M G M R S -
+COORDINATES:
+  x=   93.36  184.
+  x=  121.56  Palaranjani
+  x=  237.96  S
+  x=  247.20  G
+  x=  259.32  P
+  x=  269.64  D
+  x=  281.88  S
+  x=  373.44  S
+  x=  382.68  N
+  x=  395.64  D
+  x=  407.88  P
+  x=  418.08  M
+  x=  432.48  G
+  x=  444.60  M
+  x=  459.00  R
+  x=  470.04  S
+  x=  511.80  -
+
+==========================================================================================
+Sugandamarutha | Mela 28 | Pages [171]
+Current Aro: S R G M N D M P D N S
+Current Ava: S N D P M G M P G R
+
+RAW ROW: 253. Sugandamarutha S R G M N D M
+COORDINATES:
+  x=   93.36  253.
+  x=  121.68  Sugandamarutha
+  x=  243.60  S
+  x=  252.84  R
+  x=  263.88  G
+  x=  276.00  M
+  x=  290.40  N
+  x=  303.36  D
+  x=  315.60  M
+
+RAW ROW: P D N S S N D P M G M P G R S R
+COORDINATES:
+  x=  282.60  P
+  x=  292.80  D
+  x=  305.04  N
+  x=  318.00  S
+  x=  373.56  S
+  x=  382.80  N
+  x=  395.76  D
+  x=  408.00  P
+  x=  418.20  M
+  x=  432.60  G
+  x=  444.72  M
+  x=  459.12  P
+  x=  469.44  G
+  x=  481.56  R
+  x=  492.60  S
+  x=  507.60  R
+
+==========================================================================================
+Varna Deepika | Mela 28 | Pages [172]
+Current Aro: S G M P D N S
+Current Ava: S N D N P M R G M R
+
+RAW ROW: 281. Varna Deepika S G M P D N S S N D N P M R G M R S P
+COORDINATES:
+  x=   93.36  281.
+  x=  121.56  Varna
+  x=  156.96  Deepika
+  x=  243.60  S
+  x=  252.84  G
+  x=  264.96  M
+  x=  279.36  P
+  x=  289.56  D
+  x=  301.80  N
+  x=  314.88  S
+  x=  373.44  S
+  x=  382.68  N
+  x=  395.64  D
+  x=  407.88  N
+  x=  420.96  P
+  x=  431.16  M
+  x=  445.56  R
+  x=  456.60  G
+  x=  468.72  M
+  x=  483.12  R
+  x=  494.16  S
+  x=  508.32  P
+
+==========================================================================================
+Varna Dhwaja | Mela 28 | Pages [172]
+Current Aro: S R M P D S
+Current Ava: S N P D P M G R M G
+
+RAW ROW: 282. Varna Dhwaja S R M P D S S N P D P M G R M G S R
+COORDINATES:
+  x=   93.36  282.
+  x=  121.56  Varna
+  x=  156.84  Dhwaja
+  x=  243.60  S
+  x=  252.84  R
+  x=  263.88  M
+  x=  278.28  P
+  x=  288.48  D
+  x=  300.72  S
+  x=  373.44  S
+  x=  382.68  N
+  x=  395.64  P
+  x=  405.84  D
+  x=  418.20  P
+  x=  428.40  M
+  x=  442.80  G
+  x=  454.92  R
+  x=  465.96  M
+  x=  480.36  G
+  x=  492.48  S
+  x=  507.60  R
+
+==========================================================================================
+Ahiri Nata | Mela 29 | Pages [173]
+Current Aro: S M G M P D N S
+Current Ava: S N P D N P G M M G
+
+RAW ROW: 2 S M G M P D N S S N P D N P G M M G S P
+COORDINATES:
+  x=  215.28  2
+  x=  246.48  S
+  x=  255.72  M
+  x=  270.12  G
+  x=  282.24  M
+  x=  296.64  P
+  x=  306.84  D
+  x=  319.08  N
+  x=  332.04  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  P
+  x=  436.20  G
+  x=  448.32  M
+  x=  462.72  M
+  x=  477.12  G
+  x=  489.36  S
+  x=  508.44  P
+
+==========================================================================================
+Agama Priya | Mela 29 | Pages [173]
+Current Aro: S R G M P M D N S
+Current Ava: S N P D N P M G R G
+
+RAW ROW: 2. Agama Priya S R G M P M D N S S N P D N P M G R G S L
+COORDINATES:
+  x=   98.52  2.
+  x=  120.36  Agama
+  x=  162.00  Priya
+  x=  246.48  S
+  x=  255.72  R
+  x=  266.76  G
+  x=  278.88  M
+  x=  293.28  P
+  x=  303.48  M
+  x=  317.88  D
+  x=  330.12  N
+  x=  343.08  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  D
+  x=  413.04  N
+  x=  426.00  P
+  x=  436.20  M
+  x=  450.60  G
+  x=  462.72  R
+  x=  473.76  G
+  x=  486.00  S
+  x=  508.44  L
+
+==========================================================================================
+Kurinji | Mela 29 | Pages [179]
+Current Aro: S R G M G M P N N S
+Current Ava: S N P N D D P M G R
+
+RAW ROW: 4 S R G M G M P N N S S N P N D D P M G R S AC
+COORDINATES:
+  x=  215.28  4
+  x=  240.60  S
+  x=  249.84  R
+  x=  260.88  G
+  x=  273.00  M
+  x=  287.40  G
+  x=  299.52  M
+  x=  313.92  P
+  x=  324.12  N
+  x=  337.08  N
+  x=  350.04  S
+  x=  368.16  S
+  x=  377.40  N
+  x=  390.36  P
+  x=  400.56  N
+  x=  413.64  D
+  x=  425.88  D
+  x=  438.12  P
+  x=  448.32  M
+  x=  462.72  G
+  x=  474.84  R
+  x=  486.00  S
+  x=  497.76  AC
+
+==========================================================================================
+Narayani | Mela 29 | Pages [180]
+Current Aro: S R G M P D S
+Current Ava: S N P N D P M G R G
+
+RAW ROW: 3 S R G M P D S S N P N D P M G R G S AJ
+COORDINATES:
+  x=  215.28  3
+  x=  252.12  S
+  x=  261.36  R
+  x=  272.40  G
+  x=  284.52  M
+  x=  298.92  P
+  x=  309.12  D
+  x=  321.48  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  P
+  x=  400.68  N
+  x=  413.76  D
+  x=  426.00  P
+  x=  436.20  M
+  x=  450.60  G
+  x=  462.72  R
+  x=  473.76  G
+  x=  486.00  S
+  x=  502.32  AJ
+
+==========================================================================================
+Satkavitha | Mela 29 | Pages [183]
+Current Aro: S G M P N S
+Current Ava: S N D P M G R M G R
+
+RAW ROW: 225. Satkavitha S G M P N S S N D P M G R M G R S R
+COORDINATES:
+  x=   93.36  225.
+  x=  120.36  Satkavitha
+  x=  237.96  S
+  x=  247.20  G
+  x=  259.32  M
+  x=  273.72  P
+  x=  283.92  N
+  x=  296.88  S
+  x=  368.28  S
+  x=  377.52  N
+  x=  390.48  D
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  G
+  x=  439.44  R
+  x=  450.48  M
+  x=  464.88  G
+  x=  477.00  R
+  x=  488.16  S
+  x=  507.72  R
+
+==========================================================================================
+Sudha Manohari | Mela 29 | Pages [183]
+Current Aro: S G M G R M P D N S
+Current Ava: S D N P M G M R G R
+
+RAW ROW: 244. Sudha Manohari S G M G R M P D N S S D N P M G M R G R S L
+COORDINATES:
+  x=   93.36  244.
+  x=  120.36  Sudha
+  x=  156.84  Manohari
+  x=  246.48  S
+  x=  255.72  G
+  x=  267.84  M
+  x=  282.24  G
+  x=  294.36  R
+  x=  305.40  M
+  x=  319.80  P
+  x=  330.00  D
+  x=  342.24  N
+  x=  355.32  S
+  x=  368.28  S
+  x=  377.52  D
+  x=  389.76  N
+  x=  402.72  P
+  x=  412.92  M
+  x=  427.32  G
+  x=  439.44  M
+  x=  453.84  R
+  x=  464.88  G
+  x=  477.00  R
+  x=  488.16  S
+  x=  508.56  L
+
+==========================================================================================
+Samantha Jingla | Mela 32 | Pages [190]
+Current Aro: S R G M P D N S
+Current Ava: S N P D N P M R G
+
+RAW ROW: 2 S R G M P D N S S N P D N P M R G R S P
+COORDINATES:
+  x=  206.76  2
+  x=  254.76  S
+  x=  264.00  R
+  x=  275.04  G
+  x=  287.16  M
+  x=  301.56  P
+  x=  311.76  D
+  x=  324.00  N
+  x=  337.08  S
+  x=  382.56  S
+  x=  391.80  N
+  x=  404.76  P
+  x=  414.96  D
+  x=  427.32  N
+  x=  440.28  P
+  x=  450.48  M
+  x=  464.88  R
+  x=  475.92  G
+  x=  488.04  R
+  x=  499.32  S
+  x=  508.44  P
+
+==========================================================================================
+Mandha Krantha | Mela 35 | Pages [195]
+Current Aro: S G M P N S
+Current Ava: S D N D M P M G R
+
+RAW ROW: 12. Mandha Krantha S G M P N S S D N D M P M G R S AE
+COORDINATES:
+  x=   93.36  12.
+  x=  120.36  Mandha
+  x=  167.76  Krantha
+  x=  252.00  S
+  x=  261.24  G
+  x=  273.36  M
+  x=  287.76  P
+  x=  297.96  N
+  x=  310.92  S
+  x=  376.68  S
+  x=  385.92  D
+  x=  398.16  N
+  x=  411.12  D
+  x=  423.36  M
+  x=  437.76  P
+  x=  447.96  M
+  x=  462.36  G
+  x=  474.48  R
+  x=  485.64  S
+  x=  499.08  AE
+
+==========================================================================================
+Chitanandi | Mela 36 | Pages [197]
+Current Aro: S R G M P D N S
+Current Ava: S N D N P M G M R
+
+RAW ROW: 6. Chitanandi S R G M P D N S S N D N P M G M R S AE
+COORDINATES:
+  x=   98.52  6.
+  x=  120.36  Chitanandi
+  x=  252.24  S
+  x=  261.48  R
+  x=  272.52  G
+  x=  284.64  M
+  x=  299.04  P
+  x=  309.24  D
+  x=  321.48  N
+  x=  334.56  S
+  x=  376.92  S
+  x=  386.16  N
+  x=  399.12  D
+  x=  411.36  N
+  x=  424.44  P
+  x=  434.64  M
+  x=  449.04  G
+  x=  461.16  M
+  x=  475.56  R
+  x=  486.60  S
+  x=  499.20  AE
+
+==========================================================================================
+Jagan Mohanam | Mela 38 | Pages [201]
+Current Aro: S R M P D S N
+Current Ava: S S N D P M
+
+RAW ROW: 6. Jagan Mohanam S R M P D S N S S N D P M G R S
+COORDINATES:
+  x=   98.52  6.
+  x=  120.36  Jagan
+  x=  152.88  Mohanam
+  x=  288.48  S
+  x=  297.72  R
+  x=  308.76  M
+  x=  323.16  P
+  x=  333.36  D
+  x=  345.60  S
+  x=  354.84  N
+  x=  367.92  S
+  x=  427.08  S
+  x=  436.32  N
+  x=  449.28  D
+  x=  461.52  P
+  x=  471.72  M
+  x=  486.12  G
+  x=  498.24  R
+  x=  509.40  S
+
+==========================================================================================
+Agama Priya | Mela 45 | Pages [215]
+Current Aro: S R G M P M D N S
+Current Ava: S N P D N P M G R G
+
+RAW ROW: 2. Agama Priya S R G M P M D N S S N P D N P M G R G S R
+COORDINATES:
+  x=   98.52  2.
+  x=  120.36  Agama
+  x=  162.00  Priya
+  x=  246.48  S
+  x=  255.72  R
+  x=  266.76  G
+  x=  278.88  M
+  x=  293.28  P
+  x=  303.48  M
+  x=  317.88  D
+  x=  330.12  N
+  x=  343.08  S
+  x=  371.16  S
+  x=  380.40  N
+  x=  393.36  P
+  x=  403.56  D
+  x=  415.92  N
+  x=  428.88  P
+  x=  439.08  M
+  x=  453.48  G
+  x=  465.60  R
+  x=  476.64  G
+  x=  488.88  S
+  x=  507.72  R
+
+==========================================================================================
+Subra Varali | Mela 45 | Pages [217]
+Current Aro: S G M P D N S
+Current Ava: S N P D P M G R M G
+
+RAW ROW: 55. Subra Varali S G M P D N S S N P D P M G R M G S R
+COORDINATES:
+  x=   93.36  55.
+  x=  120.36  Subra
+  x=  154.20  Varali
+  x=  246.48  S
+  x=  255.72  G
+  x=  267.84  M
+  x=  282.24  P
+  x=  292.44  D
+  x=  304.68  N
+  x=  317.76  S
+  x=  371.04  S
+  x=  380.28  N
+  x=  393.24  P
+  x=  403.44  D
+  x=  415.80  P
+  x=  426.00  M
+  x=  440.40  G
+  x=  452.52  R
+  x=  463.56  M
+  x=  477.96  G
+  x=  490.08  S
+  x=  507.72  R
+
+==========================================================================================
+Niga Manasa | Mela 48 | Pages [223]
+Current Aro: S R G M P D N S
+Current Ava: S D N P M R G M G R
+
+RAW ROW: 24. Niga Manasa S R G M P D N S S D N P M R G M G R S AE
+COORDINATES:
+  x=   93.36  24.
+  x=  120.36  Niga
+  x=  149.52  Manasa
+  x=  246.48  S
+  x=  255.72  R
+  x=  266.76  G
+  x=  278.88  M
+  x=  293.28  P
+  x=  303.48  D
+  x=  315.72  N
+  x=  328.80  S
+  x=  371.16  S
+  x=  380.40  D
+  x=  392.64  N
+  x=  405.60  P
+  x=  415.80  M
+  x=  430.20  R
+  x=  441.24  G
+  x=  453.36  M
+  x=  467.76  G
+  x=  479.88  R
+  x=  491.04  S
+  x=  500.28  AE
+
+==========================================================================================
+Prabhasa | Mela 48 | Pages [223]
+Current Aro: S R G M P D S
+Current Ava: S N D P M G R G M G
+
+RAW ROW: 2 S R G M P D S S N D P M G R G M G S R
+COORDINATES:
+  x=  206.76  2
+  x=  246.48  S
+  x=  255.72  R
+  x=  266.76  G
+  x=  278.88  M
+  x=  293.28  P
+  x=  303.48  D
+  x=  315.84  S
+  x=  371.16  S
+  x=  380.40  N
+  x=  393.36  D
+  x=  405.60  P
+  x=  415.80  M
+  x=  430.20  G
+  x=  442.32  R
+  x=  453.36  G
+  x=  465.48  M
+  x=  479.88  G
+  x=  492.12  S
+  x=  507.48  R
+
+==========================================================================================
+Bramara Tarangini | Mela 51 | Pages [228]
+Current Aro: S R G M P D N S
+Current Ava: S P D N P M R G M R
+
+RAW ROW: 6. Bramara Tarangini S R G M P D N S S P D N P M R G M R S R
+COORDINATES:
+  x=   98.52  6.
+  x=  120.36  Bramara
+  x=  168.72  Tarangini
+  x=  246.36  S
+  x=  255.60  R
+  x=  266.64  G
+  x=  278.76  M
+  x=  293.16  P
+  x=  303.36  D
+  x=  315.60  N
+  x=  328.68  S
+  x=  371.16  S
+  x=  380.40  P
+  x=  390.60  D
+  x=  402.84  N
+  x=  415.92  P
+  x=  426.12  M
+  x=  440.52  R
+  x=  451.56  G
+  x=  463.68  M
+  x=  478.08  R
+  x=  489.12  S
+  x=  507.72  R
+
+==========================================================================================
+Dheepakam | Mela 51 | Pages [228]
+Current Aro: S G M P D P S
+Current Ava: S N D N P G P M G R
+
+RAW ROW: 2 S G M P D P S S N D N P G P M G R S R
+COORDINATES:
+  x=  206.76  2
+  x=  246.48  S
+  x=  255.72  G
+  x=  267.84  M
+  x=  282.24  P
+  x=  292.44  D
+  x=  304.80  P
+  x=  315.00  S
+  x=  371.16  S
+  x=  380.40  N
+  x=  393.36  D
+  x=  405.60  N
+  x=  418.68  P
+  x=  428.88  G
+  x=  441.00  P
+  x=  451.20  M
+  x=  465.60  G
+  x=  477.72  R
+  x=  488.88  S
+  x=  507.72  R
+
+==========================================================================================
+Nishadam | Mela 60 | Pages [250]
+Current Aro: S G R M P S
+Current Ava: S N D M P N P M G R
+
+RAW ROW: 2 S G R M P S S N D M P N P M G R S R
+COORDINATES:
+  x=  206.76  2
+  x=  246.48  S
+  x=  255.72  G
+  x=  267.84  R
+  x=  278.88  M
+  x=  293.28  P
+  x=  303.48  S
+  x=  371.16  S
+  x=  380.40  N
+  x=  393.36  D
+  x=  405.60  M
+  x=  420.00  P
+  x=  430.20  N
+  x=  443.28  P
+  x=  453.48  M
+  x=  467.88  G
+  x=  480.00  R
+  x=  491.16  S
+  x=  507.72  R
+
+==========================================================================================
+Saranga | Mela 64 | Pages [260]
+Current Aro: S R G M P N S
+Current Ava: S N D P M R G M R
+
+RAW ROW: 2 S R G M P N S S N D P M R G M R S P
+COORDINATES:
+  x=  206.76  2
+  x=  254.76  S
+  x=  264.00  R
+  x=  275.04  G
+  x=  287.16  M
+  x=  301.56  P
+  x=  311.76  N
+  x=  324.72  S
+  x=  379.68  S
+  x=  388.92  N
+  x=  401.88  D
+  x=  414.12  P
+  x=  424.32  M
+  x=  438.72  R
+  x=  449.76  G
+  x=  461.88  M
+  x=  476.28  R
+  x=  487.32  S
+  x=  508.44  P
+
+==========================================================================================
+Vilamburi | Mela 64 | Pages [261]
+Current Aro: S R G P D S
+Current Ava: S N D N P M P G R
+
+RAW ROW: 64. Vilamburi S R G P D S S N D N P M P G R S AE
+COORDINATES:
+  x=   93.36  64.
+  x=  120.36  Vilamburi
+  x=  254.76  S
+  x=  264.00  R
+  x=  275.04  G
+  x=  287.16  P
+  x=  297.36  D
+  x=  309.72  S
+  x=  379.56  S
+  x=  388.80  N
+  x=  401.76  D
+  x=  414.00  N
+  x=  427.08  P
+  x=  437.28  M
+  x=  451.68  P
+  x=  461.88  G
+  x=  474.00  R
+  x=  485.04  S
+  x=  499.08  AE
+
+==========================================================================================
+Dhara Pallavam | Mela 65 | Pages [263]
+Current Aro: S R M G M P N S
+Current Ava: S N D P M G M R G R
+
+RAW ROW: 23. Dhara Pallavam S R M G M P N S S N D P M G M R G R S R
+COORDINATES:
+  x=   93.36  23.
+  x=  120.36  Dhara
+  x=  156.36  Pallavam
+  x=  252.00  S
+  x=  261.24  R
+  x=  272.28  M
+  x=  286.68  G
+  x=  298.80  M
+  x=  313.20  P
+  x=  323.40  N
+  x=  336.36  S
+  x=  371.16  S
+  x=  380.40  N
+  x=  393.36  D
+  x=  405.60  P
+  x=  415.80  M
+  x=  430.20  G
+  x=  442.32  M
+  x=  456.72  R
+  x=  467.76  G
+  x=  479.88  R
+  x=  491.04  S
+  x=  507.72  R
+
+==========================================================================================
+Gana Suprabhata | Mela 65 | Pages [263]
+Current Aro: S R M P D S
+Current Ava: S D P D N D P M G R
+
+RAW ROW: 29. Gana Suprabhata S R M P D S S D P D N D P M G R S R
+COORDINATES:
+  x=   93.36  29.
+  x=  120.36  Gana
+  x=  151.44  Suprabhata
+  x=  252.12  S
+  x=  261.48  R
+  x=  272.64  M
+  x=  287.16  P
+  x=  297.48  D
+  x=  309.84  S
+  x=  372.72  S
+  x=  382.08  D
+  x=  394.44  P
+  x=  404.76  D
+  x=  417.12  N
+  x=  430.20  D
+  x=  442.56  P
+  x=  452.88  M
+  x=  467.40  G
+  x=  479.64  R
+  x=  490.56  S
+  x=  510.12  R
+
+==========================================================================================
+Karnamanjari | Mela 65 | Pages [264]
+Current Aro: S R G M N S
+Current Ava: S D N D P M R M G R
+
+RAW ROW: 50. Karnamanjari S R G M N S S D N D P M R M G R S R
+COORDINATES:
+  x=   93.36  50.
+  x=  120.36  Karnamanjari
+  x=  252.24  S
+  x=  261.48  R
+  x=  272.52  G
+  x=  284.64  M
+  x=  299.04  N
+  x=  312.00  S
+  x=  371.28  S
+  x=  380.52  D
+  x=  392.76  N
+  x=  405.72  D
+  x=  418.08  P
+  x=  428.28  M
+  x=  442.68  R
+  x=  453.72  M
+  x=  468.12  G
+  x=  480.24  R
+  x=  491.28  S
+  x=  507.72  R
+
+==========================================================================================
+Suprasvini | Mela 65 | Pages [266]
+Current Aro: S R G M P D N S
+Current Ava: S N D N P D M G R G
+
+RAW ROW: 108. Suprasvini S R G M P D N S S N D N P D M G R G S R
+COORDINATES:
+  x=   93.36  108.
+  x=  120.36  Suprasvini
+  x=  257.64  S
+  x=  266.88  R
+  x=  277.92  G
+  x=  290.04  M
+  x=  304.44  P
+  x=  314.64  D
+  x=  326.88  N
+  x=  339.96  S
+  x=  376.68  S
+  x=  385.92  N
+  x=  398.88  D
+  x=  411.12  N
+  x=  424.20  P
+  x=  434.40  D
+  x=  446.64  M
+  x=  461.04  G
+  x=  473.16  R
+  x=  484.20  G
+  x=  496.56  S
+  x=  507.60  R
+
+==========================================================================================
+Tharapallaava | Mela 65 | Pages [266]
+Current Aro: S R M G M P N S
+Current Ava: S N D P M G M R G
+
+RAW ROW: 116. Tharapallaava S R M G M P N S S N D P M G M R G R S R
+COORDINATES:
+  x=   93.36  116.
+  x=  120.36  Tharapallaava
+  x=  257.64  S
+  x=  266.88  R
+  x=  277.92  M
+  x=  292.32  G
+  x=  304.44  M
+  x=  318.84  P
+  x=  329.04  N
+  x=  342.00  S
+  x=  376.68  S
+  x=  385.92  N
+  x=  398.88  D
+  x=  411.12  P
+  x=  421.32  M
+  x=  435.72  G
+  x=  447.84  M
+  x=  462.24  R
+  x=  473.28  G
+  x=  485.40  R
+  x=  496.68  S
+  x=  507.60  R
+
+==========================================================================================
+Pratapa Saranga | Mela 71 | Pages [275]
+Current Aro: S R G M P D
+Current Ava: S S N D P M
+
+RAW ROW: 12. Pratapa Saranga S R G M P D S S N D P M G S
+COORDINATES:
+  x=   93.36  12.
+  x=  120.36  Pratapa
+  x=  164.52  Saranga
+  x=  294.36  S
+  x=  304.32  R
+  x=  316.08  G
+  x=  328.92  M
+  x=  344.04  P
+  x=  354.96  D
+  x=  367.92  S
+  x=  437.04  S
+  x=  447.00  N
+  x=  460.68  D
+  x=  473.64  P
+  x=  484.56  M
+  x=  499.68  G
+  x=  512.52  S
+
+==========================================================================================
+Rasamanjari | Mela 72 | Pages [276]
+Current Aro: S R G S P M P N D N S
+Current Ava: S N D N P P M P R G
+
+RAW ROW: 3 S R G S P M P N S N D N P P M P R G S AC
+COORDINATES:
+  x=  206.76  3
+  x=  246.48  S
+  x=  255.72  R
+  x=  266.76  G
+  x=  278.88  S
+  x=  288.24  P
+  x=  298.44  M
+  x=  312.84  P
+  x=  323.04  N
+  x=  371.16  S
+  x=  380.40  N
+  x=  393.36  D
+  x=  405.60  N
+  x=  418.68  P
+  x=  428.88  P
+  x=  439.08  M
+  x=  453.48  P
+  x=  463.68  R
+  x=  474.72  G
+  x=  486.96  S
+  x=  497.88  AC
+
+RAW ROW: D N S
+COORDINATES:
+  x=  297.48  D
+  x=  309.72  N
+  x=  322.68  S

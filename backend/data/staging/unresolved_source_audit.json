@@ -1,0 +1,11850 @@
+[
+  {
+    "name": "Sama Vasantham",
+    "melakarta_number": 8,
+    "entry_number": 78,
+    "variant_number": 1,
+    "pages": [
+      81
+    ],
+    "arohanam": "S",
+    "avarohanam": "R G M P N S S N D P M",
+    "source_codes": [
+      "G R"
+    ],
+    "raw_rows": [
+      "78. Sama Vasantham S R G M P N SS N D P M G R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "78.",
+        "x": 93.36
+      },
+      {
+        "text": "Sama",
+        "x": 120.36
+      },
+      {
+        "text": "Vasantham",
+        "x": 152.04
+      },
+      {
+        "text": "S",
+        "x": 359.88
+      },
+      {
+        "text": "R",
+        "x": 369.12
+      },
+      {
+        "text": "G",
+        "x": 380.16
+      },
+      {
+        "text": "M",
+        "x": 392.28
+      },
+      {
+        "text": "P",
+        "x": 406.68
+      },
+      {
+        "text": "N",
+        "x": 416.88
+      },
+      {
+        "text": "SS",
+        "x": 429.84
+      },
+      {
+        "text": "N",
+        "x": 445.92
+      },
+      {
+        "text": "D",
+        "x": 459.48
+      },
+      {
+        "text": "P",
+        "x": 472.2
+      },
+      {
+        "text": "M",
+        "x": 483.0
+      },
+      {
+        "text": "G",
+        "x": 497.88
+      },
+      {
+        "text": "R",
+        "x": 510.6
+      }
+    ]
+  },
+  {
+    "name": "Raubyanayakam",
+    "melakarta_number": 12,
+    "entry_number": 13,
+    "variant_number": 1,
+    "pages": [
+      90
+    ],
+    "arohanam": "S M P D N S",
+    "avarohanam": "S D N P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "13. Raubyanayakam (Raubya) S M P D N S S D N P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "13.",
+        "x": 93.36
+      },
+      {
+        "text": "Raubyanayakam",
+        "x": 120.36
+      },
+      {
+        "text": "(Raubya)",
+        "x": 212.88
+      },
+      {
+        "text": "S",
+        "x": 269.04
+      },
+      {
+        "text": "M",
+        "x": 278.28
+      },
+      {
+        "text": "P",
+        "x": 292.68
+      },
+      {
+        "text": "D",
+        "x": 302.88
+      },
+      {
+        "text": "N",
+        "x": 315.12
+      },
+      {
+        "text": "S",
+        "x": 328.2
+      },
+      {
+        "text": "S",
+        "x": 385.44
+      },
+      {
+        "text": "D",
+        "x": 394.68
+      },
+      {
+        "text": "N",
+        "x": 406.92
+      },
+      {
+        "text": "P",
+        "x": 419.88
+      },
+      {
+        "text": "M",
+        "x": 430.08
+      },
+      {
+        "text": "G",
+        "x": 444.48
+      },
+      {
+        "text": "R",
+        "x": 456.6
+      },
+      {
+        "text": "S",
+        "x": 467.76
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Raubyanayakam",
+    "melakarta_number": 12,
+    "entry_number": 13,
+    "variant_number": 2,
+    "pages": [
+      90
+    ],
+    "arohanam": "S R G P S",
+    "avarohanam": "S D N D M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "2 S R G P S S D N D M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 228.36
+      },
+      {
+        "text": "S",
+        "x": 269.16
+      },
+      {
+        "text": "R",
+        "x": 278.4
+      },
+      {
+        "text": "G",
+        "x": 289.44
+      },
+      {
+        "text": "P",
+        "x": 301.56
+      },
+      {
+        "text": "S",
+        "x": 311.88
+      },
+      {
+        "text": "S",
+        "x": 385.32
+      },
+      {
+        "text": "D",
+        "x": 394.56
+      },
+      {
+        "text": "N",
+        "x": 406.8
+      },
+      {
+        "text": "D",
+        "x": 419.76
+      },
+      {
+        "text": "M",
+        "x": 432.0
+      },
+      {
+        "text": "G",
+        "x": 446.4
+      },
+      {
+        "text": "R",
+        "x": 458.52
+      },
+      {
+        "text": "S",
+        "x": 469.68
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Raubyanayakam",
+    "melakarta_number": 12,
+    "entry_number": 13,
+    "variant_number": 3,
+    "pages": [
+      90
+    ],
+    "arohanam": "S M P D N S",
+    "avarohanam": "S N D N D P M G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "3 S M P D N S S N D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 228.36
+      },
+      {
+        "text": "S",
+        "x": 269.16
+      },
+      {
+        "text": "M",
+        "x": 278.4
+      },
+      {
+        "text": "P",
+        "x": 292.8
+      },
+      {
+        "text": "D",
+        "x": 303.0
+      },
+      {
+        "text": "N",
+        "x": 315.24
+      },
+      {
+        "text": "S",
+        "x": 328.32
+      },
+      {
+        "text": "S",
+        "x": 385.44
+      },
+      {
+        "text": "N",
+        "x": 394.68
+      },
+      {
+        "text": "D",
+        "x": 407.64
+      },
+      {
+        "text": "N",
+        "x": 419.88
+      },
+      {
+        "text": "D",
+        "x": 432.96
+      },
+      {
+        "text": "P",
+        "x": 445.2
+      },
+      {
+        "text": "M",
+        "x": 455.4
+      },
+      {
+        "text": "G",
+        "x": 469.8
+      },
+      {
+        "text": "R",
+        "x": 481.92
+      },
+      {
+        "text": "S",
+        "x": 492.96
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Raubyanayakam",
+    "melakarta_number": 12,
+    "entry_number": 13,
+    "variant_number": 4,
+    "pages": [
+      90
+    ],
+    "arohanam": "S R G M P N S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "4 S R G M P N S S N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 228.36
+      },
+      {
+        "text": "S",
+        "x": 269.16
+      },
+      {
+        "text": "R",
+        "x": 278.4
+      },
+      {
+        "text": "G",
+        "x": 289.44
+      },
+      {
+        "text": "M",
+        "x": 301.56
+      },
+      {
+        "text": "P",
+        "x": 315.96
+      },
+      {
+        "text": "N",
+        "x": 326.16
+      },
+      {
+        "text": "S",
+        "x": 339.12
+      },
+      {
+        "text": "S",
+        "x": 385.32
+      },
+      {
+        "text": "N",
+        "x": 394.56
+      },
+      {
+        "text": "D",
+        "x": 407.52
+      },
+      {
+        "text": "P",
+        "x": 419.76
+      },
+      {
+        "text": "M",
+        "x": 429.96
+      },
+      {
+        "text": "G",
+        "x": 444.36
+      },
+      {
+        "text": "R",
+        "x": 456.48
+      },
+      {
+        "text": "S",
+        "x": 467.64
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Raubyanayakam",
+    "melakarta_number": 12,
+    "entry_number": 13,
+    "variant_number": 5,
+    "pages": [
+      90
+    ],
+    "arohanam": "S M P D N S",
+    "avarohanam": "S N P M G R S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "5 S M P D N S S N P M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "5",
+        "x": 228.36
+      },
+      {
+        "text": "S",
+        "x": 269.16
+      },
+      {
+        "text": "M",
+        "x": 278.4
+      },
+      {
+        "text": "P",
+        "x": 292.8
+      },
+      {
+        "text": "D",
+        "x": 303.0
+      },
+      {
+        "text": "N",
+        "x": 315.24
+      },
+      {
+        "text": "S",
+        "x": 328.32
+      },
+      {
+        "text": "S",
+        "x": 385.44
+      },
+      {
+        "text": "N",
+        "x": 394.68
+      },
+      {
+        "text": "P",
+        "x": 407.64
+      },
+      {
+        "text": "M",
+        "x": 417.84
+      },
+      {
+        "text": "G",
+        "x": 432.24
+      },
+      {
+        "text": "R",
+        "x": 444.36
+      },
+      {
+        "text": "S",
+        "x": 455.4
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Kalkada",
+    "melakarta_number": 13,
+    "entry_number": 16,
+    "variant_number": 1,
+    "pages": [
+      93
+    ],
+    "arohanam": "S R G P D N S S G M D N S S R G M R G M P D N S S R M G R G M P D N S",
+    "avarohanam": "S N D P G R S S N D M G R S S N P D N D P M G R S N P D N D P M G R",
+    "source_codes": [
+      "AE",
+      "R",
+      "S R"
+    ],
+    "raw_rows": [
+      "16. Kalkada S R G P D N S S N D P G R S AE",
+      "2 S G M D N S S N D M G R S R",
+      "3 S R G M R G M",
+      "P D N S S N P D N D P M G R S R",
+      "4 S R M G R G M",
+      "P D N S S N P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "16.",
+        "x": 93.36
+      },
+      {
+        "text": "Kalkada",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "P",
+        "x": 273.12
+      },
+      {
+        "text": "D",
+        "x": 283.32
+      },
+      {
+        "text": "N",
+        "x": 295.68
+      },
+      {
+        "text": "S",
+        "x": 308.64
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "G",
+        "x": 413.04
+      },
+      {
+        "text": "R",
+        "x": 425.16
+      },
+      {
+        "text": "S",
+        "x": 436.2
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      },
+      {
+        "text": "2",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "G",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 262.08
+      },
+      {
+        "text": "D",
+        "x": 276.48
+      },
+      {
+        "text": "N",
+        "x": 288.72
+      },
+      {
+        "text": "S",
+        "x": 301.68
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 402.72
+      },
+      {
+        "text": "G",
+        "x": 417.12
+      },
+      {
+        "text": "R",
+        "x": 429.24
+      },
+      {
+        "text": "S",
+        "x": 440.28
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "3",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 276.72
+      },
+      {
+        "text": "D",
+        "x": 286.92
+      },
+      {
+        "text": "N",
+        "x": 299.16
+      },
+      {
+        "text": "S",
+        "x": 312.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "4",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 261.0
+      },
+      {
+        "text": "G",
+        "x": 275.4
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 276.72
+      },
+      {
+        "text": "D",
+        "x": 286.92
+      },
+      {
+        "text": "N",
+        "x": 299.16
+      },
+      {
+        "text": "S",
+        "x": 312.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "2",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "G",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 262.08
+      },
+      {
+        "text": "D",
+        "x": 276.48
+      },
+      {
+        "text": "N",
+        "x": 288.72
+      },
+      {
+        "text": "S",
+        "x": 301.68
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 402.72
+      },
+      {
+        "text": "G",
+        "x": 417.12
+      },
+      {
+        "text": "R",
+        "x": 429.24
+      },
+      {
+        "text": "S",
+        "x": 440.28
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "3",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 279.72
+      },
+      {
+        "text": "D",
+        "x": 289.92
+      },
+      {
+        "text": "N",
+        "x": 302.16
+      },
+      {
+        "text": "S",
+        "x": 315.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "4",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 261.0
+      },
+      {
+        "text": "G",
+        "x": 275.4
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 276.72
+      },
+      {
+        "text": "D",
+        "x": 286.92
+      },
+      {
+        "text": "N",
+        "x": 299.16
+      },
+      {
+        "text": "S",
+        "x": 312.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Kaltada",
+    "melakarta_number": 13,
+    "entry_number": 17,
+    "variant_number": 1,
+    "pages": [
+      93
+    ],
+    "arohanam": "S R G P D N S S G M D N S S R G M R G M P D N S S R M G R G M P D N S",
+    "avarohanam": "S N D P G R S S N D M G R S S N P D N D P M G R S N P D N D P M G R",
+    "source_codes": [
+      "R",
+      "S R"
+    ],
+    "raw_rows": [
+      "17. Kaltada S R G P D N S S N D P G R S R",
+      "2 S G M D N S S N D M G R S R",
+      "3 S R G M R G M",
+      "P D N S S N P D N D P M G R S R",
+      "4 S R M G R G M",
+      "P D N S S N P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "G",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 262.08
+      },
+      {
+        "text": "D",
+        "x": 276.48
+      },
+      {
+        "text": "N",
+        "x": 288.72
+      },
+      {
+        "text": "S",
+        "x": 301.68
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 402.72
+      },
+      {
+        "text": "G",
+        "x": 417.12
+      },
+      {
+        "text": "R",
+        "x": 429.24
+      },
+      {
+        "text": "S",
+        "x": 440.28
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "3",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 276.72
+      },
+      {
+        "text": "D",
+        "x": 286.92
+      },
+      {
+        "text": "N",
+        "x": 299.16
+      },
+      {
+        "text": "S",
+        "x": 312.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "4",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 261.0
+      },
+      {
+        "text": "G",
+        "x": 275.4
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 276.72
+      },
+      {
+        "text": "D",
+        "x": 286.92
+      },
+      {
+        "text": "N",
+        "x": 299.16
+      },
+      {
+        "text": "S",
+        "x": 312.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "17.",
+        "x": 93.36
+      },
+      {
+        "text": "Kaltada",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "P",
+        "x": 273.12
+      },
+      {
+        "text": "D",
+        "x": 283.32
+      },
+      {
+        "text": "N",
+        "x": 295.68
+      },
+      {
+        "text": "S",
+        "x": 308.64
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "G",
+        "x": 413.04
+      },
+      {
+        "text": "R",
+        "x": 425.16
+      },
+      {
+        "text": "S",
+        "x": 436.2
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "2",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "G",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 262.08
+      },
+      {
+        "text": "D",
+        "x": 276.48
+      },
+      {
+        "text": "N",
+        "x": 288.72
+      },
+      {
+        "text": "S",
+        "x": 301.68
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 402.72
+      },
+      {
+        "text": "G",
+        "x": 417.12
+      },
+      {
+        "text": "R",
+        "x": 429.24
+      },
+      {
+        "text": "S",
+        "x": 440.28
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "3",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 279.72
+      },
+      {
+        "text": "D",
+        "x": 289.92
+      },
+      {
+        "text": "N",
+        "x": 302.16
+      },
+      {
+        "text": "S",
+        "x": 315.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "4",
+        "x": 189.6
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "M",
+        "x": 261.0
+      },
+      {
+        "text": "G",
+        "x": 275.4
+      },
+      {
+        "text": "R",
+        "x": 287.52
+      },
+      {
+        "text": "G",
+        "x": 298.56
+      },
+      {
+        "text": "M",
+        "x": 310.68
+      },
+      {
+        "text": "P",
+        "x": 276.72
+      },
+      {
+        "text": "D",
+        "x": 286.92
+      },
+      {
+        "text": "N",
+        "x": 299.16
+      },
+      {
+        "text": "S",
+        "x": 312.12
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "D",
+        "x": 426.0
+      },
+      {
+        "text": "P",
+        "x": 438.24
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Vasantha Bhairavi",
+    "melakarta_number": 14,
+    "entry_number": 45,
+    "variant_number": 5,
+    "pages": [
+      97
+    ],
+    "arohanam": "S R G M D N S",
+    "avarohanam": "S N D N G M P M G",
+    "source_codes": [
+      "R S P"
+    ],
+    "raw_rows": [
+      "5 S R G M D N S S N D N G M P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "5",
+        "x": 228.36
+      },
+      {
+        "text": "S",
+        "x": 249.24
+      },
+      {
+        "text": "R",
+        "x": 258.48
+      },
+      {
+        "text": "G",
+        "x": 269.52
+      },
+      {
+        "text": "M",
+        "x": 281.64
+      },
+      {
+        "text": "D",
+        "x": 296.04
+      },
+      {
+        "text": "N",
+        "x": 308.28
+      },
+      {
+        "text": "S",
+        "x": 321.24
+      },
+      {
+        "text": "S",
+        "x": 376.8
+      },
+      {
+        "text": "N",
+        "x": 386.04
+      },
+      {
+        "text": "D",
+        "x": 399.0
+      },
+      {
+        "text": "N",
+        "x": 411.24
+      },
+      {
+        "text": "G",
+        "x": 424.2
+      },
+      {
+        "text": "M",
+        "x": 436.32
+      },
+      {
+        "text": "P",
+        "x": 450.72
+      },
+      {
+        "text": "M",
+        "x": 460.92
+      },
+      {
+        "text": "G",
+        "x": 475.32
+      },
+      {
+        "text": "R",
+        "x": 487.44
+      },
+      {
+        "text": "S",
+        "x": 498.6
+      },
+      {
+        "text": "P",
+        "x": 508.32
+      }
+    ]
+  },
+  {
+    "name": "Deerga Tarangini",
+    "melakarta_number": 20,
+    "entry_number": 29,
+    "variant_number": 1,
+    "pages": [
+      122
+    ],
+    "arohanam": "S G M P D N S",
+    "avarohanam": "S N D P M G M R G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "29. Deerga Tarangini S G M P D N S S N D P M G M R G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "29.",
+        "x": 93.36
+      },
+      {
+        "text": "Deerga",
+        "x": 120.36
+      },
+      {
+        "text": "Tarangini",
+        "x": 161.64
+      },
+      {
+        "text": "S",
+        "x": 235.08
+      },
+      {
+        "text": "G",
+        "x": 244.32
+      },
+      {
+        "text": "M",
+        "x": 256.44
+      },
+      {
+        "text": "P",
+        "x": 270.84
+      },
+      {
+        "text": "D",
+        "x": 281.04
+      },
+      {
+        "text": "N",
+        "x": 293.28
+      },
+      {
+        "text": "S",
+        "x": 306.36
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "G",
+        "x": 427.32
+      },
+      {
+        "text": "M",
+        "x": 439.44
+      },
+      {
+        "text": "R",
+        "x": 453.84
+      },
+      {
+        "text": "G",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 477.0
+      },
+      {
+        "text": "S",
+        "x": 488.16
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Indu Ghantaravam",
+    "melakarta_number": 20,
+    "entry_number": 68,
+    "variant_number": 1,
+    "pages": [
+      124
+    ],
+    "arohanam": "S R M P D N D S",
+    "avarohanam": "S N D N P D M R G",
+    "source_codes": [
+      "G",
+      "S AE"
+    ],
+    "raw_rows": [
+      "68. Indu Ghantaravam S R M P D N D S S N D N P D M G",
+      "R G S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "68.",
+        "x": 93.36
+      },
+      {
+        "text": "Indu",
+        "x": 118.92
+      },
+      {
+        "text": "Ghantaravam",
+        "x": 147.48
+      },
+      {
+        "text": "S",
+        "x": 244.68
+      },
+      {
+        "text": "R",
+        "x": 253.92
+      },
+      {
+        "text": "M",
+        "x": 264.96
+      },
+      {
+        "text": "P",
+        "x": 279.36
+      },
+      {
+        "text": "D",
+        "x": 289.56
+      },
+      {
+        "text": "N",
+        "x": 301.8
+      },
+      {
+        "text": "D",
+        "x": 314.76
+      },
+      {
+        "text": "S",
+        "x": 327.12
+      },
+      {
+        "text": "S",
+        "x": 402.36
+      },
+      {
+        "text": "N",
+        "x": 411.6
+      },
+      {
+        "text": "D",
+        "x": 424.56
+      },
+      {
+        "text": "N",
+        "x": 436.8
+      },
+      {
+        "text": "P",
+        "x": 449.88
+      },
+      {
+        "text": "D",
+        "x": 460.08
+      },
+      {
+        "text": "M",
+        "x": 472.32
+      },
+      {
+        "text": "G",
+        "x": 486.72
+      },
+      {
+        "text": "R",
+        "x": 464.16
+      },
+      {
+        "text": "G",
+        "x": 475.2
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Manavali",
+    "melakarta_number": 20,
+    "entry_number": 118,
+    "variant_number": 1,
+    "pages": [
+      126
+    ],
+    "arohanam": "S G M N D N S",
+    "avarohanam": "S D P M G R S N D N",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "118. Manavali S G M N D N S S D P M G R S N D N S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "118.",
+        "x": 93.36
+      },
+      {
+        "text": "Manavali",
+        "x": 118.92
+      },
+      {
+        "text": "S",
+        "x": 243.72
+      },
+      {
+        "text": "G",
+        "x": 252.96
+      },
+      {
+        "text": "M",
+        "x": 265.08
+      },
+      {
+        "text": "N",
+        "x": 279.48
+      },
+      {
+        "text": "D",
+        "x": 292.44
+      },
+      {
+        "text": "N",
+        "x": 304.68
+      },
+      {
+        "text": "S",
+        "x": 317.76
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "D",
+        "x": 380.4
+      },
+      {
+        "text": "P",
+        "x": 392.64
+      },
+      {
+        "text": "M",
+        "x": 402.84
+      },
+      {
+        "text": "G",
+        "x": 417.24
+      },
+      {
+        "text": "R",
+        "x": 429.36
+      },
+      {
+        "text": "S",
+        "x": 440.52
+      },
+      {
+        "text": "N",
+        "x": 449.76
+      },
+      {
+        "text": "D",
+        "x": 462.72
+      },
+      {
+        "text": "N",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 488.04
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Sweeya",
+    "melakarta_number": 20,
+    "entry_number": 206,
+    "variant_number": 1,
+    "pages": [
+      130
+    ],
+    "arohanam": "S R G R M P N D N S",
+    "avarohanam": "S N P N D P M G R M G M R G",
+    "source_codes": [
+      "R",
+      "S R"
+    ],
+    "raw_rows": [
+      "206. Sweeya S R G R M P N D N S S N P N D P M G R M R",
+      "G M R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "206.",
+        "x": 93.36
+      },
+      {
+        "text": "Sweeya",
+        "x": 118.92
+      },
+      {
+        "text": "S",
+        "x": 243.6
+      },
+      {
+        "text": "R",
+        "x": 252.84
+      },
+      {
+        "text": "G",
+        "x": 263.88
+      },
+      {
+        "text": "R",
+        "x": 276.0
+      },
+      {
+        "text": "M",
+        "x": 287.04
+      },
+      {
+        "text": "P",
+        "x": 301.44
+      },
+      {
+        "text": "N",
+        "x": 311.64
+      },
+      {
+        "text": "D",
+        "x": 324.6
+      },
+      {
+        "text": "N",
+        "x": 336.96
+      },
+      {
+        "text": "S",
+        "x": 349.92
+      },
+      {
+        "text": "S",
+        "x": 371.04
+      },
+      {
+        "text": "N",
+        "x": 380.28
+      },
+      {
+        "text": "P",
+        "x": 393.36
+      },
+      {
+        "text": "N",
+        "x": 403.56
+      },
+      {
+        "text": "D",
+        "x": 416.52
+      },
+      {
+        "text": "P",
+        "x": 428.88
+      },
+      {
+        "text": "M",
+        "x": 439.08
+      },
+      {
+        "text": "G",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 465.6
+      },
+      {
+        "text": "M",
+        "x": 476.64
+      },
+      {
+        "text": "R",
+        "x": 491.04
+      },
+      {
+        "text": "G",
+        "x": 440.28
+      },
+      {
+        "text": "M",
+        "x": 452.4
+      },
+      {
+        "text": "R",
+        "x": 466.8
+      },
+      {
+        "text": "G",
+        "x": 477.84
+      },
+      {
+        "text": "S",
+        "x": 489.96
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Veera Gantaravam",
+    "melakarta_number": 20,
+    "entry_number": 219,
+    "variant_number": 1,
+    "pages": [
+      131
+    ],
+    "arohanam": "S M P D N S",
+    "avarohanam": "S N D P M G R G M G",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "219. Veera Gantaravam S M P D N S S N D P M G R G M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "219.",
+        "x": 93.36
+      },
+      {
+        "text": "Veera",
+        "x": 118.92
+      },
+      {
+        "text": "Gantaravam",
+        "x": 152.88
+      },
+      {
+        "text": "S",
+        "x": 243.6
+      },
+      {
+        "text": "M",
+        "x": 252.84
+      },
+      {
+        "text": "P",
+        "x": 267.24
+      },
+      {
+        "text": "D",
+        "x": 277.44
+      },
+      {
+        "text": "N",
+        "x": 289.68
+      },
+      {
+        "text": "S",
+        "x": 302.76
+      },
+      {
+        "text": "S",
+        "x": 371.28
+      },
+      {
+        "text": "N",
+        "x": 380.52
+      },
+      {
+        "text": "D",
+        "x": 393.48
+      },
+      {
+        "text": "P",
+        "x": 405.72
+      },
+      {
+        "text": "M",
+        "x": 415.92
+      },
+      {
+        "text": "G",
+        "x": 430.32
+      },
+      {
+        "text": "R",
+        "x": 442.44
+      },
+      {
+        "text": "G",
+        "x": 453.48
+      },
+      {
+        "text": "M",
+        "x": 465.6
+      },
+      {
+        "text": "G",
+        "x": 480.0
+      },
+      {
+        "text": "S",
+        "x": 492.24
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Bhagae Sri Kannada",
+    "melakarta_number": 22,
+    "entry_number": 13,
+    "variant_number": 1,
+    "pages": [
+      134
+    ],
+    "arohanam": "S G M D N S",
+    "avarohanam": "S N D D N P M G M R",
+    "source_codes": [
+      "S M"
+    ],
+    "raw_rows": [
+      "13. Bhagae Sri Kannada S G M D N S S N D D N P M G M R S M"
+    ],
+    "coordinate_words": [
+      {
+        "text": "13.",
+        "x": 93.36
+      },
+      {
+        "text": "Bhagae",
+        "x": 120.36
+      },
+      {
+        "text": "Sri",
+        "x": 162.0
+      },
+      {
+        "text": "Kannada",
+        "x": 179.4
+      },
+      {
+        "text": "S",
+        "x": 235.08
+      },
+      {
+        "text": "G",
+        "x": 244.32
+      },
+      {
+        "text": "M",
+        "x": 256.44
+      },
+      {
+        "text": "D",
+        "x": 270.84
+      },
+      {
+        "text": "N",
+        "x": 283.08
+      },
+      {
+        "text": "S",
+        "x": 296.04
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 402.72
+      },
+      {
+        "text": "N",
+        "x": 415.08
+      },
+      {
+        "text": "P",
+        "x": 428.04
+      },
+      {
+        "text": "M",
+        "x": 438.24
+      },
+      {
+        "text": "G",
+        "x": 452.64
+      },
+      {
+        "text": "M",
+        "x": 464.76
+      },
+      {
+        "text": "R",
+        "x": 479.16
+      },
+      {
+        "text": "S",
+        "x": 490.2
+      },
+      {
+        "text": "M",
+        "x": 504.36
+      }
+    ]
+  },
+  {
+    "name": "Bhoga Kannada",
+    "melakarta_number": 22,
+    "entry_number": 21,
+    "variant_number": 1,
+    "pages": [
+      135
+    ],
+    "arohanam": "R G M P D P N S",
+    "avarohanam": "S N D N P M G M R G",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "21. Bhoga Kannada S R G M P D P N S S N D N P M G M R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "21.",
+        "x": 93.36
+      },
+      {
+        "text": "Bhoga",
+        "x": 120.36
+      },
+      {
+        "text": "Kannada",
+        "x": 156.72
+      },
+      {
+        "text": "S",
+        "x": 234.96
+      },
+      {
+        "text": "R",
+        "x": 244.2
+      },
+      {
+        "text": "G",
+        "x": 255.24
+      },
+      {
+        "text": "M",
+        "x": 267.36
+      },
+      {
+        "text": "P",
+        "x": 281.76
+      },
+      {
+        "text": "D",
+        "x": 291.96
+      },
+      {
+        "text": "P",
+        "x": 304.2
+      },
+      {
+        "text": "N",
+        "x": 314.52
+      },
+      {
+        "text": "S",
+        "x": 327.48
+      },
+      {
+        "text": "S",
+        "x": 368.16
+      },
+      {
+        "text": "N",
+        "x": 377.4
+      },
+      {
+        "text": "D",
+        "x": 390.36
+      },
+      {
+        "text": "N",
+        "x": 402.6
+      },
+      {
+        "text": "P",
+        "x": 415.68
+      },
+      {
+        "text": "M",
+        "x": 425.88
+      },
+      {
+        "text": "G",
+        "x": 440.28
+      },
+      {
+        "text": "M",
+        "x": 452.4
+      },
+      {
+        "text": "R",
+        "x": 466.8
+      },
+      {
+        "text": "G",
+        "x": 477.84
+      },
+      {
+        "text": "S",
+        "x": 489.96
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Chaya Sopitha",
+    "melakarta_number": 22,
+    "entry_number": 36,
+    "variant_number": 1,
+    "pages": [
+      135
+    ],
+    "arohanam": "R G M P D S",
+    "avarohanam": "S N D P M D M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "36. Chaya Sopitha S R G M P D S S N D P M D M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "36.",
+        "x": 93.36
+      },
+      {
+        "text": "Chaya",
+        "x": 120.36
+      },
+      {
+        "text": "Sopitha",
+        "x": 157.44
+      },
+      {
+        "text": "S",
+        "x": 234.96
+      },
+      {
+        "text": "R",
+        "x": 244.2
+      },
+      {
+        "text": "G",
+        "x": 255.24
+      },
+      {
+        "text": "M",
+        "x": 267.36
+      },
+      {
+        "text": "P",
+        "x": 281.76
+      },
+      {
+        "text": "D",
+        "x": 291.96
+      },
+      {
+        "text": "S",
+        "x": 304.32
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "D",
+        "x": 427.32
+      },
+      {
+        "text": "M",
+        "x": 439.56
+      },
+      {
+        "text": "G",
+        "x": 453.96
+      },
+      {
+        "text": "R",
+        "x": 466.08
+      },
+      {
+        "text": "S",
+        "x": 477.24
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Chaya Sopitha",
+    "melakarta_number": 22,
+    "entry_number": 36,
+    "variant_number": 2,
+    "pages": [
+      135
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N D P M D M R G R",
+    "source_codes": [
+      "S P"
+    ],
+    "raw_rows": [
+      "2 S R G M P D S S N D P M D M R G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 235.08
+      },
+      {
+        "text": "R",
+        "x": 244.32
+      },
+      {
+        "text": "G",
+        "x": 255.36
+      },
+      {
+        "text": "M",
+        "x": 267.48
+      },
+      {
+        "text": "P",
+        "x": 281.88
+      },
+      {
+        "text": "D",
+        "x": 292.08
+      },
+      {
+        "text": "S",
+        "x": 304.44
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "D",
+        "x": 427.32
+      },
+      {
+        "text": "M",
+        "x": 439.56
+      },
+      {
+        "text": "R",
+        "x": 453.96
+      },
+      {
+        "text": "G",
+        "x": 465.0
+      },
+      {
+        "text": "R",
+        "x": 477.12
+      },
+      {
+        "text": "S",
+        "x": 488.28
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Deva Mukhari",
+    "melakarta_number": 22,
+    "entry_number": 44,
+    "variant_number": 1,
+    "pages": [
+      136
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D M P M R G M R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "44. Deva Mukhari S R G M P D N S S N D M P M R G M R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "44.",
+        "x": 93.36
+      },
+      {
+        "text": "Deva",
+        "x": 116.04
+      },
+      {
+        "text": "Mukhari",
+        "x": 146.88
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "P",
+        "x": 287.52
+      },
+      {
+        "text": "D",
+        "x": 297.72
+      },
+      {
+        "text": "N",
+        "x": 309.96
+      },
+      {
+        "text": "S",
+        "x": 323.04
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 402.72
+      },
+      {
+        "text": "P",
+        "x": 417.12
+      },
+      {
+        "text": "M",
+        "x": 427.32
+      },
+      {
+        "text": "R",
+        "x": 441.72
+      },
+      {
+        "text": "G",
+        "x": 452.76
+      },
+      {
+        "text": "M",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 479.28
+      },
+      {
+        "text": "S",
+        "x": 490.32
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Dhana Kapi",
+    "melakarta_number": 22,
+    "entry_number": 50,
+    "variant_number": 1,
+    "pages": [
+      136
+    ],
+    "arohanam": "D N S R G R G M P R",
+    "avarohanam": "G P M G R S N D P D N",
+    "source_codes": [
+      "S S"
+    ],
+    "raw_rows": [
+      "50. Dhana Kapi M P D N S R G R G M P R G P M G R S N D P D N S S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "50.",
+        "x": 93.36
+      },
+      {
+        "text": "Dhana",
+        "x": 116.04
+      },
+      {
+        "text": "Kapi",
+        "x": 154.08
+      },
+      {
+        "text": "M",
+        "x": 215.16
+      },
+      {
+        "text": "P",
+        "x": 229.56
+      },
+      {
+        "text": "D",
+        "x": 239.88
+      },
+      {
+        "text": "N",
+        "x": 252.12
+      },
+      {
+        "text": "S",
+        "x": 265.08
+      },
+      {
+        "text": "R",
+        "x": 274.32
+      },
+      {
+        "text": "G",
+        "x": 285.36
+      },
+      {
+        "text": "R",
+        "x": 297.48
+      },
+      {
+        "text": "G",
+        "x": 308.52
+      },
+      {
+        "text": "M",
+        "x": 320.64
+      },
+      {
+        "text": "P",
+        "x": 335.04
+      },
+      {
+        "text": "R",
+        "x": 354.48
+      },
+      {
+        "text": "G",
+        "x": 365.52
+      },
+      {
+        "text": "P",
+        "x": 377.64
+      },
+      {
+        "text": "M",
+        "x": 387.84
+      },
+      {
+        "text": "G",
+        "x": 402.24
+      },
+      {
+        "text": "R",
+        "x": 414.36
+      },
+      {
+        "text": "S",
+        "x": 425.4
+      },
+      {
+        "text": "N",
+        "x": 434.64
+      },
+      {
+        "text": "D",
+        "x": 447.6
+      },
+      {
+        "text": "P",
+        "x": 459.96
+      },
+      {
+        "text": "D",
+        "x": 470.28
+      },
+      {
+        "text": "N",
+        "x": 482.52
+      },
+      {
+        "text": "S",
+        "x": 495.48
+      },
+      {
+        "text": "S",
+        "x": 509.28
+      }
+    ]
+  },
+  {
+    "name": "Hanokaha",
+    "melakarta_number": 22,
+    "entry_number": 67,
+    "variant_number": 1,
+    "pages": [
+      137
+    ],
+    "arohanam": "S R G R M P M D N S",
+    "avarohanam": "S N D N P M R G M R",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "67. Hanokaha S R G R M P M D N S S N D N P M R G M R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "67.",
+        "x": 93.36
+      },
+      {
+        "text": "Hanokaha",
+        "x": 116.04
+      },
+      {
+        "text": "S",
+        "x": 240.84
+      },
+      {
+        "text": "R",
+        "x": 250.08
+      },
+      {
+        "text": "G",
+        "x": 261.12
+      },
+      {
+        "text": "R",
+        "x": 273.24
+      },
+      {
+        "text": "M",
+        "x": 284.28
+      },
+      {
+        "text": "P",
+        "x": 298.68
+      },
+      {
+        "text": "M",
+        "x": 308.88
+      },
+      {
+        "text": "D",
+        "x": 323.28
+      },
+      {
+        "text": "N",
+        "x": 335.52
+      },
+      {
+        "text": "S",
+        "x": 348.48
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "N",
+        "x": 402.72
+      },
+      {
+        "text": "P",
+        "x": 415.8
+      },
+      {
+        "text": "M",
+        "x": 426.0
+      },
+      {
+        "text": "R",
+        "x": 440.4
+      },
+      {
+        "text": "G",
+        "x": 451.44
+      },
+      {
+        "text": "M",
+        "x": 463.56
+      },
+      {
+        "text": "R",
+        "x": 477.96
+      },
+      {
+        "text": "S",
+        "x": 489.0
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Hanokaha",
+    "melakarta_number": 22,
+    "entry_number": 67,
+    "variant_number": 2,
+    "pages": [
+      137
+    ],
+    "arohanam": "S R G R M P N D S",
+    "avarohanam": "S N D M G R S",
+    "source_codes": [
+      "AJ"
+    ],
+    "raw_rows": [
+      "2 S R G R M P N D S S N D M G R S AJ"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "R",
+        "x": 273.12
+      },
+      {
+        "text": "M",
+        "x": 284.16
+      },
+      {
+        "text": "P",
+        "x": 298.56
+      },
+      {
+        "text": "N",
+        "x": 308.76
+      },
+      {
+        "text": "D",
+        "x": 321.72
+      },
+      {
+        "text": "S",
+        "x": 333.96
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 402.72
+      },
+      {
+        "text": "G",
+        "x": 417.12
+      },
+      {
+        "text": "R",
+        "x": 429.24
+      },
+      {
+        "text": "S",
+        "x": 440.28
+      },
+      {
+        "text": "AJ",
+        "x": 502.44
+      }
+    ]
+  },
+  {
+    "name": "Huseni",
+    "melakarta_number": 22,
+    "entry_number": 77,
+    "variant_number": 1,
+    "pages": [
+      137
+    ],
+    "arohanam": "S R G M P N D N S",
+    "avarohanam": "S N D P M D P M G R",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "77. Huseni S R G M P N D N S S N D P M D P M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "77.",
+        "x": 93.36
+      },
+      {
+        "text": "Huseni",
+        "x": 116.04
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "P",
+        "x": 287.52
+      },
+      {
+        "text": "N",
+        "x": 297.72
+      },
+      {
+        "text": "D",
+        "x": 310.68
+      },
+      {
+        "text": "N",
+        "x": 322.92
+      },
+      {
+        "text": "S",
+        "x": 336.0
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "D",
+        "x": 427.32
+      },
+      {
+        "text": "P",
+        "x": 439.68
+      },
+      {
+        "text": "M",
+        "x": 449.88
+      },
+      {
+        "text": "G",
+        "x": 464.28
+      },
+      {
+        "text": "R",
+        "x": 476.4
+      },
+      {
+        "text": "S",
+        "x": 487.56
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Huseni",
+    "melakarta_number": 22,
+    "entry_number": 77,
+    "variant_number": 2,
+    "pages": [
+      137
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "N D P M G R S",
+    "source_codes": [
+      "AC"
+    ],
+    "raw_rows": [
+      "2 S R G M P D N S N D P M G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "P",
+        "x": 287.52
+      },
+      {
+        "text": "D",
+        "x": 297.72
+      },
+      {
+        "text": "N",
+        "x": 309.96
+      },
+      {
+        "text": "S",
+        "x": 323.04
+      },
+      {
+        "text": "N",
+        "x": 368.4
+      },
+      {
+        "text": "D",
+        "x": 381.36
+      },
+      {
+        "text": "P",
+        "x": 393.6
+      },
+      {
+        "text": "M",
+        "x": 403.8
+      },
+      {
+        "text": "G",
+        "x": 418.2
+      },
+      {
+        "text": "R",
+        "x": 430.32
+      },
+      {
+        "text": "S",
+        "x": 441.36
+      },
+      {
+        "text": "AC",
+        "x": 498.0
+      }
+    ]
+  },
+  {
+    "name": "Huseni",
+    "melakarta_number": 22,
+    "entry_number": 77,
+    "variant_number": 3,
+    "pages": [
+      137
+    ],
+    "arohanam": "S R G M P N D N S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "3 S R G M P N D N S S N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "P",
+        "x": 287.52
+      },
+      {
+        "text": "N",
+        "x": 297.72
+      },
+      {
+        "text": "D",
+        "x": 310.68
+      },
+      {
+        "text": "N",
+        "x": 322.92
+      },
+      {
+        "text": "S",
+        "x": 336.0
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "G",
+        "x": 427.32
+      },
+      {
+        "text": "R",
+        "x": 439.44
+      },
+      {
+        "text": "S",
+        "x": 450.6
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Huseni",
+    "melakarta_number": 22,
+    "entry_number": 77,
+    "variant_number": 4,
+    "pages": [
+      137
+    ],
+    "arohanam": "S R G M S P M P N D N S",
+    "avarohanam": "S N D M P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "4 S R G M S P M P N",
+      "D N S S N D M P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "R",
+        "x": 249.96
+      },
+      {
+        "text": "G",
+        "x": 261.0
+      },
+      {
+        "text": "M",
+        "x": 273.12
+      },
+      {
+        "text": "S",
+        "x": 287.52
+      },
+      {
+        "text": "P",
+        "x": 296.76
+      },
+      {
+        "text": "M",
+        "x": 306.96
+      },
+      {
+        "text": "P",
+        "x": 321.36
+      },
+      {
+        "text": "N",
+        "x": 331.56
+      },
+      {
+        "text": "D",
+        "x": 306.72
+      },
+      {
+        "text": "N",
+        "x": 318.96
+      },
+      {
+        "text": "S",
+        "x": 331.92
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 402.72
+      },
+      {
+        "text": "P",
+        "x": 417.12
+      },
+      {
+        "text": "M",
+        "x": 427.44
+      },
+      {
+        "text": "G",
+        "x": 441.84
+      },
+      {
+        "text": "R",
+        "x": 453.96
+      },
+      {
+        "text": "S",
+        "x": 465.0
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Patta Deep",
+    "melakarta_number": 22,
+    "entry_number": 182,
+    "variant_number": 1,
+    "pages": [
+      143
+    ],
+    "arohanam": "N S G M P N S",
+    "avarohanam": "S N D P M G R S N S G",
+    "source_codes": [
+      "R S"
+    ],
+    "raw_rows": [
+      "182. Patta Deep N S G M P N S S N D P M G R S N S G R S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "182.",
+        "x": 93.36
+      },
+      {
+        "text": "Patta",
+        "x": 121.56
+      },
+      {
+        "text": "Deep",
+        "x": 151.68
+      },
+      {
+        "text": "N",
+        "x": 240.72
+      },
+      {
+        "text": "S",
+        "x": 253.68
+      },
+      {
+        "text": "G",
+        "x": 262.92
+      },
+      {
+        "text": "M",
+        "x": 275.04
+      },
+      {
+        "text": "P",
+        "x": 289.44
+      },
+      {
+        "text": "N",
+        "x": 299.64
+      },
+      {
+        "text": "S",
+        "x": 312.72
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "G",
+        "x": 427.32
+      },
+      {
+        "text": "R",
+        "x": 439.44
+      },
+      {
+        "text": "S",
+        "x": 450.6
+      },
+      {
+        "text": "N",
+        "x": 459.84
+      },
+      {
+        "text": "S",
+        "x": 472.8
+      },
+      {
+        "text": "G",
+        "x": 482.16
+      },
+      {
+        "text": "R",
+        "x": 494.28
+      },
+      {
+        "text": "S",
+        "x": 509.28
+      }
+    ]
+  },
+  {
+    "name": "Rithi Gaula",
+    "melakarta_number": 22,
+    "entry_number": 201,
+    "variant_number": 1,
+    "pages": [
+      144
+    ],
+    "arohanam": "S G R G M N D N S",
+    "avarohanam": "S N D M G M P M G R S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "201. Rithi Gaula S G R G M N D N S S N D M G M P M",
+      "G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "201.",
+        "x": 93.36
+      },
+      {
+        "text": "Rithi",
+        "x": 121.56
+      },
+      {
+        "text": "Gaula",
+        "x": 150.48
+      },
+      {
+        "text": "S",
+        "x": 246.36
+      },
+      {
+        "text": "G",
+        "x": 255.6
+      },
+      {
+        "text": "R",
+        "x": 267.72
+      },
+      {
+        "text": "G",
+        "x": 278.76
+      },
+      {
+        "text": "M",
+        "x": 290.88
+      },
+      {
+        "text": "N",
+        "x": 305.28
+      },
+      {
+        "text": "D",
+        "x": 318.24
+      },
+      {
+        "text": "N",
+        "x": 330.48
+      },
+      {
+        "text": "S",
+        "x": 343.56
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "M",
+        "x": 414.12
+      },
+      {
+        "text": "G",
+        "x": 428.52
+      },
+      {
+        "text": "M",
+        "x": 440.64
+      },
+      {
+        "text": "P",
+        "x": 455.04
+      },
+      {
+        "text": "M",
+        "x": 465.24
+      },
+      {
+        "text": "G",
+        "x": 445.8
+      },
+      {
+        "text": "R",
+        "x": 457.92
+      },
+      {
+        "text": "S",
+        "x": 468.96
+      },
+      {
+        "text": "P",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Rithi Gaula",
+    "melakarta_number": 22,
+    "entry_number": 201,
+    "variant_number": 2,
+    "pages": [
+      144
+    ],
+    "arohanam": "S G R G M N D N S",
+    "avarohanam": "S N D M G P M G R",
+    "source_codes": [
+      "S P"
+    ],
+    "raw_rows": [
+      "2 S G R G M N D N S S N D M G P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "R",
+        "x": 267.84
+      },
+      {
+        "text": "G",
+        "x": 278.88
+      },
+      {
+        "text": "M",
+        "x": 291.0
+      },
+      {
+        "text": "N",
+        "x": 305.4
+      },
+      {
+        "text": "D",
+        "x": 318.36
+      },
+      {
+        "text": "N",
+        "x": 330.6
+      },
+      {
+        "text": "S",
+        "x": 343.68
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "M",
+        "x": 414.12
+      },
+      {
+        "text": "G",
+        "x": 428.52
+      },
+      {
+        "text": "P",
+        "x": 440.64
+      },
+      {
+        "text": "M",
+        "x": 450.84
+      },
+      {
+        "text": "G",
+        "x": 465.24
+      },
+      {
+        "text": "R",
+        "x": 477.36
+      },
+      {
+        "text": "S",
+        "x": 488.52
+      },
+      {
+        "text": "P",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Rithi Gaula",
+    "melakarta_number": 22,
+    "entry_number": 201,
+    "variant_number": 3,
+    "pages": [
+      144
+    ],
+    "arohanam": "S G R G M N D M N N S",
+    "avarohanam": "S N D M G M P M G R S",
+    "source_codes": [
+      "AJ"
+    ],
+    "raw_rows": [
+      "3 S G R G M N D S N D M G M P",
+      "M N N S M G R S AJ"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "R",
+        "x": 267.84
+      },
+      {
+        "text": "G",
+        "x": 278.88
+      },
+      {
+        "text": "M",
+        "x": 291.0
+      },
+      {
+        "text": "N",
+        "x": 305.4
+      },
+      {
+        "text": "D",
+        "x": 318.36
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "M",
+        "x": 414.12
+      },
+      {
+        "text": "G",
+        "x": 428.52
+      },
+      {
+        "text": "M",
+        "x": 440.64
+      },
+      {
+        "text": "P",
+        "x": 455.04
+      },
+      {
+        "text": "M",
+        "x": 279.48
+      },
+      {
+        "text": "N",
+        "x": 293.88
+      },
+      {
+        "text": "N",
+        "x": 306.84
+      },
+      {
+        "text": "S",
+        "x": 319.8
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "S",
+        "x": 453.36
+      },
+      {
+        "text": "AJ",
+        "x": 502.44
+      }
+    ]
+  },
+  {
+    "name": "Rithi Gaula",
+    "melakarta_number": 22,
+    "entry_number": 201,
+    "variant_number": 4,
+    "pages": [
+      144
+    ],
+    "arohanam": "S R G R G M D N D S",
+    "avarohanam": "S N D M G M P M G R S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "4 S R G R G M D N D S S N D M G M P",
+      "M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "R",
+        "x": 278.88
+      },
+      {
+        "text": "G",
+        "x": 289.92
+      },
+      {
+        "text": "M",
+        "x": 302.04
+      },
+      {
+        "text": "D",
+        "x": 316.44
+      },
+      {
+        "text": "N",
+        "x": 328.68
+      },
+      {
+        "text": "D",
+        "x": 341.64
+      },
+      {
+        "text": "S",
+        "x": 354.0
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "M",
+        "x": 414.12
+      },
+      {
+        "text": "G",
+        "x": 428.52
+      },
+      {
+        "text": "M",
+        "x": 440.64
+      },
+      {
+        "text": "P",
+        "x": 455.04
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "S",
+        "x": 453.36
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 1,
+    "pages": [
+      144
+    ],
+    "arohanam": "N D N S R G M P N",
+    "avarohanam": "D P M G R S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "206. Saindavi N D N S R G M P N D P M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "206.",
+        "x": 93.36
+      },
+      {
+        "text": "Saindavi",
+        "x": 121.56
+      },
+      {
+        "text": "N",
+        "x": 246.48
+      },
+      {
+        "text": "D",
+        "x": 259.44
+      },
+      {
+        "text": "N",
+        "x": 271.68
+      },
+      {
+        "text": "S",
+        "x": 284.64
+      },
+      {
+        "text": "R",
+        "x": 293.88
+      },
+      {
+        "text": "G",
+        "x": 304.92
+      },
+      {
+        "text": "M",
+        "x": 317.04
+      },
+      {
+        "text": "P",
+        "x": 331.44
+      },
+      {
+        "text": "N",
+        "x": 341.64
+      },
+      {
+        "text": "D",
+        "x": 379.8
+      },
+      {
+        "text": "P",
+        "x": 392.04
+      },
+      {
+        "text": "M",
+        "x": 402.24
+      },
+      {
+        "text": "G",
+        "x": 416.64
+      },
+      {
+        "text": "R",
+        "x": 428.76
+      },
+      {
+        "text": "S",
+        "x": 439.8
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 2,
+    "pages": [
+      144
+    ],
+    "arohanam": "N D N S R G M P D N S",
+    "avarohanam": "S N D P M G R S N D N S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "2 N D N S R G M P D S N D P M G R S",
+      "N S N D N S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "N",
+        "x": 246.48
+      },
+      {
+        "text": "D",
+        "x": 259.44
+      },
+      {
+        "text": "N",
+        "x": 271.68
+      },
+      {
+        "text": "S",
+        "x": 284.64
+      },
+      {
+        "text": "R",
+        "x": 293.88
+      },
+      {
+        "text": "G",
+        "x": 304.92
+      },
+      {
+        "text": "M",
+        "x": 317.04
+      },
+      {
+        "text": "P",
+        "x": 331.44
+      },
+      {
+        "text": "D",
+        "x": 341.76
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "P",
+        "x": 414.12
+      },
+      {
+        "text": "M",
+        "x": 424.32
+      },
+      {
+        "text": "G",
+        "x": 438.72
+      },
+      {
+        "text": "R",
+        "x": 450.84
+      },
+      {
+        "text": "S",
+        "x": 462.0
+      },
+      {
+        "text": "N",
+        "x": 327.48
+      },
+      {
+        "text": "S",
+        "x": 340.44
+      },
+      {
+        "text": "N",
+        "x": 421.68
+      },
+      {
+        "text": "D",
+        "x": 434.64
+      },
+      {
+        "text": "N",
+        "x": 446.88
+      },
+      {
+        "text": "S",
+        "x": 459.84
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 3,
+    "pages": [
+      144
+    ],
+    "arohanam": "S G M P D N S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "3 S G M P D N S S N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "M",
+        "x": 267.84
+      },
+      {
+        "text": "P",
+        "x": 282.24
+      },
+      {
+        "text": "D",
+        "x": 292.44
+      },
+      {
+        "text": "N",
+        "x": 304.68
+      },
+      {
+        "text": "S",
+        "x": 317.76
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "P",
+        "x": 414.12
+      },
+      {
+        "text": "M",
+        "x": 424.32
+      },
+      {
+        "text": "G",
+        "x": 438.72
+      },
+      {
+        "text": "R",
+        "x": 450.84
+      },
+      {
+        "text": "S",
+        "x": 462.0
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 4,
+    "pages": [
+      144
+    ],
+    "arohanam": "N D N S R G M P D N",
+    "avarohanam": "D P M G R S N D N",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "4 N D N S R G M P D N D P M G R S N D N S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 215.28
+      },
+      {
+        "text": "N",
+        "x": 246.48
+      },
+      {
+        "text": "D",
+        "x": 259.44
+      },
+      {
+        "text": "N",
+        "x": 271.68
+      },
+      {
+        "text": "S",
+        "x": 284.64
+      },
+      {
+        "text": "R",
+        "x": 293.88
+      },
+      {
+        "text": "G",
+        "x": 304.92
+      },
+      {
+        "text": "M",
+        "x": 317.04
+      },
+      {
+        "text": "P",
+        "x": 331.44
+      },
+      {
+        "text": "D",
+        "x": 341.76
+      },
+      {
+        "text": "N",
+        "x": 354.0
+      },
+      {
+        "text": "D",
+        "x": 379.8
+      },
+      {
+        "text": "P",
+        "x": 392.04
+      },
+      {
+        "text": "M",
+        "x": 402.24
+      },
+      {
+        "text": "G",
+        "x": 416.64
+      },
+      {
+        "text": "R",
+        "x": 428.76
+      },
+      {
+        "text": "S",
+        "x": 439.8
+      },
+      {
+        "text": "N",
+        "x": 449.04
+      },
+      {
+        "text": "D",
+        "x": 462.12
+      },
+      {
+        "text": "N",
+        "x": 474.36
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 5,
+    "pages": [
+      144
+    ],
+    "arohanam": "N D N S R G M",
+    "avarohanam": "P M G R S N D N S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "5 N D N S R G M P M G R S N D N S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "5",
+        "x": 215.28
+      },
+      {
+        "text": "N",
+        "x": 246.48
+      },
+      {
+        "text": "D",
+        "x": 259.44
+      },
+      {
+        "text": "N",
+        "x": 271.68
+      },
+      {
+        "text": "S",
+        "x": 284.64
+      },
+      {
+        "text": "R",
+        "x": 293.88
+      },
+      {
+        "text": "G",
+        "x": 304.92
+      },
+      {
+        "text": "M",
+        "x": 317.04
+      },
+      {
+        "text": "P",
+        "x": 379.68
+      },
+      {
+        "text": "M",
+        "x": 389.88
+      },
+      {
+        "text": "G",
+        "x": 404.28
+      },
+      {
+        "text": "R",
+        "x": 416.4
+      },
+      {
+        "text": "S",
+        "x": 427.44
+      },
+      {
+        "text": "N",
+        "x": 436.68
+      },
+      {
+        "text": "D",
+        "x": 449.64
+      },
+      {
+        "text": "N",
+        "x": 461.88
+      },
+      {
+        "text": "S",
+        "x": 474.96
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 6,
+    "pages": [
+      144
+    ],
+    "arohanam": "N S R G M P D N",
+    "avarohanam": "D P M G R S N D",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "6 N S R G M P D N D P M G R S N D P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "6",
+        "x": 215.28
+      },
+      {
+        "text": "N",
+        "x": 246.48
+      },
+      {
+        "text": "S",
+        "x": 259.44
+      },
+      {
+        "text": "R",
+        "x": 268.68
+      },
+      {
+        "text": "G",
+        "x": 279.72
+      },
+      {
+        "text": "M",
+        "x": 291.84
+      },
+      {
+        "text": "P",
+        "x": 306.24
+      },
+      {
+        "text": "D",
+        "x": 316.44
+      },
+      {
+        "text": "N",
+        "x": 328.68
+      },
+      {
+        "text": "D",
+        "x": 379.68
+      },
+      {
+        "text": "P",
+        "x": 391.92
+      },
+      {
+        "text": "M",
+        "x": 402.12
+      },
+      {
+        "text": "G",
+        "x": 416.52
+      },
+      {
+        "text": "R",
+        "x": 428.64
+      },
+      {
+        "text": "S",
+        "x": 439.68
+      },
+      {
+        "text": "N",
+        "x": 448.92
+      },
+      {
+        "text": "D",
+        "x": 462.0
+      },
+      {
+        "text": "P",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 7,
+    "pages": [
+      144
+    ],
+    "arohanam": "N D N S R G M P",
+    "avarohanam": "M G R S N D N S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "7 N D N S R G M P M G R S N D N S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "7",
+        "x": 215.28
+      },
+      {
+        "text": "N",
+        "x": 246.48
+      },
+      {
+        "text": "D",
+        "x": 259.44
+      },
+      {
+        "text": "N",
+        "x": 271.68
+      },
+      {
+        "text": "S",
+        "x": 284.64
+      },
+      {
+        "text": "R",
+        "x": 293.88
+      },
+      {
+        "text": "G",
+        "x": 304.92
+      },
+      {
+        "text": "M",
+        "x": 317.04
+      },
+      {
+        "text": "P",
+        "x": 331.44
+      },
+      {
+        "text": "M",
+        "x": 379.68
+      },
+      {
+        "text": "G",
+        "x": 394.08
+      },
+      {
+        "text": "R",
+        "x": 406.2
+      },
+      {
+        "text": "S",
+        "x": 417.24
+      },
+      {
+        "text": "N",
+        "x": 426.48
+      },
+      {
+        "text": "D",
+        "x": 439.44
+      },
+      {
+        "text": "N",
+        "x": 451.68
+      },
+      {
+        "text": "S",
+        "x": 464.64
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 8,
+    "pages": [
+      144
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "AC"
+    ],
+    "raw_rows": [
+      "8 S R G M P D N S S N D P M G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "8",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "D",
+        "x": 303.48
+      },
+      {
+        "text": "N",
+        "x": 315.72
+      },
+      {
+        "text": "S",
+        "x": 328.8
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "P",
+        "x": 414.12
+      },
+      {
+        "text": "M",
+        "x": 424.32
+      },
+      {
+        "text": "G",
+        "x": 438.72
+      },
+      {
+        "text": "R",
+        "x": 450.84
+      },
+      {
+        "text": "S",
+        "x": 462.0
+      },
+      {
+        "text": "AC",
+        "x": 498.0
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 9,
+    "pages": [
+      144
+    ],
+    "arohanam": "S R G M P N D N S",
+    "avarohanam": "S N D P M G S",
+    "source_codes": [
+      "AJ"
+    ],
+    "raw_rows": [
+      "9 S R G M P N D N S S N D P M G S AJ"
+    ],
+    "coordinate_words": [
+      {
+        "text": "9",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "N",
+        "x": 303.48
+      },
+      {
+        "text": "D",
+        "x": 316.44
+      },
+      {
+        "text": "N",
+        "x": 328.68
+      },
+      {
+        "text": "S",
+        "x": 341.76
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "P",
+        "x": 414.12
+      },
+      {
+        "text": "M",
+        "x": 424.32
+      },
+      {
+        "text": "G",
+        "x": 438.72
+      },
+      {
+        "text": "S",
+        "x": 450.96
+      },
+      {
+        "text": "AJ",
+        "x": 502.44
+      }
+    ]
+  },
+  {
+    "name": "Sri",
+    "melakarta_number": 22,
+    "entry_number": 228,
+    "variant_number": 1,
+    "pages": [
+      145
+    ],
+    "arohanam": "S R M P N S",
+    "avarohanam": "S N P D N P M R G R S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "228. Sri S R M P N S S N P D N P M R G",
+      "R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "228.",
+        "x": 93.36
+      },
+      {
+        "text": "Sri",
+        "x": 121.56
+      },
+      {
+        "text": "S",
+        "x": 235.08
+      },
+      {
+        "text": "R",
+        "x": 244.32
+      },
+      {
+        "text": "M",
+        "x": 255.36
+      },
+      {
+        "text": "P",
+        "x": 269.76
+      },
+      {
+        "text": "N",
+        "x": 279.96
+      },
+      {
+        "text": "S",
+        "x": 292.92
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "P",
+        "x": 393.36
+      },
+      {
+        "text": "D",
+        "x": 403.56
+      },
+      {
+        "text": "N",
+        "x": 415.92
+      },
+      {
+        "text": "P",
+        "x": 428.88
+      },
+      {
+        "text": "M",
+        "x": 439.08
+      },
+      {
+        "text": "R",
+        "x": 453.48
+      },
+      {
+        "text": "G",
+        "x": 464.52
+      },
+      {
+        "text": "R",
+        "x": 455.16
+      },
+      {
+        "text": "S",
+        "x": 466.2
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Sri",
+    "melakarta_number": 22,
+    "entry_number": 228,
+    "variant_number": 2,
+    "pages": [
+      145
+    ],
+    "arohanam": "R M P N S",
+    "avarohanam": "S N P D N P M R G R",
+    "source_codes": [
+      "S AC"
+    ],
+    "raw_rows": [
+      "2 R M P N S S N P D N P M R G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "R",
+        "x": 235.08
+      },
+      {
+        "text": "M",
+        "x": 246.12
+      },
+      {
+        "text": "P",
+        "x": 260.52
+      },
+      {
+        "text": "N",
+        "x": 270.72
+      },
+      {
+        "text": "S",
+        "x": 283.68
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "P",
+        "x": 393.36
+      },
+      {
+        "text": "D",
+        "x": 403.56
+      },
+      {
+        "text": "N",
+        "x": 415.92
+      },
+      {
+        "text": "P",
+        "x": 428.88
+      },
+      {
+        "text": "M",
+        "x": 439.08
+      },
+      {
+        "text": "R",
+        "x": 453.48
+      },
+      {
+        "text": "G",
+        "x": 464.52
+      },
+      {
+        "text": "R",
+        "x": 476.64
+      },
+      {
+        "text": "S",
+        "x": 487.8
+      },
+      {
+        "text": "AC",
+        "x": 497.76
+      }
+    ]
+  },
+  {
+    "name": "Sri",
+    "melakarta_number": 22,
+    "entry_number": 228,
+    "variant_number": 3,
+    "pages": [
+      145
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "3 S R G M P D N S S N D P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 235.08
+      },
+      {
+        "text": "R",
+        "x": 244.32
+      },
+      {
+        "text": "G",
+        "x": 255.36
+      },
+      {
+        "text": "M",
+        "x": 267.48
+      },
+      {
+        "text": "P",
+        "x": 281.88
+      },
+      {
+        "text": "D",
+        "x": 292.08
+      },
+      {
+        "text": "N",
+        "x": 304.32
+      },
+      {
+        "text": "S",
+        "x": 317.4
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "S",
+        "x": 453.48
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Suddha Madhyamam",
+    "melakarta_number": 22,
+    "entry_number": 239,
+    "variant_number": 1,
+    "pages": [
+      146
+    ],
+    "arohanam": "S R M P D N S",
+    "avarohanam": "S D P D N D P M G S",
+    "source_codes": [
+      "AB"
+    ],
+    "raw_rows": [
+      "239. Suddha Madhyamam S R M P D N S S D P D N D P M G S AB"
+    ],
+    "coordinate_words": [
+      {
+        "text": "239.",
+        "x": 93.36
+      },
+      {
+        "text": "Suddha",
+        "x": 121.68
+      },
+      {
+        "text": "Madhyamam",
+        "x": 165.48
+      },
+      {
+        "text": "S",
+        "x": 246.24
+      },
+      {
+        "text": "R",
+        "x": 255.48
+      },
+      {
+        "text": "M",
+        "x": 266.52
+      },
+      {
+        "text": "P",
+        "x": 280.92
+      },
+      {
+        "text": "D",
+        "x": 291.12
+      },
+      {
+        "text": "N",
+        "x": 303.36
+      },
+      {
+        "text": "S",
+        "x": 316.44
+      },
+      {
+        "text": "S",
+        "x": 371.04
+      },
+      {
+        "text": "D",
+        "x": 380.28
+      },
+      {
+        "text": "P",
+        "x": 392.52
+      },
+      {
+        "text": "D",
+        "x": 402.84
+      },
+      {
+        "text": "N",
+        "x": 415.08
+      },
+      {
+        "text": "D",
+        "x": 431.04
+      },
+      {
+        "text": "P",
+        "x": 443.4
+      },
+      {
+        "text": "M",
+        "x": 453.72
+      },
+      {
+        "text": "G",
+        "x": 468.12
+      },
+      {
+        "text": "S",
+        "x": 480.24
+      },
+      {
+        "text": "AB",
+        "x": 498.96
+      }
+    ]
+  },
+  {
+    "name": "Suddha Madhyamam",
+    "melakarta_number": 22,
+    "entry_number": 239,
+    "variant_number": 2,
+    "pages": [
+      146
+    ],
+    "arohanam": "S R M P D N S",
+    "avarohanam": "S D P D N D P M G R",
+    "source_codes": [
+      "S P"
+    ],
+    "raw_rows": [
+      "2 S R M P D N S S D P D N D P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "M",
+        "x": 266.76
+      },
+      {
+        "text": "P",
+        "x": 281.16
+      },
+      {
+        "text": "D",
+        "x": 291.36
+      },
+      {
+        "text": "N",
+        "x": 303.6
+      },
+      {
+        "text": "S",
+        "x": 316.56
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "D",
+        "x": 380.4
+      },
+      {
+        "text": "P",
+        "x": 392.64
+      },
+      {
+        "text": "D",
+        "x": 402.96
+      },
+      {
+        "text": "N",
+        "x": 415.2
+      },
+      {
+        "text": "D",
+        "x": 428.16
+      },
+      {
+        "text": "P",
+        "x": 440.52
+      },
+      {
+        "text": "M",
+        "x": 450.84
+      },
+      {
+        "text": "G",
+        "x": 465.24
+      },
+      {
+        "text": "R",
+        "x": 477.36
+      },
+      {
+        "text": "S",
+        "x": 488.4
+      },
+      {
+        "text": "P",
+        "x": 508.32
+      }
+    ]
+  },
+  {
+    "name": "Gamakyam",
+    "melakarta_number": 23,
+    "entry_number": 9,
+    "variant_number": 1,
+    "pages": [
+      147
+    ],
+    "arohanam": "R M P D N S",
+    "avarohanam": "S N D P M G P M G R",
+    "source_codes": [
+      "S P"
+    ],
+    "raw_rows": [
+      "9. Gamakyam S R M P D N S S N D P M G P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "9.",
+        "x": 98.52
+      },
+      {
+        "text": "Gamakyam",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 234.96
+      },
+      {
+        "text": "R",
+        "x": 244.2
+      },
+      {
+        "text": "M",
+        "x": 255.24
+      },
+      {
+        "text": "P",
+        "x": 269.64
+      },
+      {
+        "text": "D",
+        "x": 279.84
+      },
+      {
+        "text": "N",
+        "x": 292.08
+      },
+      {
+        "text": "S",
+        "x": 305.04
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "G",
+        "x": 427.32
+      },
+      {
+        "text": "P",
+        "x": 439.56
+      },
+      {
+        "text": "M",
+        "x": 449.76
+      },
+      {
+        "text": "G",
+        "x": 464.16
+      },
+      {
+        "text": "R",
+        "x": 476.28
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "P",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Kamakya",
+    "melakarta_number": 23,
+    "entry_number": 21,
+    "variant_number": 1,
+    "pages": [
+      147
+    ],
+    "arohanam": "R M P D N S",
+    "avarohanam": "S N D P M G P M R G",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "21. Kamakya S R M P D N S S N D P M G P M R G S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "21.",
+        "x": 93.36
+      },
+      {
+        "text": "Kamakya",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 234.96
+      },
+      {
+        "text": "R",
+        "x": 244.2
+      },
+      {
+        "text": "M",
+        "x": 255.24
+      },
+      {
+        "text": "P",
+        "x": 269.64
+      },
+      {
+        "text": "D",
+        "x": 279.84
+      },
+      {
+        "text": "N",
+        "x": 292.08
+      },
+      {
+        "text": "S",
+        "x": 305.04
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "G",
+        "x": 427.32
+      },
+      {
+        "text": "P",
+        "x": 439.56
+      },
+      {
+        "text": "M",
+        "x": 449.76
+      },
+      {
+        "text": "R",
+        "x": 464.16
+      },
+      {
+        "text": "G",
+        "x": 475.2
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "AE",
+        "x": 496.92
+      }
+    ]
+  },
+  {
+    "name": "Veera Vasantham",
+    "melakarta_number": 24,
+    "entry_number": 35,
+    "variant_number": 1,
+    "pages": [
+      150
+    ],
+    "arohanam": "S G R M P S",
+    "avarohanam": "S N D N P M G R G R",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "35. Veera Vasantham S G R M P S S N D N P M G R G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "35.",
+        "x": 93.36
+      },
+      {
+        "text": "Veera",
+        "x": 120.36
+      },
+      {
+        "text": "Vasantham",
+        "x": 154.2
+      },
+      {
+        "text": "S",
+        "x": 260.52
+      },
+      {
+        "text": "G",
+        "x": 269.76
+      },
+      {
+        "text": "R",
+        "x": 281.88
+      },
+      {
+        "text": "M",
+        "x": 292.92
+      },
+      {
+        "text": "P",
+        "x": 307.32
+      },
+      {
+        "text": "S",
+        "x": 317.52
+      },
+      {
+        "text": "S",
+        "x": 368.16
+      },
+      {
+        "text": "N",
+        "x": 377.4
+      },
+      {
+        "text": "D",
+        "x": 390.36
+      },
+      {
+        "text": "N",
+        "x": 402.6
+      },
+      {
+        "text": "P",
+        "x": 415.68
+      },
+      {
+        "text": "M",
+        "x": 425.88
+      },
+      {
+        "text": "G",
+        "x": 440.28
+      },
+      {
+        "text": "R",
+        "x": 452.4
+      },
+      {
+        "text": "G",
+        "x": 463.44
+      },
+      {
+        "text": "R",
+        "x": 475.56
+      },
+      {
+        "text": "S",
+        "x": 486.6
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Veera Vasantham",
+    "melakarta_number": 24,
+    "entry_number": 35,
+    "variant_number": 2,
+    "pages": [
+      150
+    ],
+    "arohanam": "S G R M P S",
+    "avarohanam": "S N D P M G R G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "2 S G R M P S S N D P M G R G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 260.64
+      },
+      {
+        "text": "G",
+        "x": 269.88
+      },
+      {
+        "text": "R",
+        "x": 282.0
+      },
+      {
+        "text": "M",
+        "x": 293.04
+      },
+      {
+        "text": "P",
+        "x": 307.44
+      },
+      {
+        "text": "S",
+        "x": 317.64
+      },
+      {
+        "text": "S",
+        "x": 368.16
+      },
+      {
+        "text": "N",
+        "x": 377.4
+      },
+      {
+        "text": "D",
+        "x": 390.36
+      },
+      {
+        "text": "P",
+        "x": 402.6
+      },
+      {
+        "text": "M",
+        "x": 412.8
+      },
+      {
+        "text": "G",
+        "x": 427.2
+      },
+      {
+        "text": "R",
+        "x": 439.32
+      },
+      {
+        "text": "G",
+        "x": 450.36
+      },
+      {
+        "text": "R",
+        "x": 462.48
+      },
+      {
+        "text": "S",
+        "x": 473.64
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Veera Vasantham",
+    "melakarta_number": 24,
+    "entry_number": 35,
+    "variant_number": 3,
+    "pages": [
+      150
+    ],
+    "arohanam": "S G R M P S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "3 S G R M P S S N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 260.64
+      },
+      {
+        "text": "G",
+        "x": 269.88
+      },
+      {
+        "text": "R",
+        "x": 282.0
+      },
+      {
+        "text": "M",
+        "x": 293.04
+      },
+      {
+        "text": "P",
+        "x": 307.44
+      },
+      {
+        "text": "S",
+        "x": 317.64
+      },
+      {
+        "text": "S",
+        "x": 368.16
+      },
+      {
+        "text": "N",
+        "x": 377.4
+      },
+      {
+        "text": "D",
+        "x": 390.36
+      },
+      {
+        "text": "P",
+        "x": 402.6
+      },
+      {
+        "text": "M",
+        "x": 412.8
+      },
+      {
+        "text": "G",
+        "x": 427.2
+      },
+      {
+        "text": "R",
+        "x": 439.32
+      },
+      {
+        "text": "S",
+        "x": 450.48
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Veera Vasantham",
+    "melakarta_number": 24,
+    "entry_number": 35,
+    "variant_number": 4,
+    "pages": [
+      150
+    ],
+    "arohanam": "R M M P N D N S",
+    "avarohanam": "S N P M R G S",
+    "source_codes": [
+      "AC"
+    ],
+    "raw_rows": [
+      "4 R M M P N D N S S N P M R G S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 215.28
+      },
+      {
+        "text": "R",
+        "x": 260.64
+      },
+      {
+        "text": "M",
+        "x": 271.68
+      },
+      {
+        "text": "M",
+        "x": 286.08
+      },
+      {
+        "text": "P",
+        "x": 300.48
+      },
+      {
+        "text": "N",
+        "x": 310.68
+      },
+      {
+        "text": "D",
+        "x": 323.64
+      },
+      {
+        "text": "N",
+        "x": 335.88
+      },
+      {
+        "text": "S",
+        "x": 348.84
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "M",
+        "x": 400.68
+      },
+      {
+        "text": "R",
+        "x": 415.08
+      },
+      {
+        "text": "G",
+        "x": 426.12
+      },
+      {
+        "text": "S",
+        "x": 438.24
+      },
+      {
+        "text": "AC",
+        "x": 498.0
+      }
+    ]
+  },
+  {
+    "name": "Veera Vasantham",
+    "melakarta_number": 24,
+    "entry_number": 35,
+    "variant_number": 5,
+    "pages": [
+      150
+    ],
+    "arohanam": "S R G M P S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "5 S R G M P S S N D P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "5",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 260.64
+      },
+      {
+        "text": "R",
+        "x": 269.88
+      },
+      {
+        "text": "G",
+        "x": 280.92
+      },
+      {
+        "text": "M",
+        "x": 293.04
+      },
+      {
+        "text": "P",
+        "x": 307.44
+      },
+      {
+        "text": "S",
+        "x": 317.64
+      },
+      {
+        "text": "S",
+        "x": 368.16
+      },
+      {
+        "text": "N",
+        "x": 377.4
+      },
+      {
+        "text": "D",
+        "x": 390.36
+      },
+      {
+        "text": "P",
+        "x": 402.6
+      },
+      {
+        "text": "M",
+        "x": 412.8
+      },
+      {
+        "text": "G",
+        "x": 427.2
+      },
+      {
+        "text": "R",
+        "x": 439.32
+      },
+      {
+        "text": "S",
+        "x": 450.48
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Jaya Sekara",
+    "melakarta_number": 28,
+    "entry_number": 103,
+    "variant_number": 1,
+    "pages": [
+      164
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D P M N D M G R M G S R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "103. Jaya Sekara S R G M P D N S S N D P M N D M G R",
+      "M G S R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "103.",
+        "x": 93.36
+      },
+      {
+        "text": "Jaya",
+        "x": 121.56
+      },
+      {
+        "text": "Sekara",
+        "x": 147.24
+      },
+      {
+        "text": "S",
+        "x": 237.84
+      },
+      {
+        "text": "R",
+        "x": 247.08
+      },
+      {
+        "text": "G",
+        "x": 258.12
+      },
+      {
+        "text": "M",
+        "x": 270.24
+      },
+      {
+        "text": "P",
+        "x": 284.64
+      },
+      {
+        "text": "D",
+        "x": 294.84
+      },
+      {
+        "text": "N",
+        "x": 307.08
+      },
+      {
+        "text": "S",
+        "x": 320.16
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "N",
+        "x": 382.68
+      },
+      {
+        "text": "D",
+        "x": 395.64
+      },
+      {
+        "text": "P",
+        "x": 407.88
+      },
+      {
+        "text": "M",
+        "x": 418.08
+      },
+      {
+        "text": "N",
+        "x": 432.48
+      },
+      {
+        "text": "D",
+        "x": 445.56
+      },
+      {
+        "text": "M",
+        "x": 457.8
+      },
+      {
+        "text": "G",
+        "x": 472.2
+      },
+      {
+        "text": "R",
+        "x": 484.32
+      },
+      {
+        "text": "M",
+        "x": 439.44
+      },
+      {
+        "text": "G",
+        "x": 453.84
+      },
+      {
+        "text": "S",
+        "x": 465.96
+      },
+      {
+        "text": "R",
+        "x": 475.2
+      },
+      {
+        "text": "S",
+        "x": 486.24
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Jaya Sekara",
+    "melakarta_number": 28,
+    "entry_number": 103,
+    "variant_number": 2,
+    "pages": [
+      164
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D P M N D M G R M G S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "2 S R G M P D N S S N D P M N D M",
+      "G R M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 237.84
+      },
+      {
+        "text": "R",
+        "x": 247.08
+      },
+      {
+        "text": "G",
+        "x": 258.12
+      },
+      {
+        "text": "M",
+        "x": 270.24
+      },
+      {
+        "text": "P",
+        "x": 284.64
+      },
+      {
+        "text": "D",
+        "x": 294.84
+      },
+      {
+        "text": "N",
+        "x": 307.08
+      },
+      {
+        "text": "S",
+        "x": 320.16
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "N",
+        "x": 382.68
+      },
+      {
+        "text": "D",
+        "x": 395.64
+      },
+      {
+        "text": "P",
+        "x": 407.88
+      },
+      {
+        "text": "M",
+        "x": 418.08
+      },
+      {
+        "text": "N",
+        "x": 432.48
+      },
+      {
+        "text": "D",
+        "x": 445.56
+      },
+      {
+        "text": "M",
+        "x": 457.8
+      },
+      {
+        "text": "G",
+        "x": 412.44
+      },
+      {
+        "text": "R",
+        "x": 424.56
+      },
+      {
+        "text": "M",
+        "x": 435.6
+      },
+      {
+        "text": "G",
+        "x": 450.0
+      },
+      {
+        "text": "S",
+        "x": 462.12
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Mahurin",
+    "melakarta_number": 28,
+    "entry_number": 137,
+    "variant_number": 1,
+    "pages": [
+      165
+    ],
+    "arohanam": "S R M G R M P D S",
+    "avarohanam": "S N D P M G R S G R",
+    "source_codes": [
+      "S AC"
+    ],
+    "raw_rows": [
+      "137. Mahurin S R M G R M P D S S N D PM G R S G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "137.",
+        "x": 93.36
+      },
+      {
+        "text": "Mahurin",
+        "x": 121.68
+      },
+      {
+        "text": "S",
+        "x": 237.96
+      },
+      {
+        "text": "R",
+        "x": 247.2
+      },
+      {
+        "text": "M",
+        "x": 258.24
+      },
+      {
+        "text": "G",
+        "x": 272.64
+      },
+      {
+        "text": "R",
+        "x": 284.76
+      },
+      {
+        "text": "M",
+        "x": 295.8
+      },
+      {
+        "text": "P",
+        "x": 310.2
+      },
+      {
+        "text": "D",
+        "x": 320.4
+      },
+      {
+        "text": "S",
+        "x": 332.64
+      },
+      {
+        "text": "S",
+        "x": 373.32
+      },
+      {
+        "text": "N",
+        "x": 382.56
+      },
+      {
+        "text": "D",
+        "x": 395.52
+      },
+      {
+        "text": "PM",
+        "x": 407.76
+      },
+      {
+        "text": "G",
+        "x": 429.36
+      },
+      {
+        "text": "R",
+        "x": 441.48
+      },
+      {
+        "text": "S",
+        "x": 452.64
+      },
+      {
+        "text": "G",
+        "x": 461.88
+      },
+      {
+        "text": "R",
+        "x": 474.0
+      },
+      {
+        "text": "S",
+        "x": 485.04
+      },
+      {
+        "text": "AC",
+        "x": 497.88
+      }
+    ]
+  },
+  {
+    "name": "Mahurin",
+    "melakarta_number": 28,
+    "entry_number": 137,
+    "variant_number": 2,
+    "pages": [
+      165
+    ],
+    "arohanam": "S R M G R P D S",
+    "avarohanam": "S N D P M G R S R G R S",
+    "source_codes": [
+      "AJ"
+    ],
+    "raw_rows": [
+      "2 S R M G R P D S S N D P M G R",
+      "S R G R S AJ"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 237.96
+      },
+      {
+        "text": "R",
+        "x": 247.2
+      },
+      {
+        "text": "M",
+        "x": 258.24
+      },
+      {
+        "text": "G",
+        "x": 272.64
+      },
+      {
+        "text": "R",
+        "x": 284.76
+      },
+      {
+        "text": "P",
+        "x": 295.8
+      },
+      {
+        "text": "D",
+        "x": 306.0
+      },
+      {
+        "text": "S",
+        "x": 318.24
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "N",
+        "x": 382.68
+      },
+      {
+        "text": "D",
+        "x": 395.64
+      },
+      {
+        "text": "P",
+        "x": 407.88
+      },
+      {
+        "text": "M",
+        "x": 418.08
+      },
+      {
+        "text": "G",
+        "x": 432.48
+      },
+      {
+        "text": "R",
+        "x": 444.6
+      },
+      {
+        "text": "S",
+        "x": 400.44
+      },
+      {
+        "text": "R",
+        "x": 409.68
+      },
+      {
+        "text": "G",
+        "x": 420.72
+      },
+      {
+        "text": "R",
+        "x": 432.84
+      },
+      {
+        "text": "S",
+        "x": 443.88
+      },
+      {
+        "text": "AJ",
+        "x": 502.32
+      }
+    ]
+  },
+  {
+    "name": "Nayaki",
+    "melakarta_number": 28,
+    "entry_number": 174,
+    "variant_number": 1,
+    "pages": [
+      167
+    ],
+    "arohanam": "S R M P D N S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "174. Nayaki S R M P D N S S N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "174.",
+        "x": 93.36
+      },
+      {
+        "text": "Nayaki",
+        "x": 121.56
+      },
+      {
+        "text": "S",
+        "x": 237.96
+      },
+      {
+        "text": "R",
+        "x": 247.2
+      },
+      {
+        "text": "M",
+        "x": 258.24
+      },
+      {
+        "text": "P",
+        "x": 272.64
+      },
+      {
+        "text": "D",
+        "x": 282.84
+      },
+      {
+        "text": "N",
+        "x": 295.08
+      },
+      {
+        "text": "S",
+        "x": 308.04
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "N",
+        "x": 382.68
+      },
+      {
+        "text": "D",
+        "x": 395.64
+      },
+      {
+        "text": "P",
+        "x": 407.88
+      },
+      {
+        "text": "M",
+        "x": 418.08
+      },
+      {
+        "text": "G",
+        "x": 432.48
+      },
+      {
+        "text": "R",
+        "x": 444.6
+      },
+      {
+        "text": "S",
+        "x": 455.76
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Nayaki",
+    "melakarta_number": 28,
+    "entry_number": 174,
+    "variant_number": 2,
+    "pages": [
+      167
+    ],
+    "arohanam": "S G M P D S",
+    "avarohanam": "S D P D N D P M G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "2 S G M P D S S D P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 237.96
+      },
+      {
+        "text": "G",
+        "x": 247.2
+      },
+      {
+        "text": "M",
+        "x": 259.32
+      },
+      {
+        "text": "P",
+        "x": 273.72
+      },
+      {
+        "text": "D",
+        "x": 283.92
+      },
+      {
+        "text": "S",
+        "x": 296.28
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "D",
+        "x": 382.68
+      },
+      {
+        "text": "P",
+        "x": 394.92
+      },
+      {
+        "text": "D",
+        "x": 405.24
+      },
+      {
+        "text": "N",
+        "x": 417.48
+      },
+      {
+        "text": "D",
+        "x": 430.44
+      },
+      {
+        "text": "P",
+        "x": 442.8
+      },
+      {
+        "text": "M",
+        "x": 453.0
+      },
+      {
+        "text": "G",
+        "x": 467.4
+      },
+      {
+        "text": "R",
+        "x": 479.52
+      },
+      {
+        "text": "S",
+        "x": 490.56
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Palaranjani",
+    "melakarta_number": 28,
+    "entry_number": 184,
+    "variant_number": 1,
+    "pages": [
+      168
+    ],
+    "arohanam": "S G P D S",
+    "avarohanam": "S N D P M G M R S",
+    "source_codes": [
+      "-"
+    ],
+    "raw_rows": [
+      "184. Palaranjani S G P D S S N D P M G M R S -"
+    ],
+    "coordinate_words": [
+      {
+        "text": "184.",
+        "x": 93.36
+      },
+      {
+        "text": "Palaranjani",
+        "x": 121.56
+      },
+      {
+        "text": "S",
+        "x": 237.96
+      },
+      {
+        "text": "G",
+        "x": 247.2
+      },
+      {
+        "text": "P",
+        "x": 259.32
+      },
+      {
+        "text": "D",
+        "x": 269.64
+      },
+      {
+        "text": "S",
+        "x": 281.88
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "N",
+        "x": 382.68
+      },
+      {
+        "text": "D",
+        "x": 395.64
+      },
+      {
+        "text": "P",
+        "x": 407.88
+      },
+      {
+        "text": "M",
+        "x": 418.08
+      },
+      {
+        "text": "G",
+        "x": 432.48
+      },
+      {
+        "text": "M",
+        "x": 444.6
+      },
+      {
+        "text": "R",
+        "x": 459.0
+      },
+      {
+        "text": "S",
+        "x": 470.04
+      },
+      {
+        "text": "-",
+        "x": 511.8
+      }
+    ]
+  },
+  {
+    "name": "Sugandamarutha",
+    "melakarta_number": 28,
+    "entry_number": 253,
+    "variant_number": 1,
+    "pages": [
+      171
+    ],
+    "arohanam": "S R G M N D M P D N S",
+    "avarohanam": "S N D P M G M P G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "253. Sugandamarutha S R G M N D M",
+      "P D N S S N D P M G M P G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "253.",
+        "x": 93.36
+      },
+      {
+        "text": "Sugandamarutha",
+        "x": 121.68
+      },
+      {
+        "text": "S",
+        "x": 243.6
+      },
+      {
+        "text": "R",
+        "x": 252.84
+      },
+      {
+        "text": "G",
+        "x": 263.88
+      },
+      {
+        "text": "M",
+        "x": 276.0
+      },
+      {
+        "text": "N",
+        "x": 290.4
+      },
+      {
+        "text": "D",
+        "x": 303.36
+      },
+      {
+        "text": "M",
+        "x": 315.6
+      },
+      {
+        "text": "P",
+        "x": 282.6
+      },
+      {
+        "text": "D",
+        "x": 292.8
+      },
+      {
+        "text": "N",
+        "x": 305.04
+      },
+      {
+        "text": "S",
+        "x": 318.0
+      },
+      {
+        "text": "S",
+        "x": 373.56
+      },
+      {
+        "text": "N",
+        "x": 382.8
+      },
+      {
+        "text": "D",
+        "x": 395.76
+      },
+      {
+        "text": "P",
+        "x": 408.0
+      },
+      {
+        "text": "M",
+        "x": 418.2
+      },
+      {
+        "text": "G",
+        "x": 432.6
+      },
+      {
+        "text": "M",
+        "x": 444.72
+      },
+      {
+        "text": "P",
+        "x": 459.12
+      },
+      {
+        "text": "G",
+        "x": 469.44
+      },
+      {
+        "text": "R",
+        "x": 481.56
+      },
+      {
+        "text": "S",
+        "x": 492.6
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Varna Deepika",
+    "melakarta_number": 28,
+    "entry_number": 281,
+    "variant_number": 1,
+    "pages": [
+      172
+    ],
+    "arohanam": "S G M P D N S",
+    "avarohanam": "S N D N P M R G M R",
+    "source_codes": [
+      "S P"
+    ],
+    "raw_rows": [
+      "281. Varna Deepika S G M P D N S S N D N P M R G M R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "281.",
+        "x": 93.36
+      },
+      {
+        "text": "Varna",
+        "x": 121.56
+      },
+      {
+        "text": "Deepika",
+        "x": 156.96
+      },
+      {
+        "text": "S",
+        "x": 243.6
+      },
+      {
+        "text": "G",
+        "x": 252.84
+      },
+      {
+        "text": "M",
+        "x": 264.96
+      },
+      {
+        "text": "P",
+        "x": 279.36
+      },
+      {
+        "text": "D",
+        "x": 289.56
+      },
+      {
+        "text": "N",
+        "x": 301.8
+      },
+      {
+        "text": "S",
+        "x": 314.88
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "N",
+        "x": 382.68
+      },
+      {
+        "text": "D",
+        "x": 395.64
+      },
+      {
+        "text": "N",
+        "x": 407.88
+      },
+      {
+        "text": "P",
+        "x": 420.96
+      },
+      {
+        "text": "M",
+        "x": 431.16
+      },
+      {
+        "text": "R",
+        "x": 445.56
+      },
+      {
+        "text": "G",
+        "x": 456.6
+      },
+      {
+        "text": "M",
+        "x": 468.72
+      },
+      {
+        "text": "R",
+        "x": 483.12
+      },
+      {
+        "text": "S",
+        "x": 494.16
+      },
+      {
+        "text": "P",
+        "x": 508.32
+      }
+    ]
+  },
+  {
+    "name": "Varna Dhwaja",
+    "melakarta_number": 28,
+    "entry_number": 282,
+    "variant_number": 1,
+    "pages": [
+      172
+    ],
+    "arohanam": "S R M P D S",
+    "avarohanam": "S N P D P M G R M G",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "282. Varna Dhwaja S R M P D S S N P D P M G R M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "282.",
+        "x": 93.36
+      },
+      {
+        "text": "Varna",
+        "x": 121.56
+      },
+      {
+        "text": "Dhwaja",
+        "x": 156.84
+      },
+      {
+        "text": "S",
+        "x": 243.6
+      },
+      {
+        "text": "R",
+        "x": 252.84
+      },
+      {
+        "text": "M",
+        "x": 263.88
+      },
+      {
+        "text": "P",
+        "x": 278.28
+      },
+      {
+        "text": "D",
+        "x": 288.48
+      },
+      {
+        "text": "S",
+        "x": 300.72
+      },
+      {
+        "text": "S",
+        "x": 373.44
+      },
+      {
+        "text": "N",
+        "x": 382.68
+      },
+      {
+        "text": "P",
+        "x": 395.64
+      },
+      {
+        "text": "D",
+        "x": 405.84
+      },
+      {
+        "text": "P",
+        "x": 418.2
+      },
+      {
+        "text": "M",
+        "x": 428.4
+      },
+      {
+        "text": "G",
+        "x": 442.8
+      },
+      {
+        "text": "R",
+        "x": 454.92
+      },
+      {
+        "text": "M",
+        "x": 465.96
+      },
+      {
+        "text": "G",
+        "x": 480.36
+      },
+      {
+        "text": "S",
+        "x": 492.48
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Ahiri Nata",
+    "melakarta_number": 29,
+    "entry_number": 1,
+    "variant_number": 1,
+    "pages": [
+      173
+    ],
+    "arohanam": "S M G M P D N S",
+    "avarohanam": "S N P D N P G M G S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "1. Ahiri Nata S M G M P D N S S N P D N P G M G S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "1.",
+        "x": 98.52
+      },
+      {
+        "text": "Ahiri",
+        "x": 120.36
+      },
+      {
+        "text": "Nata",
+        "x": 151.44
+      },
+      {
+        "text": "S",
+        "x": 246.6
+      },
+      {
+        "text": "M",
+        "x": 255.84
+      },
+      {
+        "text": "G",
+        "x": 270.24
+      },
+      {
+        "text": "M",
+        "x": 282.36
+      },
+      {
+        "text": "P",
+        "x": 296.76
+      },
+      {
+        "text": "D",
+        "x": 306.96
+      },
+      {
+        "text": "N",
+        "x": 319.2
+      },
+      {
+        "text": "S",
+        "x": 332.16
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "P",
+        "x": 426.0
+      },
+      {
+        "text": "G",
+        "x": 436.2
+      },
+      {
+        "text": "M",
+        "x": 448.32
+      },
+      {
+        "text": "G",
+        "x": 462.72
+      },
+      {
+        "text": "S",
+        "x": 474.96
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Ahiri Nata",
+    "melakarta_number": 29,
+    "entry_number": 1,
+    "variant_number": 2,
+    "pages": [
+      173
+    ],
+    "arohanam": "S M G M P D N S",
+    "avarohanam": "S N P D N P G M M G",
+    "source_codes": [
+      "S P"
+    ],
+    "raw_rows": [
+      "2 S M G M P D N S S N P D N P G M M G S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "M",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 270.12
+      },
+      {
+        "text": "M",
+        "x": 282.24
+      },
+      {
+        "text": "P",
+        "x": 296.64
+      },
+      {
+        "text": "D",
+        "x": 306.84
+      },
+      {
+        "text": "N",
+        "x": 319.08
+      },
+      {
+        "text": "S",
+        "x": 332.04
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "P",
+        "x": 426.0
+      },
+      {
+        "text": "G",
+        "x": 436.2
+      },
+      {
+        "text": "M",
+        "x": 448.32
+      },
+      {
+        "text": "M",
+        "x": 462.72
+      },
+      {
+        "text": "G",
+        "x": 477.12
+      },
+      {
+        "text": "S",
+        "x": 489.36
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Ahiri Nata",
+    "melakarta_number": 29,
+    "entry_number": 1,
+    "variant_number": 3,
+    "pages": [
+      173
+    ],
+    "arohanam": "S M G M P D N S",
+    "avarohanam": "S N P D N P G M S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "3 S M G M P D N S S N P D N P G M S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "M",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 270.12
+      },
+      {
+        "text": "M",
+        "x": 282.24
+      },
+      {
+        "text": "P",
+        "x": 296.64
+      },
+      {
+        "text": "D",
+        "x": 306.84
+      },
+      {
+        "text": "N",
+        "x": 319.08
+      },
+      {
+        "text": "S",
+        "x": 332.04
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "P",
+        "x": 426.0
+      },
+      {
+        "text": "G",
+        "x": 436.2
+      },
+      {
+        "text": "M",
+        "x": 448.32
+      },
+      {
+        "text": "S",
+        "x": 462.72
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Agama Priya",
+    "melakarta_number": 29,
+    "entry_number": 2,
+    "variant_number": 1,
+    "pages": [
+      173
+    ],
+    "arohanam": "S R G M P M D N S",
+    "avarohanam": "S N P D N P M G R G",
+    "source_codes": [
+      "S L"
+    ],
+    "raw_rows": [
+      "2. Agama Priya S R G M P M D N S S N P D N P M G R G S L"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2.",
+        "x": 98.52
+      },
+      {
+        "text": "Agama",
+        "x": 120.36
+      },
+      {
+        "text": "Priya",
+        "x": 162.0
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "M",
+        "x": 303.48
+      },
+      {
+        "text": "D",
+        "x": 317.88
+      },
+      {
+        "text": "N",
+        "x": 330.12
+      },
+      {
+        "text": "S",
+        "x": 343.08
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "D",
+        "x": 400.68
+      },
+      {
+        "text": "N",
+        "x": 413.04
+      },
+      {
+        "text": "P",
+        "x": 426.0
+      },
+      {
+        "text": "M",
+        "x": 436.2
+      },
+      {
+        "text": "G",
+        "x": 450.6
+      },
+      {
+        "text": "R",
+        "x": 462.72
+      },
+      {
+        "text": "G",
+        "x": 473.76
+      },
+      {
+        "text": "S",
+        "x": 486.0
+      },
+      {
+        "text": "L",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Kurinji",
+    "melakarta_number": 29,
+    "entry_number": 140,
+    "variant_number": 1,
+    "pages": [
+      179
+    ],
+    "arohanam": "S N S R G M P D",
+    "avarohanam": "P M G R S N S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "140. Kurinji S N S R G M P D P M G R S N S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "140.",
+        "x": 93.36
+      },
+      {
+        "text": "Kurinji",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 240.72
+      },
+      {
+        "text": "N",
+        "x": 249.96
+      },
+      {
+        "text": "S",
+        "x": 262.92
+      },
+      {
+        "text": "R",
+        "x": 272.16
+      },
+      {
+        "text": "G",
+        "x": 283.2
+      },
+      {
+        "text": "M",
+        "x": 295.32
+      },
+      {
+        "text": "P",
+        "x": 309.72
+      },
+      {
+        "text": "D",
+        "x": 320.04
+      },
+      {
+        "text": "P",
+        "x": 368.28
+      },
+      {
+        "text": "M",
+        "x": 378.48
+      },
+      {
+        "text": "G",
+        "x": 392.88
+      },
+      {
+        "text": "R",
+        "x": 405.0
+      },
+      {
+        "text": "S",
+        "x": 416.04
+      },
+      {
+        "text": "N",
+        "x": 425.28
+      },
+      {
+        "text": "S",
+        "x": 438.24
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Kurinji",
+    "melakarta_number": 29,
+    "entry_number": 140,
+    "variant_number": 2,
+    "pages": [
+      179
+    ],
+    "arohanam": "S N S R G M P",
+    "avarohanam": "D P M G R S N S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "2 S N S R G M P D P M G R S N S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.6
+      },
+      {
+        "text": "N",
+        "x": 249.84
+      },
+      {
+        "text": "S",
+        "x": 262.8
+      },
+      {
+        "text": "R",
+        "x": 272.04
+      },
+      {
+        "text": "G",
+        "x": 283.08
+      },
+      {
+        "text": "M",
+        "x": 295.2
+      },
+      {
+        "text": "P",
+        "x": 309.6
+      },
+      {
+        "text": "D",
+        "x": 368.16
+      },
+      {
+        "text": "P",
+        "x": 380.4
+      },
+      {
+        "text": "M",
+        "x": 390.6
+      },
+      {
+        "text": "G",
+        "x": 405.0
+      },
+      {
+        "text": "R",
+        "x": 417.12
+      },
+      {
+        "text": "S",
+        "x": 428.16
+      },
+      {
+        "text": "N",
+        "x": 437.4
+      },
+      {
+        "text": "S",
+        "x": 450.48
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Kurinji",
+    "melakarta_number": 29,
+    "entry_number": 140,
+    "variant_number": 3,
+    "pages": [
+      179
+    ],
+    "arohanam": "S R S G R M P S",
+    "avarohanam": "D P M G R S N S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "3 S R S G R M P S D P M G R S N S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.6
+      },
+      {
+        "text": "R",
+        "x": 249.84
+      },
+      {
+        "text": "S",
+        "x": 260.88
+      },
+      {
+        "text": "G",
+        "x": 270.12
+      },
+      {
+        "text": "R",
+        "x": 282.24
+      },
+      {
+        "text": "M",
+        "x": 293.28
+      },
+      {
+        "text": "P",
+        "x": 307.68
+      },
+      {
+        "text": "S",
+        "x": 317.88
+      },
+      {
+        "text": "D",
+        "x": 368.16
+      },
+      {
+        "text": "P",
+        "x": 380.4
+      },
+      {
+        "text": "M",
+        "x": 390.6
+      },
+      {
+        "text": "G",
+        "x": 405.0
+      },
+      {
+        "text": "R",
+        "x": 417.12
+      },
+      {
+        "text": "S",
+        "x": 428.16
+      },
+      {
+        "text": "N",
+        "x": 437.4
+      },
+      {
+        "text": "S",
+        "x": 450.48
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Kurinji",
+    "melakarta_number": 29,
+    "entry_number": 140,
+    "variant_number": 4,
+    "pages": [
+      179
+    ],
+    "arohanam": "S R G M G M P N N S",
+    "avarohanam": "S N P N D D P M G R",
+    "source_codes": [
+      "S AC"
+    ],
+    "raw_rows": [
+      "4 S R G M G M P N N S S N P N D D P M G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.6
+      },
+      {
+        "text": "R",
+        "x": 249.84
+      },
+      {
+        "text": "G",
+        "x": 260.88
+      },
+      {
+        "text": "M",
+        "x": 273.0
+      },
+      {
+        "text": "G",
+        "x": 287.4
+      },
+      {
+        "text": "M",
+        "x": 299.52
+      },
+      {
+        "text": "P",
+        "x": 313.92
+      },
+      {
+        "text": "N",
+        "x": 324.12
+      },
+      {
+        "text": "N",
+        "x": 337.08
+      },
+      {
+        "text": "S",
+        "x": 350.04
+      },
+      {
+        "text": "S",
+        "x": 368.16
+      },
+      {
+        "text": "N",
+        "x": 377.4
+      },
+      {
+        "text": "P",
+        "x": 390.36
+      },
+      {
+        "text": "N",
+        "x": 400.56
+      },
+      {
+        "text": "D",
+        "x": 413.64
+      },
+      {
+        "text": "D",
+        "x": 425.88
+      },
+      {
+        "text": "P",
+        "x": 438.12
+      },
+      {
+        "text": "M",
+        "x": 448.32
+      },
+      {
+        "text": "G",
+        "x": 462.72
+      },
+      {
+        "text": "R",
+        "x": 474.84
+      },
+      {
+        "text": "S",
+        "x": 486.0
+      },
+      {
+        "text": "AC",
+        "x": 497.76
+      }
+    ]
+  },
+  {
+    "name": "Kurinji",
+    "melakarta_number": 29,
+    "entry_number": 140,
+    "variant_number": 5,
+    "pages": [
+      179
+    ],
+    "arohanam": "S R G M P D",
+    "avarohanam": "D P M G R S N",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "5 S R G M P D D P M G R S N P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "5",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 240.6
+      },
+      {
+        "text": "R",
+        "x": 249.84
+      },
+      {
+        "text": "G",
+        "x": 260.88
+      },
+      {
+        "text": "M",
+        "x": 273.0
+      },
+      {
+        "text": "P",
+        "x": 287.4
+      },
+      {
+        "text": "D",
+        "x": 297.6
+      },
+      {
+        "text": "D",
+        "x": 368.16
+      },
+      {
+        "text": "P",
+        "x": 380.4
+      },
+      {
+        "text": "M",
+        "x": 390.6
+      },
+      {
+        "text": "G",
+        "x": 405.0
+      },
+      {
+        "text": "R",
+        "x": 417.12
+      },
+      {
+        "text": "S",
+        "x": 428.16
+      },
+      {
+        "text": "N",
+        "x": 437.4
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Narayani",
+    "melakarta_number": 29,
+    "entry_number": 171,
+    "variant_number": 1,
+    "pages": [
+      180
+    ],
+    "arohanam": "S R M G R G M P D S",
+    "avarohanam": "S N P N D P D M P M G R S",
+    "source_codes": [
+      "AC"
+    ],
+    "raw_rows": [
+      "171. Narayani S R M G R G M P D S S N P N D P D M P",
+      "M G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "171.",
+        "x": 93.36
+      },
+      {
+        "text": "Narayani",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 252.12
+      },
+      {
+        "text": "R",
+        "x": 261.36
+      },
+      {
+        "text": "M",
+        "x": 272.4
+      },
+      {
+        "text": "G",
+        "x": 286.8
+      },
+      {
+        "text": "R",
+        "x": 298.92
+      },
+      {
+        "text": "G",
+        "x": 309.96
+      },
+      {
+        "text": "M",
+        "x": 322.08
+      },
+      {
+        "text": "P",
+        "x": 336.48
+      },
+      {
+        "text": "D",
+        "x": 346.68
+      },
+      {
+        "text": "S",
+        "x": 358.92
+      },
+      {
+        "text": "S",
+        "x": 368.16
+      },
+      {
+        "text": "N",
+        "x": 377.4
+      },
+      {
+        "text": "P",
+        "x": 390.36
+      },
+      {
+        "text": "N",
+        "x": 400.56
+      },
+      {
+        "text": "D",
+        "x": 413.64
+      },
+      {
+        "text": "P",
+        "x": 425.88
+      },
+      {
+        "text": "D",
+        "x": 436.08
+      },
+      {
+        "text": "M",
+        "x": 448.32
+      },
+      {
+        "text": "P",
+        "x": 462.72
+      },
+      {
+        "text": "M",
+        "x": 425.4
+      },
+      {
+        "text": "G",
+        "x": 439.8
+      },
+      {
+        "text": "R",
+        "x": 451.92
+      },
+      {
+        "text": "S",
+        "x": 462.96
+      },
+      {
+        "text": "AC",
+        "x": 498.0
+      }
+    ]
+  },
+  {
+    "name": "Narayani",
+    "melakarta_number": 29,
+    "entry_number": 171,
+    "variant_number": 2,
+    "pages": [
+      180
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N P N D P D M P M G R S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "2 S R G M P D S S N P N D P D M P",
+      "M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 252.12
+      },
+      {
+        "text": "R",
+        "x": 261.36
+      },
+      {
+        "text": "G",
+        "x": 272.4
+      },
+      {
+        "text": "M",
+        "x": 284.52
+      },
+      {
+        "text": "P",
+        "x": 298.92
+      },
+      {
+        "text": "D",
+        "x": 309.12
+      },
+      {
+        "text": "S",
+        "x": 321.48
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "N",
+        "x": 400.68
+      },
+      {
+        "text": "D",
+        "x": 413.76
+      },
+      {
+        "text": "P",
+        "x": 426.0
+      },
+      {
+        "text": "D",
+        "x": 436.2
+      },
+      {
+        "text": "M",
+        "x": 448.44
+      },
+      {
+        "text": "P",
+        "x": 462.84
+      },
+      {
+        "text": "M",
+        "x": 422.4
+      },
+      {
+        "text": "G",
+        "x": 436.8
+      },
+      {
+        "text": "R",
+        "x": 448.92
+      },
+      {
+        "text": "S",
+        "x": 459.96
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Narayani",
+    "melakarta_number": 29,
+    "entry_number": 171,
+    "variant_number": 3,
+    "pages": [
+      180
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N P N D P M G R G",
+    "source_codes": [
+      "S AJ"
+    ],
+    "raw_rows": [
+      "3 S R G M P D S S N P N D P M G R G S AJ"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 215.28
+      },
+      {
+        "text": "S",
+        "x": 252.12
+      },
+      {
+        "text": "R",
+        "x": 261.36
+      },
+      {
+        "text": "G",
+        "x": 272.4
+      },
+      {
+        "text": "M",
+        "x": 284.52
+      },
+      {
+        "text": "P",
+        "x": 298.92
+      },
+      {
+        "text": "D",
+        "x": 309.12
+      },
+      {
+        "text": "S",
+        "x": 321.48
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "P",
+        "x": 390.48
+      },
+      {
+        "text": "N",
+        "x": 400.68
+      },
+      {
+        "text": "D",
+        "x": 413.76
+      },
+      {
+        "text": "P",
+        "x": 426.0
+      },
+      {
+        "text": "M",
+        "x": 436.2
+      },
+      {
+        "text": "G",
+        "x": 450.6
+      },
+      {
+        "text": "R",
+        "x": 462.72
+      },
+      {
+        "text": "G",
+        "x": 473.76
+      },
+      {
+        "text": "S",
+        "x": 486.0
+      },
+      {
+        "text": "AJ",
+        "x": 502.32
+      }
+    ]
+  },
+  {
+    "name": "Satkavitha",
+    "melakarta_number": 29,
+    "entry_number": 225,
+    "variant_number": 1,
+    "pages": [
+      183
+    ],
+    "arohanam": "S G M P N S",
+    "avarohanam": "S N D P M G R M G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "225. Satkavitha S G M P N S S N D P M G R M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "225.",
+        "x": 93.36
+      },
+      {
+        "text": "Satkavitha",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 237.96
+      },
+      {
+        "text": "G",
+        "x": 247.2
+      },
+      {
+        "text": "M",
+        "x": 259.32
+      },
+      {
+        "text": "P",
+        "x": 273.72
+      },
+      {
+        "text": "N",
+        "x": 283.92
+      },
+      {
+        "text": "S",
+        "x": 296.88
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "N",
+        "x": 377.52
+      },
+      {
+        "text": "D",
+        "x": 390.48
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "G",
+        "x": 427.32
+      },
+      {
+        "text": "R",
+        "x": 439.44
+      },
+      {
+        "text": "M",
+        "x": 450.48
+      },
+      {
+        "text": "G",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 477.0
+      },
+      {
+        "text": "S",
+        "x": 488.16
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Sudha Manohari",
+    "melakarta_number": 29,
+    "entry_number": 244,
+    "variant_number": 1,
+    "pages": [
+      183
+    ],
+    "arohanam": "S G M G R M P D N S",
+    "avarohanam": "S D N P M G M R G R",
+    "source_codes": [
+      "S L"
+    ],
+    "raw_rows": [
+      "244. Sudha Manohari S G M G R M P D N S S D N P M G M R G R S L"
+    ],
+    "coordinate_words": [
+      {
+        "text": "244.",
+        "x": 93.36
+      },
+      {
+        "text": "Sudha",
+        "x": 120.36
+      },
+      {
+        "text": "Manohari",
+        "x": 156.84
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "M",
+        "x": 267.84
+      },
+      {
+        "text": "G",
+        "x": 282.24
+      },
+      {
+        "text": "R",
+        "x": 294.36
+      },
+      {
+        "text": "M",
+        "x": 305.4
+      },
+      {
+        "text": "P",
+        "x": 319.8
+      },
+      {
+        "text": "D",
+        "x": 330.0
+      },
+      {
+        "text": "N",
+        "x": 342.24
+      },
+      {
+        "text": "S",
+        "x": 355.32
+      },
+      {
+        "text": "S",
+        "x": 368.28
+      },
+      {
+        "text": "D",
+        "x": 377.52
+      },
+      {
+        "text": "N",
+        "x": 389.76
+      },
+      {
+        "text": "P",
+        "x": 402.72
+      },
+      {
+        "text": "M",
+        "x": 412.92
+      },
+      {
+        "text": "G",
+        "x": 427.32
+      },
+      {
+        "text": "M",
+        "x": 439.44
+      },
+      {
+        "text": "R",
+        "x": 453.84
+      },
+      {
+        "text": "G",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 477.0
+      },
+      {
+        "text": "S",
+        "x": 488.16
+      },
+      {
+        "text": "L",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Samantha Jingla",
+    "melakarta_number": 32,
+    "entry_number": 29,
+    "variant_number": 1,
+    "pages": [
+      190
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N P D N P M G M R S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "29. Samantha Jingla S R G M P D N S S N P D N P M",
+      "G M R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "29.",
+        "x": 93.36
+      },
+      {
+        "text": "Samantha",
+        "x": 120.36
+      },
+      {
+        "text": "Jingla",
+        "x": 175.92
+      },
+      {
+        "text": "S",
+        "x": 254.64
+      },
+      {
+        "text": "R",
+        "x": 263.88
+      },
+      {
+        "text": "G",
+        "x": 274.92
+      },
+      {
+        "text": "M",
+        "x": 287.04
+      },
+      {
+        "text": "P",
+        "x": 301.44
+      },
+      {
+        "text": "D",
+        "x": 311.64
+      },
+      {
+        "text": "N",
+        "x": 323.88
+      },
+      {
+        "text": "S",
+        "x": 336.96
+      },
+      {
+        "text": "S",
+        "x": 382.44
+      },
+      {
+        "text": "N",
+        "x": 391.68
+      },
+      {
+        "text": "P",
+        "x": 404.64
+      },
+      {
+        "text": "D",
+        "x": 414.84
+      },
+      {
+        "text": "N",
+        "x": 427.2
+      },
+      {
+        "text": "P",
+        "x": 440.16
+      },
+      {
+        "text": "M",
+        "x": 450.36
+      },
+      {
+        "text": "G",
+        "x": 415.68
+      },
+      {
+        "text": "M",
+        "x": 427.8
+      },
+      {
+        "text": "R",
+        "x": 442.2
+      },
+      {
+        "text": "S",
+        "x": 453.24
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Samantha Jingla",
+    "melakarta_number": 32,
+    "entry_number": 29,
+    "variant_number": 2,
+    "pages": [
+      190
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N P D N P M R G",
+    "source_codes": [
+      "R S P"
+    ],
+    "raw_rows": [
+      "2 S R G M P D N S S N P D N P M R G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 254.76
+      },
+      {
+        "text": "R",
+        "x": 264.0
+      },
+      {
+        "text": "G",
+        "x": 275.04
+      },
+      {
+        "text": "M",
+        "x": 287.16
+      },
+      {
+        "text": "P",
+        "x": 301.56
+      },
+      {
+        "text": "D",
+        "x": 311.76
+      },
+      {
+        "text": "N",
+        "x": 324.0
+      },
+      {
+        "text": "S",
+        "x": 337.08
+      },
+      {
+        "text": "S",
+        "x": 382.56
+      },
+      {
+        "text": "N",
+        "x": 391.8
+      },
+      {
+        "text": "P",
+        "x": 404.76
+      },
+      {
+        "text": "D",
+        "x": 414.96
+      },
+      {
+        "text": "N",
+        "x": 427.32
+      },
+      {
+        "text": "P",
+        "x": 440.28
+      },
+      {
+        "text": "M",
+        "x": 450.48
+      },
+      {
+        "text": "R",
+        "x": 464.88
+      },
+      {
+        "text": "G",
+        "x": 475.92
+      },
+      {
+        "text": "R",
+        "x": 488.04
+      },
+      {
+        "text": "S",
+        "x": 499.32
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Mandha Krantha",
+    "melakarta_number": 35,
+    "entry_number": 12,
+    "variant_number": 1,
+    "pages": [
+      195
+    ],
+    "arohanam": "S G M P N S",
+    "avarohanam": "S D N D M P M G R",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "12. Mandha Krantha S G M P N S S D N D M P M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "12.",
+        "x": 93.36
+      },
+      {
+        "text": "Mandha",
+        "x": 120.36
+      },
+      {
+        "text": "Krantha",
+        "x": 167.76
+      },
+      {
+        "text": "S",
+        "x": 252.0
+      },
+      {
+        "text": "G",
+        "x": 261.24
+      },
+      {
+        "text": "M",
+        "x": 273.36
+      },
+      {
+        "text": "P",
+        "x": 287.76
+      },
+      {
+        "text": "N",
+        "x": 297.96
+      },
+      {
+        "text": "S",
+        "x": 310.92
+      },
+      {
+        "text": "S",
+        "x": 376.68
+      },
+      {
+        "text": "D",
+        "x": 385.92
+      },
+      {
+        "text": "N",
+        "x": 398.16
+      },
+      {
+        "text": "D",
+        "x": 411.12
+      },
+      {
+        "text": "M",
+        "x": 423.36
+      },
+      {
+        "text": "P",
+        "x": 437.76
+      },
+      {
+        "text": "M",
+        "x": 447.96
+      },
+      {
+        "text": "G",
+        "x": 462.36
+      },
+      {
+        "text": "R",
+        "x": 474.48
+      },
+      {
+        "text": "S",
+        "x": 485.64
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Chitanandi",
+    "melakarta_number": 36,
+    "entry_number": 6,
+    "variant_number": 1,
+    "pages": [
+      197
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D N P M G M R",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "6. Chitanandi S R G M P D N S S N D N P M G M R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "6.",
+        "x": 98.52
+      },
+      {
+        "text": "Chitanandi",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 252.24
+      },
+      {
+        "text": "R",
+        "x": 261.48
+      },
+      {
+        "text": "G",
+        "x": 272.52
+      },
+      {
+        "text": "M",
+        "x": 284.64
+      },
+      {
+        "text": "P",
+        "x": 299.04
+      },
+      {
+        "text": "D",
+        "x": 309.24
+      },
+      {
+        "text": "N",
+        "x": 321.48
+      },
+      {
+        "text": "S",
+        "x": 334.56
+      },
+      {
+        "text": "S",
+        "x": 376.92
+      },
+      {
+        "text": "N",
+        "x": 386.16
+      },
+      {
+        "text": "D",
+        "x": 399.12
+      },
+      {
+        "text": "N",
+        "x": 411.36
+      },
+      {
+        "text": "P",
+        "x": 424.44
+      },
+      {
+        "text": "M",
+        "x": 434.64
+      },
+      {
+        "text": "G",
+        "x": 449.04
+      },
+      {
+        "text": "M",
+        "x": 461.16
+      },
+      {
+        "text": "R",
+        "x": 475.56
+      },
+      {
+        "text": "S",
+        "x": 486.6
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Jagan Mohanam",
+    "melakarta_number": 38,
+    "entry_number": 6,
+    "variant_number": 1,
+    "pages": [
+      201
+    ],
+    "arohanam": "S R M P D S N",
+    "avarohanam": "S S N D P M",
+    "source_codes": [
+      "G R S"
+    ],
+    "raw_rows": [
+      "6. Jagan Mohanam S R M P D S N S S N D P M G R S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "6.",
+        "x": 98.52
+      },
+      {
+        "text": "Jagan",
+        "x": 120.36
+      },
+      {
+        "text": "Mohanam",
+        "x": 152.88
+      },
+      {
+        "text": "S",
+        "x": 288.48
+      },
+      {
+        "text": "R",
+        "x": 297.72
+      },
+      {
+        "text": "M",
+        "x": 308.76
+      },
+      {
+        "text": "P",
+        "x": 323.16
+      },
+      {
+        "text": "D",
+        "x": 333.36
+      },
+      {
+        "text": "S",
+        "x": 345.6
+      },
+      {
+        "text": "N",
+        "x": 354.84
+      },
+      {
+        "text": "S",
+        "x": 367.92
+      },
+      {
+        "text": "S",
+        "x": 427.08
+      },
+      {
+        "text": "N",
+        "x": 436.32
+      },
+      {
+        "text": "D",
+        "x": 449.28
+      },
+      {
+        "text": "P",
+        "x": 461.52
+      },
+      {
+        "text": "M",
+        "x": 471.72
+      },
+      {
+        "text": "G",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 498.24
+      },
+      {
+        "text": "S",
+        "x": 509.4
+      }
+    ]
+  },
+  {
+    "name": "Jagan Mohanam",
+    "melakarta_number": 38,
+    "entry_number": 6,
+    "variant_number": 2,
+    "pages": [
+      201
+    ],
+    "arohanam": "S G M P D D N S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "AC"
+    ],
+    "raw_rows": [
+      "2 S G M P D D N S S N D P M G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "M",
+        "x": 267.84
+      },
+      {
+        "text": "P",
+        "x": 282.24
+      },
+      {
+        "text": "D",
+        "x": 292.44
+      },
+      {
+        "text": "D",
+        "x": 304.8
+      },
+      {
+        "text": "N",
+        "x": 317.04
+      },
+      {
+        "text": "S",
+        "x": 330.0
+      },
+      {
+        "text": "S",
+        "x": 371.04
+      },
+      {
+        "text": "N",
+        "x": 380.28
+      },
+      {
+        "text": "D",
+        "x": 393.24
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "S",
+        "x": 453.36
+      },
+      {
+        "text": "AC",
+        "x": 497.76
+      }
+    ]
+  },
+  {
+    "name": "Agama Priya",
+    "melakarta_number": 45,
+    "entry_number": 2,
+    "variant_number": 1,
+    "pages": [
+      215
+    ],
+    "arohanam": "S R G M P M D N S",
+    "avarohanam": "S N P D N P M G R G",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "2. Agama Priya S R G M P M D N S S N P D N P M G R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2.",
+        "x": 98.52
+      },
+      {
+        "text": "Agama",
+        "x": 120.36
+      },
+      {
+        "text": "Priya",
+        "x": 162.0
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "M",
+        "x": 303.48
+      },
+      {
+        "text": "D",
+        "x": 317.88
+      },
+      {
+        "text": "N",
+        "x": 330.12
+      },
+      {
+        "text": "S",
+        "x": 343.08
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "P",
+        "x": 393.36
+      },
+      {
+        "text": "D",
+        "x": 403.56
+      },
+      {
+        "text": "N",
+        "x": 415.92
+      },
+      {
+        "text": "P",
+        "x": 428.88
+      },
+      {
+        "text": "M",
+        "x": 439.08
+      },
+      {
+        "text": "G",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 465.6
+      },
+      {
+        "text": "G",
+        "x": 476.64
+      },
+      {
+        "text": "S",
+        "x": 488.88
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Subra Varali",
+    "melakarta_number": 45,
+    "entry_number": 55,
+    "variant_number": 1,
+    "pages": [
+      217
+    ],
+    "arohanam": "S G M P D N S",
+    "avarohanam": "S N P D P M G R M G",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "55. Subra Varali S G M P D N S S N P D P M G R M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "55.",
+        "x": 93.36
+      },
+      {
+        "text": "Subra",
+        "x": 120.36
+      },
+      {
+        "text": "Varali",
+        "x": 154.2
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "M",
+        "x": 267.84
+      },
+      {
+        "text": "P",
+        "x": 282.24
+      },
+      {
+        "text": "D",
+        "x": 292.44
+      },
+      {
+        "text": "N",
+        "x": 304.68
+      },
+      {
+        "text": "S",
+        "x": 317.76
+      },
+      {
+        "text": "S",
+        "x": 371.04
+      },
+      {
+        "text": "N",
+        "x": 380.28
+      },
+      {
+        "text": "P",
+        "x": 393.24
+      },
+      {
+        "text": "D",
+        "x": 403.44
+      },
+      {
+        "text": "P",
+        "x": 415.8
+      },
+      {
+        "text": "M",
+        "x": 426.0
+      },
+      {
+        "text": "G",
+        "x": 440.4
+      },
+      {
+        "text": "R",
+        "x": 452.52
+      },
+      {
+        "text": "M",
+        "x": 463.56
+      },
+      {
+        "text": "G",
+        "x": 477.96
+      },
+      {
+        "text": "S",
+        "x": 490.08
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Niga Manasa",
+    "melakarta_number": 48,
+    "entry_number": 24,
+    "variant_number": 1,
+    "pages": [
+      223
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S D N P M R G M G R",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "24. Niga Manasa S R G M P D N S S D N P M R G M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "24.",
+        "x": 93.36
+      },
+      {
+        "text": "Niga",
+        "x": 120.36
+      },
+      {
+        "text": "Manasa",
+        "x": 149.52
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "D",
+        "x": 303.48
+      },
+      {
+        "text": "N",
+        "x": 315.72
+      },
+      {
+        "text": "S",
+        "x": 328.8
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "D",
+        "x": 380.4
+      },
+      {
+        "text": "N",
+        "x": 392.64
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "R",
+        "x": 430.2
+      },
+      {
+        "text": "G",
+        "x": 441.24
+      },
+      {
+        "text": "M",
+        "x": 453.36
+      },
+      {
+        "text": "G",
+        "x": 467.76
+      },
+      {
+        "text": "R",
+        "x": 479.88
+      },
+      {
+        "text": "S",
+        "x": 491.04
+      },
+      {
+        "text": "AE",
+        "x": 500.28
+      }
+    ]
+  },
+  {
+    "name": "Prabhasa",
+    "melakarta_number": 48,
+    "entry_number": 28,
+    "variant_number": 1,
+    "pages": [
+      223
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N D P M G R G S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "28. Prabhasa S R G M P D S S N D P M G R G S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "28.",
+        "x": 93.36
+      },
+      {
+        "text": "Prabhasa",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "D",
+        "x": 303.48
+      },
+      {
+        "text": "S",
+        "x": 315.84
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "G",
+        "x": 453.36
+      },
+      {
+        "text": "S",
+        "x": 465.6
+      },
+      {
+        "text": "AE",
+        "x": 498.96
+      }
+    ]
+  },
+  {
+    "name": "Prabhasa",
+    "melakarta_number": 48,
+    "entry_number": 28,
+    "variant_number": 2,
+    "pages": [
+      223
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N D P M G R G M G",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "2 S R G M P D S S N D P M G R G M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "D",
+        "x": 303.48
+      },
+      {
+        "text": "S",
+        "x": 315.84
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "G",
+        "x": 453.36
+      },
+      {
+        "text": "M",
+        "x": 465.48
+      },
+      {
+        "text": "G",
+        "x": 479.88
+      },
+      {
+        "text": "S",
+        "x": 492.12
+      },
+      {
+        "text": "R",
+        "x": 507.48
+      }
+    ]
+  },
+  {
+    "name": "Bramara Tarangini",
+    "melakarta_number": 51,
+    "entry_number": 6,
+    "variant_number": 1,
+    "pages": [
+      228
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S P D N P M R G M R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "6. Bramara Tarangini S R G M P D N S S P D N P M R G M R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "6.",
+        "x": 98.52
+      },
+      {
+        "text": "Bramara",
+        "x": 120.36
+      },
+      {
+        "text": "Tarangini",
+        "x": 168.72
+      },
+      {
+        "text": "S",
+        "x": 246.36
+      },
+      {
+        "text": "R",
+        "x": 255.6
+      },
+      {
+        "text": "G",
+        "x": 266.64
+      },
+      {
+        "text": "M",
+        "x": 278.76
+      },
+      {
+        "text": "P",
+        "x": 293.16
+      },
+      {
+        "text": "D",
+        "x": 303.36
+      },
+      {
+        "text": "N",
+        "x": 315.6
+      },
+      {
+        "text": "S",
+        "x": 328.68
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "P",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 390.6
+      },
+      {
+        "text": "N",
+        "x": 402.84
+      },
+      {
+        "text": "P",
+        "x": 415.92
+      },
+      {
+        "text": "M",
+        "x": 426.12
+      },
+      {
+        "text": "R",
+        "x": 440.52
+      },
+      {
+        "text": "G",
+        "x": 451.56
+      },
+      {
+        "text": "M",
+        "x": 463.68
+      },
+      {
+        "text": "R",
+        "x": 478.08
+      },
+      {
+        "text": "S",
+        "x": 489.12
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Dheepakam",
+    "melakarta_number": 51,
+    "entry_number": 16,
+    "variant_number": 1,
+    "pages": [
+      228
+    ],
+    "arohanam": "S G M P D P S",
+    "avarohanam": "S N D N P M G R S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "16. Dheepakam S G M P D P S S N D N P M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "16.",
+        "x": 93.36
+      },
+      {
+        "text": "Dheepakam",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 246.6
+      },
+      {
+        "text": "G",
+        "x": 255.84
+      },
+      {
+        "text": "M",
+        "x": 267.96
+      },
+      {
+        "text": "P",
+        "x": 282.36
+      },
+      {
+        "text": "D",
+        "x": 292.56
+      },
+      {
+        "text": "P",
+        "x": 304.92
+      },
+      {
+        "text": "S",
+        "x": 315.12
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "N",
+        "x": 405.6
+      },
+      {
+        "text": "P",
+        "x": 418.68
+      },
+      {
+        "text": "M",
+        "x": 428.88
+      },
+      {
+        "text": "G",
+        "x": 443.28
+      },
+      {
+        "text": "R",
+        "x": 455.4
+      },
+      {
+        "text": "S",
+        "x": 466.44
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Dheepakam",
+    "melakarta_number": 51,
+    "entry_number": 16,
+    "variant_number": 2,
+    "pages": [
+      228
+    ],
+    "arohanam": "S G M P D P S",
+    "avarohanam": "S N D N P G P M G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "2 S G M P D P S S N D N P G P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "M",
+        "x": 267.84
+      },
+      {
+        "text": "P",
+        "x": 282.24
+      },
+      {
+        "text": "D",
+        "x": 292.44
+      },
+      {
+        "text": "P",
+        "x": 304.8
+      },
+      {
+        "text": "S",
+        "x": 315.0
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "N",
+        "x": 405.6
+      },
+      {
+        "text": "P",
+        "x": 418.68
+      },
+      {
+        "text": "G",
+        "x": 428.88
+      },
+      {
+        "text": "P",
+        "x": 441.0
+      },
+      {
+        "text": "M",
+        "x": 451.2
+      },
+      {
+        "text": "G",
+        "x": 465.6
+      },
+      {
+        "text": "R",
+        "x": 477.72
+      },
+      {
+        "text": "S",
+        "x": 488.88
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Dheepakam",
+    "melakarta_number": 51,
+    "entry_number": 16,
+    "variant_number": 3,
+    "pages": [
+      228
+    ],
+    "arohanam": "S G M P D P S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "3 S G M P D P S S N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "M",
+        "x": 267.84
+      },
+      {
+        "text": "P",
+        "x": 282.24
+      },
+      {
+        "text": "D",
+        "x": 292.44
+      },
+      {
+        "text": "P",
+        "x": 304.8
+      },
+      {
+        "text": "S",
+        "x": 315.0
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "S",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Dheepakam",
+    "melakarta_number": 51,
+    "entry_number": 16,
+    "variant_number": 4,
+    "pages": [
+      228
+    ],
+    "arohanam": "S R G P D S",
+    "avarohanam": "S N D P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "4 S R G P D S S N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "P",
+        "x": 278.88
+      },
+      {
+        "text": "D",
+        "x": 289.08
+      },
+      {
+        "text": "S",
+        "x": 301.44
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "R",
+        "x": 442.32
+      },
+      {
+        "text": "S",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Nishadam",
+    "melakarta_number": 60,
+    "entry_number": 19,
+    "variant_number": 1,
+    "pages": [
+      250
+    ],
+    "arohanam": "S G R M P S",
+    "avarohanam": "S N D M P N P M G R S",
+    "source_codes": [
+      "AC"
+    ],
+    "raw_rows": [
+      "19. Nishadam S G R M P S S N D M P N P M G R SAC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "19.",
+        "x": 93.36
+      },
+      {
+        "text": "Nishadam",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "R",
+        "x": 267.84
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "S",
+        "x": 303.48
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "M",
+        "x": 405.6
+      },
+      {
+        "text": "P",
+        "x": 420.0
+      },
+      {
+        "text": "N",
+        "x": 430.2
+      },
+      {
+        "text": "P",
+        "x": 443.28
+      },
+      {
+        "text": "M",
+        "x": 453.48
+      },
+      {
+        "text": "G",
+        "x": 467.88
+      },
+      {
+        "text": "R",
+        "x": 480.0
+      },
+      {
+        "text": "SAC",
+        "x": 491.16
+      }
+    ]
+  },
+  {
+    "name": "Nishadam",
+    "melakarta_number": 60,
+    "entry_number": 19,
+    "variant_number": 2,
+    "pages": [
+      250
+    ],
+    "arohanam": "S G R M P S",
+    "avarohanam": "S N D M P N P M G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "2 S G R M P S S N D M P N P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "R",
+        "x": 267.84
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "S",
+        "x": 303.48
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "M",
+        "x": 405.6
+      },
+      {
+        "text": "P",
+        "x": 420.0
+      },
+      {
+        "text": "N",
+        "x": 430.2
+      },
+      {
+        "text": "P",
+        "x": 443.28
+      },
+      {
+        "text": "M",
+        "x": 453.48
+      },
+      {
+        "text": "G",
+        "x": 467.88
+      },
+      {
+        "text": "R",
+        "x": 480.0
+      },
+      {
+        "text": "S",
+        "x": 491.16
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Nishadam",
+    "melakarta_number": 60,
+    "entry_number": 19,
+    "variant_number": 3,
+    "pages": [
+      250
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N P M G R S",
+    "source_codes": [
+      "AC"
+    ],
+    "raw_rows": [
+      "3 S R G M P D N S S N P M G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "D",
+        "x": 303.48
+      },
+      {
+        "text": "N",
+        "x": 315.72
+      },
+      {
+        "text": "S",
+        "x": 328.8
+      },
+      {
+        "text": "S",
+        "x": 371.28
+      },
+      {
+        "text": "N",
+        "x": 380.52
+      },
+      {
+        "text": "P",
+        "x": 393.48
+      },
+      {
+        "text": "M",
+        "x": 403.68
+      },
+      {
+        "text": "G",
+        "x": 418.08
+      },
+      {
+        "text": "R",
+        "x": 430.2
+      },
+      {
+        "text": "S",
+        "x": 441.24
+      },
+      {
+        "text": "AC",
+        "x": 497.88
+      }
+    ]
+  },
+  {
+    "name": "Nishadam",
+    "melakarta_number": 60,
+    "entry_number": 19,
+    "variant_number": 4,
+    "pages": [
+      250
+    ],
+    "arohanam": "S G R M D S",
+    "avarohanam": "S N D M P N P M G R S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "4 S G R M D S S N D M P N P",
+      "M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "4",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "G",
+        "x": 255.72
+      },
+      {
+        "text": "R",
+        "x": 267.84
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "D",
+        "x": 293.28
+      },
+      {
+        "text": "S",
+        "x": 305.52
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "M",
+        "x": 405.6
+      },
+      {
+        "text": "P",
+        "x": 420.0
+      },
+      {
+        "text": "N",
+        "x": 430.2
+      },
+      {
+        "text": "P",
+        "x": 443.28
+      },
+      {
+        "text": "M",
+        "x": 404.28
+      },
+      {
+        "text": "G",
+        "x": 418.68
+      },
+      {
+        "text": "R",
+        "x": 430.8
+      },
+      {
+        "text": "S",
+        "x": 441.84
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Saranga",
+    "melakarta_number": 64,
+    "entry_number": 43,
+    "variant_number": 1,
+    "pages": [
+      260
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D P M R S",
+    "source_codes": [
+      "P"
+    ],
+    "raw_rows": [
+      "43. Saranga S R G M P D N S S N D P M R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "43.",
+        "x": 93.36
+      },
+      {
+        "text": "Saranga",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 254.88
+      },
+      {
+        "text": "R",
+        "x": 264.12
+      },
+      {
+        "text": "G",
+        "x": 275.16
+      },
+      {
+        "text": "M",
+        "x": 287.28
+      },
+      {
+        "text": "P",
+        "x": 301.68
+      },
+      {
+        "text": "D",
+        "x": 311.88
+      },
+      {
+        "text": "N",
+        "x": 324.12
+      },
+      {
+        "text": "S",
+        "x": 337.2
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "P",
+        "x": 414.12
+      },
+      {
+        "text": "M",
+        "x": 424.32
+      },
+      {
+        "text": "R",
+        "x": 438.72
+      },
+      {
+        "text": "S",
+        "x": 449.76
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Saranga",
+    "melakarta_number": 64,
+    "entry_number": 43,
+    "variant_number": 2,
+    "pages": [
+      260
+    ],
+    "arohanam": "S R G M P N S",
+    "avarohanam": "S N D P M R G M R",
+    "source_codes": [
+      "S P"
+    ],
+    "raw_rows": [
+      "2 S R G M P N S S N D P M R G M R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 254.76
+      },
+      {
+        "text": "R",
+        "x": 264.0
+      },
+      {
+        "text": "G",
+        "x": 275.04
+      },
+      {
+        "text": "M",
+        "x": 287.16
+      },
+      {
+        "text": "P",
+        "x": 301.56
+      },
+      {
+        "text": "N",
+        "x": 311.76
+      },
+      {
+        "text": "S",
+        "x": 324.72
+      },
+      {
+        "text": "S",
+        "x": 379.68
+      },
+      {
+        "text": "N",
+        "x": 388.92
+      },
+      {
+        "text": "D",
+        "x": 401.88
+      },
+      {
+        "text": "P",
+        "x": 414.12
+      },
+      {
+        "text": "M",
+        "x": 424.32
+      },
+      {
+        "text": "R",
+        "x": 438.72
+      },
+      {
+        "text": "G",
+        "x": 449.76
+      },
+      {
+        "text": "M",
+        "x": 461.88
+      },
+      {
+        "text": "R",
+        "x": 476.28
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Vilamburi",
+    "melakarta_number": 64,
+    "entry_number": 64,
+    "variant_number": 1,
+    "pages": [
+      261
+    ],
+    "arohanam": "S R G P D S",
+    "avarohanam": "S N D N P M P G R",
+    "source_codes": [
+      "S AE"
+    ],
+    "raw_rows": [
+      "64. Vilamburi S R G P D S S N D N P M P G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "64.",
+        "x": 93.36
+      },
+      {
+        "text": "Vilamburi",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 254.76
+      },
+      {
+        "text": "R",
+        "x": 264.0
+      },
+      {
+        "text": "G",
+        "x": 275.04
+      },
+      {
+        "text": "P",
+        "x": 287.16
+      },
+      {
+        "text": "D",
+        "x": 297.36
+      },
+      {
+        "text": "S",
+        "x": 309.72
+      },
+      {
+        "text": "S",
+        "x": 379.56
+      },
+      {
+        "text": "N",
+        "x": 388.8
+      },
+      {
+        "text": "D",
+        "x": 401.76
+      },
+      {
+        "text": "N",
+        "x": 414.0
+      },
+      {
+        "text": "P",
+        "x": 427.08
+      },
+      {
+        "text": "M",
+        "x": 437.28
+      },
+      {
+        "text": "P",
+        "x": 451.68
+      },
+      {
+        "text": "G",
+        "x": 461.88
+      },
+      {
+        "text": "R",
+        "x": 474.0
+      },
+      {
+        "text": "S",
+        "x": 485.04
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Dhara Pallavam",
+    "melakarta_number": 65,
+    "entry_number": 23,
+    "variant_number": 1,
+    "pages": [
+      263
+    ],
+    "arohanam": "S R M G M P N S",
+    "avarohanam": "S N D P M G M R G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "23. Dhara Pallavam S R M G M P N S S N D P M G M R G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "23.",
+        "x": 93.36
+      },
+      {
+        "text": "Dhara",
+        "x": 120.36
+      },
+      {
+        "text": "Pallavam",
+        "x": 156.36
+      },
+      {
+        "text": "S",
+        "x": 252.0
+      },
+      {
+        "text": "R",
+        "x": 261.24
+      },
+      {
+        "text": "M",
+        "x": 272.28
+      },
+      {
+        "text": "G",
+        "x": 286.68
+      },
+      {
+        "text": "M",
+        "x": 298.8
+      },
+      {
+        "text": "P",
+        "x": 313.2
+      },
+      {
+        "text": "N",
+        "x": 323.4
+      },
+      {
+        "text": "S",
+        "x": 336.36
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "P",
+        "x": 405.6
+      },
+      {
+        "text": "M",
+        "x": 415.8
+      },
+      {
+        "text": "G",
+        "x": 430.2
+      },
+      {
+        "text": "M",
+        "x": 442.32
+      },
+      {
+        "text": "R",
+        "x": 456.72
+      },
+      {
+        "text": "G",
+        "x": 467.76
+      },
+      {
+        "text": "R",
+        "x": 479.88
+      },
+      {
+        "text": "S",
+        "x": 491.04
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Gana Suprabhata",
+    "melakarta_number": 65,
+    "entry_number": 29,
+    "variant_number": 1,
+    "pages": [
+      263
+    ],
+    "arohanam": "S R M P D S",
+    "avarohanam": "S D P D N D P M G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "29. Gana Suprabhata S R M P D S S D P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "29.",
+        "x": 93.36
+      },
+      {
+        "text": "Gana",
+        "x": 120.36
+      },
+      {
+        "text": "Suprabhata",
+        "x": 151.44
+      },
+      {
+        "text": "S",
+        "x": 252.12
+      },
+      {
+        "text": "R",
+        "x": 261.48
+      },
+      {
+        "text": "M",
+        "x": 272.64
+      },
+      {
+        "text": "P",
+        "x": 287.16
+      },
+      {
+        "text": "D",
+        "x": 297.48
+      },
+      {
+        "text": "S",
+        "x": 309.84
+      },
+      {
+        "text": "S",
+        "x": 372.72
+      },
+      {
+        "text": "D",
+        "x": 382.08
+      },
+      {
+        "text": "P",
+        "x": 394.44
+      },
+      {
+        "text": "D",
+        "x": 404.76
+      },
+      {
+        "text": "N",
+        "x": 417.12
+      },
+      {
+        "text": "D",
+        "x": 430.2
+      },
+      {
+        "text": "P",
+        "x": 442.56
+      },
+      {
+        "text": "M",
+        "x": 452.88
+      },
+      {
+        "text": "G",
+        "x": 467.4
+      },
+      {
+        "text": "R",
+        "x": 479.64
+      },
+      {
+        "text": "S",
+        "x": 490.56
+      },
+      {
+        "text": "R",
+        "x": 510.12
+      }
+    ]
+  },
+  {
+    "name": "Karnamanjari",
+    "melakarta_number": 65,
+    "entry_number": 50,
+    "variant_number": 1,
+    "pages": [
+      264
+    ],
+    "arohanam": "S R G M N S",
+    "avarohanam": "S D N D P M R M G R",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "50. Karnamanjari S R G M N S S D N D P M R M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "50.",
+        "x": 93.36
+      },
+      {
+        "text": "Karnamanjari",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 252.24
+      },
+      {
+        "text": "R",
+        "x": 261.48
+      },
+      {
+        "text": "G",
+        "x": 272.52
+      },
+      {
+        "text": "M",
+        "x": 284.64
+      },
+      {
+        "text": "N",
+        "x": 299.04
+      },
+      {
+        "text": "S",
+        "x": 312.0
+      },
+      {
+        "text": "S",
+        "x": 371.28
+      },
+      {
+        "text": "D",
+        "x": 380.52
+      },
+      {
+        "text": "N",
+        "x": 392.76
+      },
+      {
+        "text": "D",
+        "x": 405.72
+      },
+      {
+        "text": "P",
+        "x": 418.08
+      },
+      {
+        "text": "M",
+        "x": 428.28
+      },
+      {
+        "text": "R",
+        "x": 442.68
+      },
+      {
+        "text": "M",
+        "x": 453.72
+      },
+      {
+        "text": "G",
+        "x": 468.12
+      },
+      {
+        "text": "R",
+        "x": 480.24
+      },
+      {
+        "text": "S",
+        "x": 491.28
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Suprasvini",
+    "melakarta_number": 65,
+    "entry_number": 108,
+    "variant_number": 1,
+    "pages": [
+      266
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D N P D M G R G",
+    "source_codes": [
+      "S R"
+    ],
+    "raw_rows": [
+      "108. Suprasvini S R G M P D N S S N D N P D M G R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "108.",
+        "x": 93.36
+      },
+      {
+        "text": "Suprasvini",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 257.64
+      },
+      {
+        "text": "R",
+        "x": 266.88
+      },
+      {
+        "text": "G",
+        "x": 277.92
+      },
+      {
+        "text": "M",
+        "x": 290.04
+      },
+      {
+        "text": "P",
+        "x": 304.44
+      },
+      {
+        "text": "D",
+        "x": 314.64
+      },
+      {
+        "text": "N",
+        "x": 326.88
+      },
+      {
+        "text": "S",
+        "x": 339.96
+      },
+      {
+        "text": "S",
+        "x": 376.68
+      },
+      {
+        "text": "N",
+        "x": 385.92
+      },
+      {
+        "text": "D",
+        "x": 398.88
+      },
+      {
+        "text": "N",
+        "x": 411.12
+      },
+      {
+        "text": "P",
+        "x": 424.2
+      },
+      {
+        "text": "D",
+        "x": 434.4
+      },
+      {
+        "text": "M",
+        "x": 446.64
+      },
+      {
+        "text": "G",
+        "x": 461.04
+      },
+      {
+        "text": "R",
+        "x": 473.16
+      },
+      {
+        "text": "G",
+        "x": 484.2
+      },
+      {
+        "text": "S",
+        "x": 496.56
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Tharapallaava",
+    "melakarta_number": 65,
+    "entry_number": 116,
+    "variant_number": 1,
+    "pages": [
+      266
+    ],
+    "arohanam": "S R M G M P N S",
+    "avarohanam": "S N D P M G M R G",
+    "source_codes": [
+      "R S R"
+    ],
+    "raw_rows": [
+      "116. Tharapallaava S R M G M P N S S N D P M G M R G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "116.",
+        "x": 93.36
+      },
+      {
+        "text": "Tharapallaava",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 257.64
+      },
+      {
+        "text": "R",
+        "x": 266.88
+      },
+      {
+        "text": "M",
+        "x": 277.92
+      },
+      {
+        "text": "G",
+        "x": 292.32
+      },
+      {
+        "text": "M",
+        "x": 304.44
+      },
+      {
+        "text": "P",
+        "x": 318.84
+      },
+      {
+        "text": "N",
+        "x": 329.04
+      },
+      {
+        "text": "S",
+        "x": 342.0
+      },
+      {
+        "text": "S",
+        "x": 376.68
+      },
+      {
+        "text": "N",
+        "x": 385.92
+      },
+      {
+        "text": "D",
+        "x": 398.88
+      },
+      {
+        "text": "P",
+        "x": 411.12
+      },
+      {
+        "text": "M",
+        "x": 421.32
+      },
+      {
+        "text": "G",
+        "x": 435.72
+      },
+      {
+        "text": "M",
+        "x": 447.84
+      },
+      {
+        "text": "R",
+        "x": 462.24
+      },
+      {
+        "text": "G",
+        "x": 473.28
+      },
+      {
+        "text": "R",
+        "x": 485.4
+      },
+      {
+        "text": "S",
+        "x": 496.68
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Pratapa Saranga",
+    "melakarta_number": 71,
+    "entry_number": 12,
+    "variant_number": 1,
+    "pages": [
+      275
+    ],
+    "arohanam": "S R G M P D",
+    "avarohanam": "S S N D P M",
+    "source_codes": [
+      "G S"
+    ],
+    "raw_rows": [
+      "12. Pratapa Saranga S R G M P D S S N D P M G S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "12.",
+        "x": 93.36
+      },
+      {
+        "text": "Pratapa",
+        "x": 120.36
+      },
+      {
+        "text": "Saranga",
+        "x": 164.52
+      },
+      {
+        "text": "S",
+        "x": 294.36
+      },
+      {
+        "text": "R",
+        "x": 304.32
+      },
+      {
+        "text": "G",
+        "x": 316.08
+      },
+      {
+        "text": "M",
+        "x": 328.92
+      },
+      {
+        "text": "P",
+        "x": 344.04
+      },
+      {
+        "text": "D",
+        "x": 354.96
+      },
+      {
+        "text": "S",
+        "x": 367.92
+      },
+      {
+        "text": "S",
+        "x": 437.04
+      },
+      {
+        "text": "N",
+        "x": 447.0
+      },
+      {
+        "text": "D",
+        "x": 460.68
+      },
+      {
+        "text": "P",
+        "x": 473.64
+      },
+      {
+        "text": "M",
+        "x": 484.56
+      },
+      {
+        "text": "G",
+        "x": 499.68
+      },
+      {
+        "text": "S",
+        "x": 512.52
+      }
+    ]
+  },
+  {
+    "name": "Rasamanjari",
+    "melakarta_number": 72,
+    "entry_number": 19,
+    "variant_number": 1,
+    "pages": [
+      276
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N P M R S",
+    "source_codes": [
+      "AE"
+    ],
+    "raw_rows": [
+      "19. Rasamanjari S R G M P D N S S N P M R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "19.",
+        "x": 93.36
+      },
+      {
+        "text": "Rasamanjari",
+        "x": 120.36
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "D",
+        "x": 303.48
+      },
+      {
+        "text": "N",
+        "x": 315.72
+      },
+      {
+        "text": "S",
+        "x": 328.8
+      },
+      {
+        "text": "S",
+        "x": 371.04
+      },
+      {
+        "text": "N",
+        "x": 380.28
+      },
+      {
+        "text": "P",
+        "x": 393.24
+      },
+      {
+        "text": "M",
+        "x": 403.44
+      },
+      {
+        "text": "R",
+        "x": 417.84
+      },
+      {
+        "text": "S",
+        "x": 428.88
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Rasamanjari",
+    "melakarta_number": 72,
+    "entry_number": 19,
+    "variant_number": 2,
+    "pages": [
+      276
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N P M G R S",
+    "source_codes": [
+      "R"
+    ],
+    "raw_rows": [
+      "2 S R G M P D N S S N P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "2",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "M",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 293.28
+      },
+      {
+        "text": "D",
+        "x": 303.48
+      },
+      {
+        "text": "N",
+        "x": 315.72
+      },
+      {
+        "text": "S",
+        "x": 328.8
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "P",
+        "x": 393.36
+      },
+      {
+        "text": "M",
+        "x": 403.56
+      },
+      {
+        "text": "G",
+        "x": 417.96
+      },
+      {
+        "text": "R",
+        "x": 430.08
+      },
+      {
+        "text": "S",
+        "x": 441.12
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Rasamanjari",
+    "melakarta_number": 72,
+    "entry_number": 19,
+    "variant_number": 3,
+    "pages": [
+      276
+    ],
+    "arohanam": "S R G S P M P N D N S",
+    "avarohanam": "S N D N P P M P R G",
+    "source_codes": [
+      "S AC"
+    ],
+    "raw_rows": [
+      "3 S R G S P M P N S N D N P P M P R G S AC",
+      "D N S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "3",
+        "x": 206.76
+      },
+      {
+        "text": "S",
+        "x": 246.48
+      },
+      {
+        "text": "R",
+        "x": 255.72
+      },
+      {
+        "text": "G",
+        "x": 266.76
+      },
+      {
+        "text": "S",
+        "x": 278.88
+      },
+      {
+        "text": "P",
+        "x": 288.24
+      },
+      {
+        "text": "M",
+        "x": 298.44
+      },
+      {
+        "text": "P",
+        "x": 312.84
+      },
+      {
+        "text": "N",
+        "x": 323.04
+      },
+      {
+        "text": "S",
+        "x": 371.16
+      },
+      {
+        "text": "N",
+        "x": 380.4
+      },
+      {
+        "text": "D",
+        "x": 393.36
+      },
+      {
+        "text": "N",
+        "x": 405.6
+      },
+      {
+        "text": "P",
+        "x": 418.68
+      },
+      {
+        "text": "P",
+        "x": 428.88
+      },
+      {
+        "text": "M",
+        "x": 439.08
+      },
+      {
+        "text": "P",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 463.68
+      },
+      {
+        "text": "G",
+        "x": 474.72
+      },
+      {
+        "text": "S",
+        "x": 486.96
+      },
+      {
+        "text": "AC",
+        "x": 497.88
+      },
+      {
+        "text": "D",
+        "x": 297.48
+      },
+      {
+        "text": "N",
+        "x": 309.72
+      },
+      {
+        "text": "S",
+        "x": 322.68
+      }
+    ]
+  }
+]

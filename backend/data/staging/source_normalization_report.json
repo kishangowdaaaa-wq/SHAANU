@@ -1,0 +1,542 @@
+{
+  "input_file": "data\\staging\\all_melakarta_ragas_classified.json",
+  "output_file": "data\\staging\\all_melakarta_ragas_normalized.json",
+  "variants_processed": 5379,
+  "corrections": {
+    "x -> X": 6,
+    "w -> W": 12,
+    "0 -> O": 10,
+    "p -> P": 5,
+    "H2 -> H-2": 1,
+    "A£ -> AE": 1,
+    "A[ -> AD": 3,
+    "u -> U": 3,
+    "SAC -> AC": 1
+  },
+  "nishadam_terminal_sa_recoveries": 1,
+  "unresolved_source_references": [
+    {
+      "name": "Sama Vasantham",
+      "melakarta_number": 8,
+      "pages": [
+        81
+      ],
+      "original_code": "G R",
+      "normalized_code": "G R"
+    },
+    {
+      "name": "Raubyanayakam",
+      "melakarta_number": 12,
+      "pages": [
+        90
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Kalkada",
+      "melakarta_number": 13,
+      "pages": [
+        93
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Kaltada",
+      "melakarta_number": 13,
+      "pages": [
+        93
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Vasantha Bhairavi",
+      "melakarta_number": 14,
+      "pages": [
+        97
+      ],
+      "original_code": "R S P",
+      "normalized_code": "R S P"
+    },
+    {
+      "name": "Deerga Tarangini",
+      "melakarta_number": 20,
+      "pages": [
+        122
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Indu Ghantaravam",
+      "melakarta_number": 20,
+      "pages": [
+        124
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Manavali",
+      "melakarta_number": 20,
+      "pages": [
+        126
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Sweeya",
+      "melakarta_number": 20,
+      "pages": [
+        130
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Veera Gantaravam",
+      "melakarta_number": 20,
+      "pages": [
+        131
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Bhagae Sri Kannada",
+      "melakarta_number": 22,
+      "pages": [
+        134
+      ],
+      "original_code": "S M",
+      "normalized_code": "S M"
+    },
+    {
+      "name": "Bhoga Kannada",
+      "melakarta_number": 22,
+      "pages": [
+        135
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Chaya Sopitha",
+      "melakarta_number": 22,
+      "pages": [
+        135
+      ],
+      "original_code": "S P",
+      "normalized_code": "S P"
+    },
+    {
+      "name": "Deva Mukhari",
+      "melakarta_number": 22,
+      "pages": [
+        136
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Dhana Kapi",
+      "melakarta_number": 22,
+      "pages": [
+        136
+      ],
+      "original_code": "S S",
+      "normalized_code": "S S"
+    },
+    {
+      "name": "Hanokaha",
+      "melakarta_number": 22,
+      "pages": [
+        137
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Huseni",
+      "melakarta_number": 22,
+      "pages": [
+        137
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Patta Deep",
+      "melakarta_number": 22,
+      "pages": [
+        143
+      ],
+      "original_code": "R S",
+      "normalized_code": "R S"
+    },
+    {
+      "name": "Rithi Gaula",
+      "melakarta_number": 22,
+      "pages": [
+        144
+      ],
+      "original_code": "S P",
+      "normalized_code": "S P"
+    },
+    {
+      "name": "Saindavi",
+      "melakarta_number": 22,
+      "pages": [
+        144
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Sri",
+      "melakarta_number": 22,
+      "pages": [
+        145
+      ],
+      "original_code": "S AC",
+      "normalized_code": "S AC"
+    },
+    {
+      "name": "Suddha Madhyamam",
+      "melakarta_number": 22,
+      "pages": [
+        146
+      ],
+      "original_code": "S P",
+      "normalized_code": "S P"
+    },
+    {
+      "name": "Gamakyam",
+      "melakarta_number": 23,
+      "pages": [
+        147
+      ],
+      "original_code": "S P",
+      "normalized_code": "S P"
+    },
+    {
+      "name": "Kamakya",
+      "melakarta_number": 23,
+      "pages": [
+        147
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Veera Vasantham",
+      "melakarta_number": 24,
+      "pages": [
+        150
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Jaya Sekara",
+      "melakarta_number": 28,
+      "pages": [
+        164
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Mahurin",
+      "melakarta_number": 28,
+      "pages": [
+        165
+      ],
+      "original_code": "S AC",
+      "normalized_code": "S AC"
+    },
+    {
+      "name": "Nayaki",
+      "melakarta_number": 28,
+      "pages": [
+        167
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Palaranjani",
+      "melakarta_number": 28,
+      "pages": [
+        168
+      ],
+      "original_code": "-",
+      "normalized_code": "-"
+    },
+    {
+      "name": "Sugandamarutha",
+      "melakarta_number": 28,
+      "pages": [
+        171
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Varna Deepika",
+      "melakarta_number": 28,
+      "pages": [
+        172
+      ],
+      "original_code": "S P",
+      "normalized_code": "S P"
+    },
+    {
+      "name": "Varna Dhwaja",
+      "melakarta_number": 28,
+      "pages": [
+        172
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Ahiri Nata",
+      "melakarta_number": 29,
+      "pages": [
+        173
+      ],
+      "original_code": "S P",
+      "normalized_code": "S P"
+    },
+    {
+      "name": "Agama Priya",
+      "melakarta_number": 29,
+      "pages": [
+        173
+      ],
+      "original_code": "S L",
+      "normalized_code": "S L"
+    },
+    {
+      "name": "Kurinji",
+      "melakarta_number": 29,
+      "pages": [
+        179
+      ],
+      "original_code": "S AC",
+      "normalized_code": "S AC"
+    },
+    {
+      "name": "Narayani",
+      "melakarta_number": 29,
+      "pages": [
+        180
+      ],
+      "original_code": "S AJ",
+      "normalized_code": "S AJ"
+    },
+    {
+      "name": "Satkavitha",
+      "melakarta_number": 29,
+      "pages": [
+        183
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Sudha Manohari",
+      "melakarta_number": 29,
+      "pages": [
+        183
+      ],
+      "original_code": "S L",
+      "normalized_code": "S L"
+    },
+    {
+      "name": "Samantha Jingla",
+      "melakarta_number": 32,
+      "pages": [
+        190
+      ],
+      "original_code": "R S P",
+      "normalized_code": "R S P"
+    },
+    {
+      "name": "Mandha Krantha",
+      "melakarta_number": 35,
+      "pages": [
+        195
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Chitanandi",
+      "melakarta_number": 36,
+      "pages": [
+        197
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Jagan Mohanam",
+      "melakarta_number": 38,
+      "pages": [
+        201
+      ],
+      "original_code": "G R S",
+      "normalized_code": "G R S"
+    },
+    {
+      "name": "Agama Priya",
+      "melakarta_number": 45,
+      "pages": [
+        215
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Subra Varali",
+      "melakarta_number": 45,
+      "pages": [
+        217
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Niga Manasa",
+      "melakarta_number": 48,
+      "pages": [
+        223
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Prabhasa",
+      "melakarta_number": 48,
+      "pages": [
+        223
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Bramara Tarangini",
+      "melakarta_number": 51,
+      "pages": [
+        228
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Dheepakam",
+      "melakarta_number": 51,
+      "pages": [
+        228
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Nishadam",
+      "melakarta_number": 60,
+      "pages": [
+        250
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Saranga",
+      "melakarta_number": 64,
+      "pages": [
+        260
+      ],
+      "original_code": "S P",
+      "normalized_code": "S P"
+    },
+    {
+      "name": "Vilamburi",
+      "melakarta_number": 64,
+      "pages": [
+        261
+      ],
+      "original_code": "S AE",
+      "normalized_code": "S AE"
+    },
+    {
+      "name": "Dhara Pallavam",
+      "melakarta_number": 65,
+      "pages": [
+        263
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Gana Suprabhata",
+      "melakarta_number": 65,
+      "pages": [
+        263
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Karnamanjari",
+      "melakarta_number": 65,
+      "pages": [
+        264
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Suprasvini",
+      "melakarta_number": 65,
+      "pages": [
+        266
+      ],
+      "original_code": "S R",
+      "normalized_code": "S R"
+    },
+    {
+      "name": "Tharapallaava",
+      "melakarta_number": 65,
+      "pages": [
+        266
+      ],
+      "original_code": "R S R",
+      "normalized_code": "R S R"
+    },
+    {
+      "name": "Pratapa Saranga",
+      "melakarta_number": 71,
+      "pages": [
+        275
+      ],
+      "original_code": "G S",
+      "normalized_code": "G S"
+    },
+    {
+      "name": "Rasamanjari",
+      "melakarta_number": 72,
+      "pages": [
+        276
+      ],
+      "original_code": "S AC",
+      "normalized_code": "S AC"
+    }
+  ],
+  "database_changed": false
+}

@@ -1,0 +1,17 @@
+{
+  "input": "data\\staging\\all_melakarta_ragas_normalized.json",
+  "output": "data\\staging\\all_melakarta_ragas_corrected_draft.json",
+  "mode": "apply",
+  "verified_corrections_found": 1,
+  "results": [
+    {
+      "name": "Sama Vasantham",
+      "status": "applied",
+      "page": 81,
+      "variant_number": 1,
+      "arohanam": "S R G M P N S",
+      "avarohanam": "S N D P M G R S",
+      "classification": "Shadava-Sampoorna"
+    }
+  ]
+}

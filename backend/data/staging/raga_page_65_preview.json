@@ -1,0 +1,573 @@
+[
+  {
+    "entry_number": 14,
+    "name": "Keerthi Priya",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": 1,
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S N D PM G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 101.93,
+        "raw_row": "14. Keerthi Priya 1 S R G M P D S S N D PM G R S AE"
+      },
+      {
+        "variant_number": 2,
+        "arohanam": "S R M P D S",
+        "avarohanam": "S N D P M G R S",
+        "source_code": "R",
+        "pdf_page": 65,
+        "row_y": 118.25,
+        "raw_row": " 2 S R M P D S S N D P M G R S R"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 15,
+    "name": "Kolangasha",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M D N S",
+        "avarohanam": "S N D M R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 133.85,
+        "raw_row": "15. Kolangasha  S R M D N S S N D M R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 16,
+    "name": "Kshanapriya",
+    "aliases": [
+      "(Kshanaprabha)"
+    ],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S G M P D S",
+        "avarohanam": "S D P M G S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 150.29,
+        "raw_row": "16. Kshanapriya  S G M P D S S D P M G S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 17,
+    "name": "Latantapriya",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M P D S",
+        "avarohanam": "S D P M R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 180.29,
+        "raw_row": "17. Latantapriya  S R M P D S S D P M R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 18,
+    "name": "Lavangi",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M D S",
+        "avarohanam": "S D M R S",
+        "source_code": "A",
+        "pdf_page": 65,
+        "row_y": 196.49,
+        "raw_row": "18. Lavangi  S R M D S S D M R S A"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 19,
+    "name": "Mandakini",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M N S",
+        "avarohanam": "S N M G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 212.81,
+        "raw_row": "19. Mandakini  S R G M N S S N M G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 20,
+    "name": "Malayamarutham",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G P D N S",
+        "avarohanam": "S N D P G R S",
+        "source_code": "P",
+        "pdf_page": 65,
+        "row_y": 229.25,
+        "raw_row": "20. Malayamarutham  S R G P D N S S N D P G R S P"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 21,
+    "name": "Manya",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N D P M G S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 245.69,
+        "raw_row": "21. Manya  S G M P D N S S N D P M G S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 22,
+    "name": "Mega",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M P N D P S",
+        "avarohanam": "S N D P M R S",
+        "source_code": "P",
+        "pdf_page": 65,
+        "row_y": 261.89,
+        "raw_row": "22. Mega  S R M P N D P S S N D P M R S P"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 23,
+    "name": "Mukthambari",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M P N S",
+        "avarohanam": "S N D M G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 278.21,
+        "raw_row": "23. Mukthambari  S R G M P N S S N D M G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 24,
+    "name": "Mohanamallaru",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M D N D S",
+        "avarohanam": "S D N D P M G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 294.65,
+        "raw_row": "24. Mohanamallaru  S R G M D N D S S D N D P M G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 25,
+    "name": "Oushadeesa Priya",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G D N S",
+        "avarohanam": "S N D G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 311.09,
+        "raw_row": "25. Oushadeesa Priya  S R G D N S S N D G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 26,
+    "name": "Ourya Sripriya",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R P D N S",
+        "avarohanam": "S N D P R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 327.29,
+        "raw_row": "26. Ourya Sripriya  S R P D N S S N D P R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 27,
+    "name": "Ratnapurna",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D M G R M G S",
+        "source_code": "R",
+        "pdf_page": 65,
+        "row_y": 343.61,
+        "raw_row": "27. Ratnapurna  S R G M P D N S S N D M G R M G S R"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 28,
+    "name": "Ranganayaki",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G P D S",
+        "avarohanam": "S D PG R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 360.05,
+        "raw_row": "28. Ranganayaki  S R G P D S S D PG R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 29,
+    "name": "Rasagucha",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G P N S",
+        "avarohanam": "S N P GR S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 376.49,
+        "raw_row": "29. Rasagucha  S R G P N S S N P GR S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 30,
+    "name": "Rishabavilas",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M P D S",
+        "avarohanam": "S D P M R M R S",
+        "source_code": "P",
+        "pdf_page": 65,
+        "row_y": 392.69,
+        "raw_row": "30. Rishabavilas  S R M P D S S D P M R M R S P"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 31,
+    "name": "Saravasri",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S M P S",
+        "avarohanam": "S P M S",
+        "source_code": "A",
+        "pdf_page": 65,
+        "row_y": 409.01,
+        "raw_row": "31. Saravasri  S M P S S P M S A"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 32,
+    "name": "Sri Binnapanchamam",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N D P M G R S",
+        "source_code": "AB",
+        "pdf_page": 65,
+        "row_y": 425.45,
+        "raw_row": "32. Sri Binnapanchamam  S G M P D N S S N D P M G R S AB"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 33,
+    "name": "Subhasri",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M M D N S",
+        "avarohanam": "S N D M M G R S",
+        "source_code": "Q",
+        "pdf_page": 65,
+        "row_y": 458.81,
+        "raw_row": "33. Subhasri  S R G M M D N S S N D M M G R S Q"
+      }
+    ],
+    "notes": [
+      " (M - PRATI MADHYAMA)  "
+    ],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 34,
+    "name": "Suddha Mukari",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S G R G M P N D S",
+        "avarohanam": "S N D M G R S",
+        "source_code": "R",
+        "pdf_page": 65,
+        "row_y": 495.65,
+        "raw_row": "34. Suddha Mukari  S G R G M P N D S S N D M G R S R"
+      },
+      {
+        "variant_number": 2,
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D P M G R S",
+        "source_code": "R",
+        "pdf_page": 65,
+        "row_y": 511.85,
+        "raw_row": " 2 S R G M P D N S S N D P M G R S R"
+      },
+      {
+        "variant_number": 3,
+        "arohanam": "S R M P D S",
+        "avarohanam": "S N D P M G R S",
+        "source_code": "AC",
+        "pdf_page": 65,
+        "row_y": 531.41,
+        "raw_row": " 3 S R M P D S S N D P M G R S AC"
+      },
+      {
+        "variant_number": 4,
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D M R S",
+        "source_code": "P",
+        "pdf_page": 65,
+        "row_y": 549.53,
+        "raw_row": " 4 S R G M P D N S S N D M R S P"
+      },
+      {
+        "variant_number": 5,
+        "arohanam": "S R G R M P D N D S",
+        "avarohanam": "S N D M P M G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 567.89,
+        "raw_row": " 5 S R G R M P D N D S S N D M P M G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 35,
+    "name": "Suddha Satva",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M D S",
+        "avarohanam": "S D M G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 583.97,
+        "raw_row": "35. Suddha Satva  S R G M D S S D M G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 36,
+    "name": "Tapollasini",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S M R G M P D N S",
+        "avarohanam": "S D P G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 604.25,
+        "raw_row": "36. Tapollasini  S M R G M P D N S S D P G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 37,
+    "name": "T atillatika",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M P D S",
+        "avarohanam": "S D P M R S",
+        "source_code": "P",
+        "pdf_page": 65,
+        "row_y": 622.49,
+        "raw_row": "37. T atillatika  S R M P D S S D P M R S P"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 38,
+    "name": "Tripureeswari",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M D N S",
+        "avarohanam": "S N D P M D M G R S",
+        "source_code": "L",
+        "pdf_page": 65,
+        "row_y": 640.73,
+        "raw_row": "38. Tripureeswari  S R G M D N S S N D P M D M G R S L"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 39,
+    "name": "Vagheeswari",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S D P M P G R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 659.09,
+        "raw_row": "39. Vagheeswari  S R G M P D S S D P M P G R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 40,
+    "name": "Vamalochana",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M P N S",
+        "avarohanam": "S N P M R S",
+        "source_code": "AE",
+        "pdf_page": 65,
+        "row_y": 677.21,
+        "raw_row": "40. Vamalochana  S R M P N S S N P M R S AE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 41,
+    "name": "Vattambari",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R G M P N S",
+        "avarohanam": "S N D M G R S",
+        "source_code": "L",
+        "pdf_page": 65,
+        "row_y": 695.33,
+        "raw_row": "41. Vattambari  S R G M P N S S N D M G R S L"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  },
+  {
+    "entry_number": 42,
+    "name": "Vrushbaadri",
+    "aliases": [],
+    "variants": [
+      {
+        "variant_number": null,
+        "arohanam": "S R M R M P D N S",
+        "avarohanam": "S N D P M R S",
+        "source_code": "BE",
+        "pdf_page": 65,
+        "row_y": 716.69,
+        "raw_row": "42 Vrushbaadri  S R M R M P D N S S N D P M R S BE"
+      }
+    ],
+    "notes": [],
+    "pdf_page": 65
+  }
+]

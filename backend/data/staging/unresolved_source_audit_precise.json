@@ -1,0 +1,2570 @@
+[
+  {
+    "name": "Sama Vasantham",
+    "melakarta_number": 8,
+    "entry_number": 78,
+    "variant_number": 1,
+    "pages": [
+      81
+    ],
+    "original_source_codes": [
+      "G R"
+    ],
+    "matched_unresolved_codes": [
+      "G R"
+    ],
+    "arohanam": "S",
+    "avarohanam": "R G M P N S S N D P M",
+    "raw_rows": [
+      "78. Sama Vasantham S R G M P N SS N D P M G R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "D",
+        "x": 459.48
+      },
+      {
+        "text": "P",
+        "x": 472.2
+      },
+      {
+        "text": "M",
+        "x": 483.0
+      },
+      {
+        "text": "G",
+        "x": 497.88
+      },
+      {
+        "text": "R",
+        "x": 510.6
+      }
+    ]
+  },
+  {
+    "name": "Raubyanayakam",
+    "melakarta_number": 12,
+    "entry_number": 13,
+    "variant_number": 3,
+    "pages": [
+      90
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S M P D N S",
+    "avarohanam": "S N D N D P M G R",
+    "raw_rows": [
+      "3 S M P D N S S N D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 455.4
+      },
+      {
+        "text": "G",
+        "x": 469.8
+      },
+      {
+        "text": "R",
+        "x": 481.92
+      },
+      {
+        "text": "S",
+        "x": 492.96
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Kalkada",
+    "melakarta_number": 13,
+    "entry_number": 16,
+    "variant_number": 1,
+    "pages": [
+      93
+    ],
+    "original_source_codes": [
+      "AE",
+      "R",
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G P D N S S G M D N S S R G M R G M P D N S S R M G R G M P D N S",
+    "avarohanam": "S N D P G R S S N D M G R S S N P D N D P M G R S N P D N D P M G R",
+    "raw_rows": [
+      "16. Kalkada S R G P D N S S N D P G R S AE",
+      "2 S G M D N S S N D M G R S R",
+      "3 S R G M R G M",
+      "P D N S S N P D N D P M G R S R",
+      "4 S R M G R G M",
+      "P D N S S N P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "AE",
+        "x": 499.08
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Kaltada",
+    "melakarta_number": 13,
+    "entry_number": 17,
+    "variant_number": 1,
+    "pages": [
+      93
+    ],
+    "original_source_codes": [
+      "R",
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G P D N S S G M D N S S R G M R G M P D N S S R M G R G M P D N S",
+    "avarohanam": "S N D P G R S S N D M G R S S N P D N D P M G R S N P D N D P M G R",
+    "raw_rows": [
+      "17. Kaltada S R G P D N S S N D P G R S R",
+      "2 S G M D N S S N D M G R S R",
+      "3 S R G M R G M",
+      "P D N S S N P D N D P M G R S R",
+      "4 S R M G R G M",
+      "P D N S S N P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      },
+      {
+        "text": "G",
+        "x": 462.84
+      },
+      {
+        "text": "R",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Vasantha Bhairavi",
+    "melakarta_number": 14,
+    "entry_number": 45,
+    "variant_number": 5,
+    "pages": [
+      97
+    ],
+    "original_source_codes": [
+      "R S P"
+    ],
+    "matched_unresolved_codes": [
+      "R S P"
+    ],
+    "arohanam": "S R G M D N S",
+    "avarohanam": "S N D N G M P M G",
+    "raw_rows": [
+      "5 S R G M D N S S N D N G M P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "P",
+        "x": 450.72
+      },
+      {
+        "text": "M",
+        "x": 460.92
+      },
+      {
+        "text": "G",
+        "x": 475.32
+      },
+      {
+        "text": "R",
+        "x": 487.44
+      },
+      {
+        "text": "S",
+        "x": 498.6
+      },
+      {
+        "text": "P",
+        "x": 508.32
+      }
+    ]
+  },
+  {
+    "name": "Deerga Tarangini",
+    "melakarta_number": 20,
+    "entry_number": 29,
+    "variant_number": 1,
+    "pages": [
+      122
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S G M P D N S",
+    "avarohanam": "S N D P M G M R G R",
+    "raw_rows": [
+      "29. Deerga Tarangini S G M P D N S S N D P M G M R G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 453.84
+      },
+      {
+        "text": "G",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 477.0
+      },
+      {
+        "text": "S",
+        "x": 488.16
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Indu Ghantaravam",
+    "melakarta_number": 20,
+    "entry_number": 68,
+    "variant_number": 1,
+    "pages": [
+      124
+    ],
+    "original_source_codes": [
+      "G",
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S R M P D N D S",
+    "avarohanam": "S N D N P D M R G",
+    "raw_rows": [
+      "68. Indu Ghantaravam S R M P D N D S S N D N P D M G",
+      "R G S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "D",
+        "x": 460.08
+      },
+      {
+        "text": "M",
+        "x": 472.32
+      },
+      {
+        "text": "G",
+        "x": 486.72
+      },
+      {
+        "text": "R",
+        "x": 464.16
+      },
+      {
+        "text": "G",
+        "x": 475.2
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Manavali",
+    "melakarta_number": 20,
+    "entry_number": 118,
+    "variant_number": 1,
+    "pages": [
+      126
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S G M N D N S",
+    "avarohanam": "S D P M G R S N D N",
+    "raw_rows": [
+      "118. Manavali S G M N D N S S D P M G R S N D N S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "D",
+        "x": 462.72
+      },
+      {
+        "text": "N",
+        "x": 474.96
+      },
+      {
+        "text": "S",
+        "x": 488.04
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Sweeya",
+    "melakarta_number": 20,
+    "entry_number": 206,
+    "variant_number": 1,
+    "pages": [
+      130
+    ],
+    "original_source_codes": [
+      "R",
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G R M P N D N S",
+    "avarohanam": "S N P N D P M G R M G M R G",
+    "raw_rows": [
+      "206. Sweeya S R G R M P N D N S S N P N D P M G R M R",
+      "G M R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 465.6
+      },
+      {
+        "text": "M",
+        "x": 476.64
+      },
+      {
+        "text": "R",
+        "x": 491.04
+      },
+      {
+        "text": "M",
+        "x": 452.4
+      },
+      {
+        "text": "R",
+        "x": 466.8
+      },
+      {
+        "text": "G",
+        "x": 477.84
+      },
+      {
+        "text": "S",
+        "x": 489.96
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Veera Gantaravam",
+    "melakarta_number": 20,
+    "entry_number": 219,
+    "variant_number": 1,
+    "pages": [
+      131
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S M P D N S",
+    "avarohanam": "S N D P M G R G M G",
+    "raw_rows": [
+      "219. Veera Gantaravam S M P D N S S N D P M G R G M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 453.48
+      },
+      {
+        "text": "M",
+        "x": 465.6
+      },
+      {
+        "text": "G",
+        "x": 480.0
+      },
+      {
+        "text": "S",
+        "x": 492.24
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Bhagae Sri Kannada",
+    "melakarta_number": 22,
+    "entry_number": 13,
+    "variant_number": 1,
+    "pages": [
+      134
+    ],
+    "original_source_codes": [
+      "S M"
+    ],
+    "matched_unresolved_codes": [
+      "S M"
+    ],
+    "arohanam": "S G M D N S",
+    "avarohanam": "S N D D N P M G M R",
+    "raw_rows": [
+      "13. Bhagae Sri Kannada S G M D N S S N D D N P M G M R S M"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 452.64
+      },
+      {
+        "text": "M",
+        "x": 464.76
+      },
+      {
+        "text": "R",
+        "x": 479.16
+      },
+      {
+        "text": "S",
+        "x": 490.2
+      },
+      {
+        "text": "M",
+        "x": 504.36
+      }
+    ]
+  },
+  {
+    "name": "Bhoga Kannada",
+    "melakarta_number": 22,
+    "entry_number": 21,
+    "variant_number": 1,
+    "pages": [
+      135
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "R G M P D P N S",
+    "avarohanam": "S N D N P M G M R G",
+    "raw_rows": [
+      "21. Bhoga Kannada S R G M P D P N S S N D N P M G M R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 452.4
+      },
+      {
+        "text": "R",
+        "x": 466.8
+      },
+      {
+        "text": "G",
+        "x": 477.84
+      },
+      {
+        "text": "S",
+        "x": 489.96
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Chaya Sopitha",
+    "melakarta_number": 22,
+    "entry_number": 36,
+    "variant_number": 2,
+    "pages": [
+      135
+    ],
+    "original_source_codes": [
+      "S P"
+    ],
+    "matched_unresolved_codes": [
+      "S P"
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N D P M D M R G R",
+    "raw_rows": [
+      "2 S R G M P D S S N D P M D M R G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 453.96
+      },
+      {
+        "text": "G",
+        "x": 465.0
+      },
+      {
+        "text": "R",
+        "x": 477.12
+      },
+      {
+        "text": "S",
+        "x": 488.28
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Deva Mukhari",
+    "melakarta_number": 22,
+    "entry_number": 44,
+    "variant_number": 1,
+    "pages": [
+      136
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D M P M R G M R",
+    "raw_rows": [
+      "44. Deva Mukhari S R G M P D N S S N D M P M R G M R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 452.76
+      },
+      {
+        "text": "M",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 479.28
+      },
+      {
+        "text": "S",
+        "x": 490.32
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Dhana Kapi",
+    "melakarta_number": 22,
+    "entry_number": 50,
+    "variant_number": 1,
+    "pages": [
+      136
+    ],
+    "original_source_codes": [
+      "S S"
+    ],
+    "matched_unresolved_codes": [
+      "S S"
+    ],
+    "arohanam": "D N S R G R G M P R",
+    "avarohanam": "G P M G R S N D P D N",
+    "raw_rows": [
+      "50. Dhana Kapi M P D N S R G R G M P R G P M G R S N D P D N S S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "P",
+        "x": 459.96
+      },
+      {
+        "text": "D",
+        "x": 470.28
+      },
+      {
+        "text": "N",
+        "x": 482.52
+      },
+      {
+        "text": "S",
+        "x": 495.48
+      },
+      {
+        "text": "S",
+        "x": 509.28
+      }
+    ]
+  },
+  {
+    "name": "Hanokaha",
+    "melakarta_number": 22,
+    "entry_number": 67,
+    "variant_number": 1,
+    "pages": [
+      137
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S R G R M P M D N S",
+    "avarohanam": "S N D N P M R G M R",
+    "raw_rows": [
+      "67. Hanokaha S R G R M P M D N S S N D N P M R G M R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 451.44
+      },
+      {
+        "text": "M",
+        "x": 463.56
+      },
+      {
+        "text": "R",
+        "x": 477.96
+      },
+      {
+        "text": "S",
+        "x": 489.0
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Huseni",
+    "melakarta_number": 22,
+    "entry_number": 77,
+    "variant_number": 1,
+    "pages": [
+      137
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S R G M P N D N S",
+    "avarohanam": "S N D P M D P M G R",
+    "raw_rows": [
+      "77. Huseni S R G M P N D N S S N D P M D P M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 464.28
+      },
+      {
+        "text": "R",
+        "x": 476.4
+      },
+      {
+        "text": "S",
+        "x": 487.56
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Patta Deep",
+    "melakarta_number": 22,
+    "entry_number": 182,
+    "variant_number": 1,
+    "pages": [
+      143
+    ],
+    "original_source_codes": [
+      "R S"
+    ],
+    "matched_unresolved_codes": [
+      "R S"
+    ],
+    "arohanam": "N S G M P N S",
+    "avarohanam": "S N D P M G R S N S G",
+    "raw_rows": [
+      "182. Patta Deep N S G M P N S S N D P M G R S N S G R S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "S",
+        "x": 450.6
+      },
+      {
+        "text": "N",
+        "x": 459.84
+      },
+      {
+        "text": "S",
+        "x": 472.8
+      },
+      {
+        "text": "G",
+        "x": 482.16
+      },
+      {
+        "text": "R",
+        "x": 494.28
+      },
+      {
+        "text": "S",
+        "x": 509.28
+      }
+    ]
+  },
+  {
+    "name": "Rithi Gaula",
+    "melakarta_number": 22,
+    "entry_number": 201,
+    "variant_number": 2,
+    "pages": [
+      144
+    ],
+    "original_source_codes": [
+      "S P"
+    ],
+    "matched_unresolved_codes": [
+      "S P"
+    ],
+    "arohanam": "S G R G M N D N S",
+    "avarohanam": "S N D M G P M G R",
+    "raw_rows": [
+      "2 S G R G M N D N S S N D M G P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 450.84
+      },
+      {
+        "text": "G",
+        "x": 465.24
+      },
+      {
+        "text": "R",
+        "x": 477.36
+      },
+      {
+        "text": "S",
+        "x": 488.52
+      },
+      {
+        "text": "P",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Saindavi",
+    "melakarta_number": 22,
+    "entry_number": 206,
+    "variant_number": 4,
+    "pages": [
+      144
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "N D N S R G M P D N",
+    "avarohanam": "D P M G R S N D N",
+    "raw_rows": [
+      "4 N D N S R G M P D N D P M G R S N D N S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "D",
+        "x": 462.12
+      },
+      {
+        "text": "N",
+        "x": 474.36
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Sri",
+    "melakarta_number": 22,
+    "entry_number": 228,
+    "variant_number": 2,
+    "pages": [
+      145
+    ],
+    "original_source_codes": [
+      "S AC"
+    ],
+    "matched_unresolved_codes": [
+      "S AC"
+    ],
+    "arohanam": "R M P N S",
+    "avarohanam": "S N P D N P M R G R",
+    "raw_rows": [
+      "2 R M P N S S N P D N P M R G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 453.48
+      },
+      {
+        "text": "G",
+        "x": 464.52
+      },
+      {
+        "text": "R",
+        "x": 476.64
+      },
+      {
+        "text": "S",
+        "x": 487.8
+      },
+      {
+        "text": "AC",
+        "x": 497.76
+      }
+    ]
+  },
+  {
+    "name": "Suddha Madhyamam",
+    "melakarta_number": 22,
+    "entry_number": 239,
+    "variant_number": 2,
+    "pages": [
+      146
+    ],
+    "original_source_codes": [
+      "S P"
+    ],
+    "matched_unresolved_codes": [
+      "S P"
+    ],
+    "arohanam": "S R M P D N S",
+    "avarohanam": "S D P D N D P M G R",
+    "raw_rows": [
+      "2 S R M P D N S S D P D N D P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 450.84
+      },
+      {
+        "text": "G",
+        "x": 465.24
+      },
+      {
+        "text": "R",
+        "x": 477.36
+      },
+      {
+        "text": "S",
+        "x": 488.4
+      },
+      {
+        "text": "P",
+        "x": 508.32
+      }
+    ]
+  },
+  {
+    "name": "Gamakyam",
+    "melakarta_number": 23,
+    "entry_number": 9,
+    "variant_number": 1,
+    "pages": [
+      147
+    ],
+    "original_source_codes": [
+      "S P"
+    ],
+    "matched_unresolved_codes": [
+      "S P"
+    ],
+    "arohanam": "R M P D N S",
+    "avarohanam": "S N D P M G P M G R",
+    "raw_rows": [
+      "9. Gamakyam S R M P D N S S N D P M G P M G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 464.16
+      },
+      {
+        "text": "R",
+        "x": 476.28
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "P",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Kamakya",
+    "melakarta_number": 23,
+    "entry_number": 21,
+    "variant_number": 1,
+    "pages": [
+      147
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "R M P D N S",
+    "avarohanam": "S N D P M G P M R G",
+    "raw_rows": [
+      "21. Kamakya S R M P D N S S N D P M G P M R G S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 464.16
+      },
+      {
+        "text": "G",
+        "x": 475.2
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "AE",
+        "x": 496.92
+      }
+    ]
+  },
+  {
+    "name": "Veera Vasantham",
+    "melakarta_number": 24,
+    "entry_number": 35,
+    "variant_number": 1,
+    "pages": [
+      150
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S G R M P S",
+    "avarohanam": "S N D N P M G R G R",
+    "raw_rows": [
+      "35. Veera Vasantham S G R M P S S N D N P M G R G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 452.4
+      },
+      {
+        "text": "G",
+        "x": 463.44
+      },
+      {
+        "text": "R",
+        "x": 475.56
+      },
+      {
+        "text": "S",
+        "x": 486.6
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Jaya Sekara",
+    "melakarta_number": 28,
+    "entry_number": 103,
+    "variant_number": 1,
+    "pages": [
+      164
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D P M N D M G R M G S R",
+    "raw_rows": [
+      "103. Jaya Sekara S R G M P D N S S N D P M N D M G R",
+      "M G S R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 457.8
+      },
+      {
+        "text": "G",
+        "x": 472.2
+      },
+      {
+        "text": "R",
+        "x": 484.32
+      },
+      {
+        "text": "G",
+        "x": 453.84
+      },
+      {
+        "text": "S",
+        "x": 465.96
+      },
+      {
+        "text": "R",
+        "x": 475.2
+      },
+      {
+        "text": "S",
+        "x": 486.24
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Mahurin",
+    "melakarta_number": 28,
+    "entry_number": 137,
+    "variant_number": 1,
+    "pages": [
+      165
+    ],
+    "original_source_codes": [
+      "S AC"
+    ],
+    "matched_unresolved_codes": [
+      "S AC"
+    ],
+    "arohanam": "S R M G R M P D S",
+    "avarohanam": "S N D P M G R S G R",
+    "raw_rows": [
+      "137. Mahurin S R M G R M P D S S N D PM G R S G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "S",
+        "x": 452.64
+      },
+      {
+        "text": "G",
+        "x": 461.88
+      },
+      {
+        "text": "R",
+        "x": 474.0
+      },
+      {
+        "text": "S",
+        "x": 485.04
+      },
+      {
+        "text": "AC",
+        "x": 497.88
+      }
+    ]
+  },
+  {
+    "name": "Nayaki",
+    "melakarta_number": 28,
+    "entry_number": 174,
+    "variant_number": 2,
+    "pages": [
+      167
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S G M P D S",
+    "avarohanam": "S D P D N D P M G R",
+    "raw_rows": [
+      "2 S G M P D S S D P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 453.0
+      },
+      {
+        "text": "G",
+        "x": 467.4
+      },
+      {
+        "text": "R",
+        "x": 479.52
+      },
+      {
+        "text": "S",
+        "x": 490.56
+      },
+      {
+        "text": "R",
+        "x": 507.84
+      }
+    ]
+  },
+  {
+    "name": "Palaranjani",
+    "melakarta_number": 28,
+    "entry_number": 184,
+    "variant_number": 1,
+    "pages": [
+      168
+    ],
+    "original_source_codes": [
+      "-"
+    ],
+    "matched_unresolved_codes": [
+      "-"
+    ],
+    "arohanam": "S G P D S",
+    "avarohanam": "S N D P M G M R S",
+    "raw_rows": [
+      "184. Palaranjani S G P D S S N D P M G M R S -"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 459.0
+      },
+      {
+        "text": "S",
+        "x": 470.04
+      },
+      {
+        "text": "-",
+        "x": 511.8
+      }
+    ]
+  },
+  {
+    "name": "Sugandamarutha",
+    "melakarta_number": 28,
+    "entry_number": 253,
+    "variant_number": 1,
+    "pages": [
+      171
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M N D M P D N S",
+    "avarohanam": "S N D P M G M P G R",
+    "raw_rows": [
+      "253. Sugandamarutha S R G M N D M",
+      "P D N S S N D P M G M P G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "P",
+        "x": 459.12
+      },
+      {
+        "text": "G",
+        "x": 469.44
+      },
+      {
+        "text": "R",
+        "x": 481.56
+      },
+      {
+        "text": "S",
+        "x": 492.6
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Varna Deepika",
+    "melakarta_number": 28,
+    "entry_number": 281,
+    "variant_number": 1,
+    "pages": [
+      172
+    ],
+    "original_source_codes": [
+      "S P"
+    ],
+    "matched_unresolved_codes": [
+      "S P"
+    ],
+    "arohanam": "S G M P D N S",
+    "avarohanam": "S N D N P M R G M R",
+    "raw_rows": [
+      "281. Varna Deepika S G M P D N S S N D N P M R G M R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 456.6
+      },
+      {
+        "text": "M",
+        "x": 468.72
+      },
+      {
+        "text": "R",
+        "x": 483.12
+      },
+      {
+        "text": "S",
+        "x": 494.16
+      },
+      {
+        "text": "P",
+        "x": 508.32
+      }
+    ]
+  },
+  {
+    "name": "Varna Dhwaja",
+    "melakarta_number": 28,
+    "entry_number": 282,
+    "variant_number": 1,
+    "pages": [
+      172
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R M P D S",
+    "avarohanam": "S N P D P M G R M G",
+    "raw_rows": [
+      "282. Varna Dhwaja S R M P D S S N P D P M G R M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 454.92
+      },
+      {
+        "text": "M",
+        "x": 465.96
+      },
+      {
+        "text": "G",
+        "x": 480.36
+      },
+      {
+        "text": "S",
+        "x": 492.48
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Ahiri Nata",
+    "melakarta_number": 29,
+    "entry_number": 1,
+    "variant_number": 2,
+    "pages": [
+      173
+    ],
+    "original_source_codes": [
+      "S P"
+    ],
+    "matched_unresolved_codes": [
+      "S P"
+    ],
+    "arohanam": "S M G M P D N S",
+    "avarohanam": "S N P D N P G M M G",
+    "raw_rows": [
+      "2 S M G M P D N S S N P D N P G M M G S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 462.72
+      },
+      {
+        "text": "G",
+        "x": 477.12
+      },
+      {
+        "text": "S",
+        "x": 489.36
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Agama Priya",
+    "melakarta_number": 29,
+    "entry_number": 2,
+    "variant_number": 1,
+    "pages": [
+      173
+    ],
+    "original_source_codes": [
+      "S L"
+    ],
+    "matched_unresolved_codes": [
+      "S L"
+    ],
+    "arohanam": "S R G M P M D N S",
+    "avarohanam": "S N P D N P M G R G",
+    "raw_rows": [
+      "2. Agama Priya S R G M P M D N S S N P D N P M G R G S L"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 450.6
+      },
+      {
+        "text": "R",
+        "x": 462.72
+      },
+      {
+        "text": "G",
+        "x": 473.76
+      },
+      {
+        "text": "S",
+        "x": 486.0
+      },
+      {
+        "text": "L",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Kurinji",
+    "melakarta_number": 29,
+    "entry_number": 140,
+    "variant_number": 4,
+    "pages": [
+      179
+    ],
+    "original_source_codes": [
+      "S AC"
+    ],
+    "matched_unresolved_codes": [
+      "S AC"
+    ],
+    "arohanam": "S R G M G M P N N S",
+    "avarohanam": "S N P N D D P M G R",
+    "raw_rows": [
+      "4 S R G M G M P N N S S N P N D D P M G R S AC"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 462.72
+      },
+      {
+        "text": "R",
+        "x": 474.84
+      },
+      {
+        "text": "S",
+        "x": 486.0
+      },
+      {
+        "text": "AC",
+        "x": 497.76
+      }
+    ]
+  },
+  {
+    "name": "Narayani",
+    "melakarta_number": 29,
+    "entry_number": 171,
+    "variant_number": 3,
+    "pages": [
+      180
+    ],
+    "original_source_codes": [
+      "S AJ"
+    ],
+    "matched_unresolved_codes": [
+      "S AJ"
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N P N D P M G R G",
+    "raw_rows": [
+      "3 S R G M P D S S N P N D P M G R G S AJ"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 450.6
+      },
+      {
+        "text": "R",
+        "x": 462.72
+      },
+      {
+        "text": "G",
+        "x": 473.76
+      },
+      {
+        "text": "S",
+        "x": 486.0
+      },
+      {
+        "text": "AJ",
+        "x": 502.32
+      }
+    ]
+  },
+  {
+    "name": "Satkavitha",
+    "melakarta_number": 29,
+    "entry_number": 225,
+    "variant_number": 1,
+    "pages": [
+      183
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S G M P N S",
+    "avarohanam": "S N D P M G R M G R",
+    "raw_rows": [
+      "225. Satkavitha S G M P N S S N D P M G R M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 450.48
+      },
+      {
+        "text": "G",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 477.0
+      },
+      {
+        "text": "S",
+        "x": 488.16
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Sudha Manohari",
+    "melakarta_number": 29,
+    "entry_number": 244,
+    "variant_number": 1,
+    "pages": [
+      183
+    ],
+    "original_source_codes": [
+      "S L"
+    ],
+    "matched_unresolved_codes": [
+      "S L"
+    ],
+    "arohanam": "S G M G R M P D N S",
+    "avarohanam": "S D N P M G M R G R",
+    "raw_rows": [
+      "244. Sudha Manohari S G M G R M P D N S S D N P M G M R G R S L"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 453.84
+      },
+      {
+        "text": "G",
+        "x": 464.88
+      },
+      {
+        "text": "R",
+        "x": 477.0
+      },
+      {
+        "text": "S",
+        "x": 488.16
+      },
+      {
+        "text": "L",
+        "x": 508.56
+      }
+    ]
+  },
+  {
+    "name": "Samantha Jingla",
+    "melakarta_number": 32,
+    "entry_number": 29,
+    "variant_number": 2,
+    "pages": [
+      190
+    ],
+    "original_source_codes": [
+      "R S P"
+    ],
+    "matched_unresolved_codes": [
+      "R S P"
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N P D N P M R G",
+    "raw_rows": [
+      "2 S R G M P D N S S N P D N P M R G R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 450.48
+      },
+      {
+        "text": "R",
+        "x": 464.88
+      },
+      {
+        "text": "G",
+        "x": 475.92
+      },
+      {
+        "text": "R",
+        "x": 488.04
+      },
+      {
+        "text": "S",
+        "x": 499.32
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Mandha Krantha",
+    "melakarta_number": 35,
+    "entry_number": 12,
+    "variant_number": 1,
+    "pages": [
+      195
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S G M P N S",
+    "avarohanam": "S D N D M P M G R",
+    "raw_rows": [
+      "12. Mandha Krantha S G M P N S S D N D M P M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 462.36
+      },
+      {
+        "text": "R",
+        "x": 474.48
+      },
+      {
+        "text": "S",
+        "x": 485.64
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Chitanandi",
+    "melakarta_number": 36,
+    "entry_number": 6,
+    "variant_number": 1,
+    "pages": [
+      197
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D N P M G M R",
+    "raw_rows": [
+      "6. Chitanandi S R G M P D N S S N D N P M G M R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 461.16
+      },
+      {
+        "text": "R",
+        "x": 475.56
+      },
+      {
+        "text": "S",
+        "x": 486.6
+      },
+      {
+        "text": "AE",
+        "x": 499.2
+      }
+    ]
+  },
+  {
+    "name": "Jagan Mohanam",
+    "melakarta_number": 38,
+    "entry_number": 6,
+    "variant_number": 1,
+    "pages": [
+      201
+    ],
+    "original_source_codes": [
+      "G R S"
+    ],
+    "matched_unresolved_codes": [
+      "G R S"
+    ],
+    "arohanam": "S R M P D S N",
+    "avarohanam": "S S N D P M",
+    "raw_rows": [
+      "6. Jagan Mohanam S R M P D S N S S N D P M G R S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "P",
+        "x": 461.52
+      },
+      {
+        "text": "M",
+        "x": 471.72
+      },
+      {
+        "text": "G",
+        "x": 486.12
+      },
+      {
+        "text": "R",
+        "x": 498.24
+      },
+      {
+        "text": "S",
+        "x": 509.4
+      }
+    ]
+  },
+  {
+    "name": "Agama Priya",
+    "melakarta_number": 45,
+    "entry_number": 2,
+    "variant_number": 1,
+    "pages": [
+      215
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M P M D N S",
+    "avarohanam": "S N P D N P M G R G",
+    "raw_rows": [
+      "2. Agama Priya S R G M P M D N S S N P D N P M G R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 465.6
+      },
+      {
+        "text": "G",
+        "x": 476.64
+      },
+      {
+        "text": "S",
+        "x": 488.88
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Subra Varali",
+    "melakarta_number": 45,
+    "entry_number": 55,
+    "variant_number": 1,
+    "pages": [
+      217
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S G M P D N S",
+    "avarohanam": "S N P D P M G R M G",
+    "raw_rows": [
+      "55. Subra Varali S G M P D N S S N P D P M G R M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 452.52
+      },
+      {
+        "text": "M",
+        "x": 463.56
+      },
+      {
+        "text": "G",
+        "x": 477.96
+      },
+      {
+        "text": "S",
+        "x": 490.08
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Niga Manasa",
+    "melakarta_number": 48,
+    "entry_number": 24,
+    "variant_number": 1,
+    "pages": [
+      223
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S D N P M R G M G R",
+    "raw_rows": [
+      "24. Niga Manasa S R G M P D N S S D N P M R G M G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 453.36
+      },
+      {
+        "text": "G",
+        "x": 467.76
+      },
+      {
+        "text": "R",
+        "x": 479.88
+      },
+      {
+        "text": "S",
+        "x": 491.04
+      },
+      {
+        "text": "AE",
+        "x": 500.28
+      }
+    ]
+  },
+  {
+    "name": "Prabhasa",
+    "melakarta_number": 48,
+    "entry_number": 28,
+    "variant_number": 2,
+    "pages": [
+      223
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M P D S",
+    "avarohanam": "S N D P M G R G M G",
+    "raw_rows": [
+      "2 S R G M P D S S N D P M G R G M G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 453.36
+      },
+      {
+        "text": "M",
+        "x": 465.48
+      },
+      {
+        "text": "G",
+        "x": 479.88
+      },
+      {
+        "text": "S",
+        "x": 492.12
+      },
+      {
+        "text": "R",
+        "x": 507.48
+      }
+    ]
+  },
+  {
+    "name": "Bramara Tarangini",
+    "melakarta_number": 51,
+    "entry_number": 6,
+    "variant_number": 1,
+    "pages": [
+      228
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S P D N P M R G M R",
+    "raw_rows": [
+      "6. Bramara Tarangini S R G M P D N S S P D N P M R G M R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 451.56
+      },
+      {
+        "text": "M",
+        "x": 463.68
+      },
+      {
+        "text": "R",
+        "x": 478.08
+      },
+      {
+        "text": "S",
+        "x": 489.12
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Dheepakam",
+    "melakarta_number": 51,
+    "entry_number": 16,
+    "variant_number": 2,
+    "pages": [
+      228
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S G M P D P S",
+    "avarohanam": "S N D N P G P M G R",
+    "raw_rows": [
+      "2 S G M P D P S S N D N P G P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 451.2
+      },
+      {
+        "text": "G",
+        "x": 465.6
+      },
+      {
+        "text": "R",
+        "x": 477.72
+      },
+      {
+        "text": "S",
+        "x": 488.88
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Nishadam",
+    "melakarta_number": 60,
+    "entry_number": 19,
+    "variant_number": 2,
+    "pages": [
+      250
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S G R M P S",
+    "avarohanam": "S N D M P N P M G R",
+    "raw_rows": [
+      "2 S G R M P S S N D M P N P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 453.48
+      },
+      {
+        "text": "G",
+        "x": 467.88
+      },
+      {
+        "text": "R",
+        "x": 480.0
+      },
+      {
+        "text": "S",
+        "x": 491.16
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Saranga",
+    "melakarta_number": 64,
+    "entry_number": 43,
+    "variant_number": 2,
+    "pages": [
+      260
+    ],
+    "original_source_codes": [
+      "S P"
+    ],
+    "matched_unresolved_codes": [
+      "S P"
+    ],
+    "arohanam": "S R G M P N S",
+    "avarohanam": "S N D P M R G M R",
+    "raw_rows": [
+      "2 S R G M P N S S N D P M R G M R S P"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 461.88
+      },
+      {
+        "text": "R",
+        "x": 476.28
+      },
+      {
+        "text": "S",
+        "x": 487.32
+      },
+      {
+        "text": "P",
+        "x": 508.44
+      }
+    ]
+  },
+  {
+    "name": "Vilamburi",
+    "melakarta_number": 64,
+    "entry_number": 64,
+    "variant_number": 1,
+    "pages": [
+      261
+    ],
+    "original_source_codes": [
+      "S AE"
+    ],
+    "matched_unresolved_codes": [
+      "S AE"
+    ],
+    "arohanam": "S R G P D S",
+    "avarohanam": "S N D N P M P G R",
+    "raw_rows": [
+      "64. Vilamburi S R G P D S S N D N P M P G R S AE"
+    ],
+    "coordinate_words": [
+      {
+        "text": "P",
+        "x": 451.68
+      },
+      {
+        "text": "G",
+        "x": 461.88
+      },
+      {
+        "text": "R",
+        "x": 474.0
+      },
+      {
+        "text": "S",
+        "x": 485.04
+      },
+      {
+        "text": "AE",
+        "x": 499.08
+      }
+    ]
+  },
+  {
+    "name": "Dhara Pallavam",
+    "melakarta_number": 65,
+    "entry_number": 23,
+    "variant_number": 1,
+    "pages": [
+      263
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R M G M P N S",
+    "avarohanam": "S N D P M G M R G R",
+    "raw_rows": [
+      "23. Dhara Pallavam S R M G M P N S S N D P M G M R G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 456.72
+      },
+      {
+        "text": "G",
+        "x": 467.76
+      },
+      {
+        "text": "R",
+        "x": 479.88
+      },
+      {
+        "text": "S",
+        "x": 491.04
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Gana Suprabhata",
+    "melakarta_number": 65,
+    "entry_number": 29,
+    "variant_number": 1,
+    "pages": [
+      263
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R M P D S",
+    "avarohanam": "S D P D N D P M G R",
+    "raw_rows": [
+      "29. Gana Suprabhata S R M P D S S D P D N D P M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 452.88
+      },
+      {
+        "text": "G",
+        "x": 467.4
+      },
+      {
+        "text": "R",
+        "x": 479.64
+      },
+      {
+        "text": "S",
+        "x": 490.56
+      },
+      {
+        "text": "R",
+        "x": 510.12
+      }
+    ]
+  },
+  {
+    "name": "Karnamanjari",
+    "melakarta_number": 65,
+    "entry_number": 50,
+    "variant_number": 1,
+    "pages": [
+      264
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M N S",
+    "avarohanam": "S D N D P M R M G R",
+    "raw_rows": [
+      "50. Karnamanjari S R G M N S S D N D P M R M G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "M",
+        "x": 453.72
+      },
+      {
+        "text": "G",
+        "x": 468.12
+      },
+      {
+        "text": "R",
+        "x": 480.24
+      },
+      {
+        "text": "S",
+        "x": 491.28
+      },
+      {
+        "text": "R",
+        "x": 507.72
+      }
+    ]
+  },
+  {
+    "name": "Suprasvini",
+    "melakarta_number": 65,
+    "entry_number": 108,
+    "variant_number": 1,
+    "pages": [
+      266
+    ],
+    "original_source_codes": [
+      "S R"
+    ],
+    "matched_unresolved_codes": [
+      "S R"
+    ],
+    "arohanam": "S R G M P D N S",
+    "avarohanam": "S N D N P D M G R G",
+    "raw_rows": [
+      "108. Suprasvini S R G M P D N S S N D N P D M G R G S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "G",
+        "x": 461.04
+      },
+      {
+        "text": "R",
+        "x": 473.16
+      },
+      {
+        "text": "G",
+        "x": 484.2
+      },
+      {
+        "text": "S",
+        "x": 496.56
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Tharapallaava",
+    "melakarta_number": 65,
+    "entry_number": 116,
+    "variant_number": 1,
+    "pages": [
+      266
+    ],
+    "original_source_codes": [
+      "R S R"
+    ],
+    "matched_unresolved_codes": [
+      "R S R"
+    ],
+    "arohanam": "S R M G M P N S",
+    "avarohanam": "S N D P M G M R G",
+    "raw_rows": [
+      "116. Tharapallaava S R M G M P N S S N D P M G M R G R S R"
+    ],
+    "coordinate_words": [
+      {
+        "text": "R",
+        "x": 462.24
+      },
+      {
+        "text": "G",
+        "x": 473.28
+      },
+      {
+        "text": "R",
+        "x": 485.4
+      },
+      {
+        "text": "S",
+        "x": 496.68
+      },
+      {
+        "text": "R",
+        "x": 507.6
+      }
+    ]
+  },
+  {
+    "name": "Pratapa Saranga",
+    "melakarta_number": 71,
+    "entry_number": 12,
+    "variant_number": 1,
+    "pages": [
+      275
+    ],
+    "original_source_codes": [
+      "G S"
+    ],
+    "matched_unresolved_codes": [
+      "G S"
+    ],
+    "arohanam": "S R G M P D",
+    "avarohanam": "S S N D P M",
+    "raw_rows": [
+      "12. Pratapa Saranga S R G M P D S S N D P M G S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "D",
+        "x": 460.68
+      },
+      {
+        "text": "P",
+        "x": 473.64
+      },
+      {
+        "text": "M",
+        "x": 484.56
+      },
+      {
+        "text": "G",
+        "x": 499.68
+      },
+      {
+        "text": "S",
+        "x": 512.52
+      }
+    ]
+  },
+  {
+    "name": "Rasamanjari",
+    "melakarta_number": 72,
+    "entry_number": 19,
+    "variant_number": 3,
+    "pages": [
+      276
+    ],
+    "original_source_codes": [
+      "S AC"
+    ],
+    "matched_unresolved_codes": [
+      "S AC"
+    ],
+    "arohanam": "S R G S P M P N D N S",
+    "avarohanam": "S N D N P P M P R G",
+    "raw_rows": [
+      "3 S R G S P M P N S N D N P P M P R G S AC",
+      "D N S"
+    ],
+    "coordinate_words": [
+      {
+        "text": "P",
+        "x": 453.48
+      },
+      {
+        "text": "R",
+        "x": 463.68
+      },
+      {
+        "text": "G",
+        "x": 474.72
+      },
+      {
+        "text": "S",
+        "x": 486.96
+      },
+      {
+        "text": "AC",
+        "x": 497.88
+      }
+    ]
+  }
+]

@@ -1,0 +1,5785 @@
+{
+  "description": "Complete scales with fewer than five distinct swaras",
+  "groups": [
+    {
+      "arohanam_distinct_count": 1,
+      "avarohanam_distinct_count": 7,
+      "records": [
+        {
+          "name": "Sama Vasantham",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "S",
+          "avarohanam": "R G M P N S S N D P M",
+          "aro_distinct": [
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "G R"
+          ],
+          "pages": [
+            81
+          ],
+          "raw_rows": [
+            "78. Sama Vasantham S R G M P N SS N D P M G R"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 3,
+      "avarohanam_distinct_count": 3,
+      "records": [
+        {
+          "name": "Saravasri",
+          "melakarta": 1,
+          "variant": 1,
+          "arohanam": "S M P S",
+          "avarohanam": "S P M S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "A"
+          ],
+          "pages": [
+            65
+          ],
+          "raw_rows": [
+            "31. Saravasri S M P S S P M S A"
+          ]
+        },
+        {
+          "name": "Trimurthi",
+          "melakarta": 4,
+          "variant": 1,
+          "arohanam": "S M D S",
+          "avarohanam": "S D M S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "S"
+          ],
+          "source_codes": [
+            "BE"
+          ],
+          "pages": [
+            71
+          ],
+          "raw_rows": [
+            "21 Trimurthi S M D S S D M S BE"
+          ]
+        },
+        {
+          "name": "Omkari",
+          "melakarta": 37,
+          "variant": 1,
+          "arohanam": "S M P S",
+          "avarohanam": "S P M S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "A"
+          ],
+          "pages": [
+            200
+          ],
+          "raw_rows": [
+            "22. Omkari S M P S S P M S A"
+          ]
+        },
+        {
+          "name": "Swayambhuswararaga",
+          "melakarta": 65,
+          "variant": 1,
+          "arohanam": "S G P S",
+          "avarohanam": "S P G S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "S"
+          ],
+          "pages": [
+            266
+          ],
+          "raw_rows": [
+            "111. Swayambhuswararaga S G P S S P G S S"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 3,
+      "avarohanam_distinct_count": 5,
+      "records": [
+        {
+          "name": "Kunthala VaraliS",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "D N D S",
+          "avarohanam": "S N D P M S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            165
+          ],
+          "raw_rows": [
+            "129 Kunthala VaraliS M P D N D S S N D P M S AE"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 3,
+      "avarohanam_distinct_count": 6,
+      "records": [
+        {
+          "name": "Arunambari",
+          "melakarta": 11,
+          "variant": 1,
+          "arohanam": "S G P S",
+          "avarohanam": "S N P M G R S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            88
+          ],
+          "raw_rows": [
+            "3. Arunambari S G P S S N P M G R S P"
+          ]
+        },
+        {
+          "name": "Arunan",
+          "melakarta": 52,
+          "variant": 1,
+          "arohanam": "S G P S",
+          "avarohanam": "S N P M G R S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            232
+          ],
+          "raw_rows": [
+            "2. Arunan S G P S S N P M G R S AB"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 3,
+      "avarohanam_distinct_count": 7,
+      "records": [
+        {
+          "name": "Hindola NayakiS",
+          "melakarta": 33,
+          "variant": 1,
+          "arohanam": "M P S",
+          "avarohanam": "S N D P M G M R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            191
+          ],
+          "raw_rows": [
+            "14. Hindola NayakiS M G M P S S N D P M G M R S AE"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 4,
+      "avarohanam_distinct_count": 4,
+      "records": [
+        {
+          "name": "Lavangi",
+          "melakarta": 1,
+          "variant": 1,
+          "arohanam": "S R M D S",
+          "avarohanam": "S D M R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "A"
+          ],
+          "pages": [
+            65
+          ],
+          "raw_rows": [
+            "18. Lavangi S R M D S S D M R S A"
+          ]
+        },
+        {
+          "name": "Madhupathi",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            80
+          ],
+          "raw_rows": [
+            "49. Madhupathi S G P D S S D P G S AV"
+          ]
+        },
+        {
+          "name": "Sowjanya",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "R M D S S",
+          "avarohanam": "D M R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "A"
+          ],
+          "pages": [
+            81
+          ],
+          "raw_rows": [
+            "86. Sowjanya S R M D S S D M R S A"
+          ]
+        },
+        {
+          "name": "Gnanayurthi",
+          "melakarta": 9,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            84
+          ],
+          "raw_rows": [
+            "18. Gnanayurthi S G P N S S N P G S P"
+          ]
+        },
+        {
+          "name": "Bhuthanathan",
+          "melakarta": 10,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            85
+          ],
+          "raw_rows": [
+            "6. Bhuthanathan S G P D S S D P G S P"
+          ]
+        },
+        {
+          "name": "Avikarai",
+          "melakarta": 11,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N P M S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            88
+          ],
+          "raw_rows": [
+            "4. Avikarai S G P D S S N P M S AV"
+          ]
+        },
+        {
+          "name": "Aanaka Dhundhubi",
+          "melakarta": 14,
+          "variant": 1,
+          "arohanam": "S R G P S",
+          "avarohanam": "S N P M S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            95
+          ],
+          "raw_rows": [
+            "1. Aanaka Dhundhubi S R G P S S N P M S AV"
+          ]
+        },
+        {
+          "name": "Malini",
+          "melakarta": 14,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            95
+          ],
+          "raw_rows": [
+            "21. Malini S G P D S S D P G S AB"
+          ]
+        },
+        {
+          "name": "Thannavan",
+          "melakarta": 14,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            96
+          ],
+          "raw_rows": [
+            "40. Thannavan S G P N S S N P G S AV"
+          ]
+        },
+        {
+          "name": "Venkataadri",
+          "melakarta": 19,
+          "variant": 1,
+          "arohanam": "R M D S",
+          "avarohanam": "S D M R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "BE"
+          ],
+          "pages": [
+            120
+          ],
+          "raw_rows": [
+            "32 Venkataadri S R M D S S D M R S BE"
+          ]
+        },
+        {
+          "name": "Keechakari",
+          "melakarta": 20,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N P M S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            126
+          ],
+          "raw_rows": [
+            "100. Keechakari S G P D S S N P M S AV"
+          ]
+        },
+        {
+          "name": "Nigama Gamini",
+          "melakarta": 22,
+          "variant": 1,
+          "arohanam": "M G S G M N S",
+          "avarohanam": "S N M G M G S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "x"
+          ],
+          "pages": [
+            142
+          ],
+          "raw_rows": [
+            "169. Nigama Gamini M G S G M N S S N M G M G S x"
+          ]
+        },
+        {
+          "name": "Chaturanana",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "G M D S",
+          "avarohanam": "S D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            160
+          ],
+          "raw_rows": [
+            "34. Chaturanana S G M D S S D M G S P"
+          ]
+        },
+        {
+          "name": "Mahati",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "A"
+          ],
+          "pages": [
+            165
+          ],
+          "raw_rows": [
+            "139. Mahati S G P N S S N P G S A"
+          ]
+        },
+        {
+          "name": "Mattha Koki",
+          "melakarta": 28,
+          "variant": 3,
+          "arohanam": "S R P D S",
+          "avarohanam": "S D P R S",
+          "aro_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "3 S R P D S S D P R S AE"
+          ]
+        },
+        {
+          "name": "Mattha Kokila",
+          "melakarta": 28,
+          "variant": 2,
+          "arohanam": "S R P D S",
+          "avarohanam": "S D P R S",
+          "aro_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "2 S R P D S S D P R S R"
+          ]
+        },
+        {
+          "name": "Ekamban",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            176
+          ],
+          "raw_rows": [
+            "69. Ekamban S G P D S S D P G S AB"
+          ]
+        },
+        {
+          "name": "Sankari",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "J"
+          ],
+          "pages": [
+            182
+          ],
+          "raw_rows": [
+            "214. Sankari S G P N S S N P G S J"
+          ]
+        },
+        {
+          "name": "Shakari",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "J"
+          ],
+          "pages": [
+            183
+          ],
+          "raw_rows": [
+            "226. Shakari S G P N S S N P G S J"
+          ]
+        },
+        {
+          "name": "Naga Hindola",
+          "melakarta": 33,
+          "variant": 2,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N P R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AJ"
+          ],
+          "pages": [
+            192
+          ],
+          "raw_rows": [
+            "2 S G M P S S N P R S AJ"
+          ]
+        },
+        {
+          "name": "Suka Priya",
+          "melakarta": 52,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "source_codes": [
+            "Q"
+          ],
+          "pages": [
+            234
+          ],
+          "raw_rows": [
+            "46. Suka Priya S G M D S S D M G S Q"
+          ]
+        },
+        {
+          "name": "Deva Kamala Narayani",
+          "melakarta": 65,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S D M R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            263
+          ],
+          "raw_rows": [
+            "22. Deva Kamala Narayani S G P N S S D M R S P"
+          ]
+        },
+        {
+          "name": "Sumukham",
+          "melakarta": 69,
+          "variant": 1,
+          "arohanam": "S R M N S",
+          "avarohanam": "S N M R S",
+          "aro_distinct": [
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "A"
+          ],
+          "pages": [
+            273
+          ],
+          "raw_rows": [
+            "27. Sumukham S R M N S S N M R S A"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 4,
+      "avarohanam_distinct_count": 5,
+      "records": [
+        {
+          "name": "Bhanu Chandrika",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "S M D N S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            78
+          ],
+          "raw_rows": [
+            "9. Bhanu Chandrika S M D N S S N D M G S AE"
+          ]
+        },
+        {
+          "name": "Chandra Gandharam",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "S R G M S",
+          "avarohanam": "S D M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            79
+          ],
+          "raw_rows": [
+            "16. Chandra Gandharam S R G M S S D M G R S P"
+          ]
+        },
+        {
+          "name": "Chandra Gandharam",
+          "melakarta": 8,
+          "variant": 2,
+          "arohanam": "S R G M S",
+          "avarohanam": "S N M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            79
+          ],
+          "raw_rows": [
+            "2 S R G M S S N M G R S P"
+          ]
+        },
+        {
+          "name": "Amudha Valli",
+          "melakarta": 10,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N P M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            85
+          ],
+          "raw_rows": [
+            "3. Amudha Valli S G M D S S N P M R S AV"
+          ]
+        },
+        {
+          "name": "Amsumali",
+          "melakarta": 10,
+          "variant": 1,
+          "arohanam": "S R M D S",
+          "avarohanam": "S N P M G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            85
+          ],
+          "raw_rows": [
+            "4. Amsumali S R M D S S N P M G S AV"
+          ]
+        },
+        {
+          "name": "Siva Sakthi",
+          "melakarta": 10,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "B"
+          ],
+          "pages": [
+            87
+          ],
+          "raw_rows": [
+            "48. Siva Sakthi S G M D S S N D M G S B"
+          ]
+        },
+        {
+          "name": "Gomaatha",
+          "melakarta": 13,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S D P M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "BE"
+          ],
+          "pages": [
+            92
+          ],
+          "raw_rows": [
+            "9. Gomaatha S G M D S S D P M G S BE"
+          ]
+        },
+        {
+          "name": "Hamsa Natani",
+          "melakarta": 13,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AJ"
+          ],
+          "pages": [
+            92
+          ],
+          "raw_rows": [
+            "9. Hamsa Natani S G M P S S P M G R S AJ"
+          ]
+        },
+        {
+          "name": "Rasika Ranjani",
+          "melakarta": 16,
+          "variant": 1,
+          "arohanam": "S R G P S",
+          "avarohanam": "S D P G R S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            112
+          ],
+          "raw_rows": [
+            "63. Rasika Ranjani S R G P S S D P G R S AE"
+          ]
+        },
+        {
+          "name": "Hamsa Natani",
+          "melakarta": 18,
+          "variant": 1,
+          "arohanam": "S G M P S S",
+          "avarohanam": "P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            117
+          ],
+          "raw_rows": [
+            "8. Hamsa Natani S G M P S S P M G R S AE"
+          ]
+        },
+        {
+          "name": "Kinnari",
+          "melakarta": 20,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            126
+          ],
+          "raw_rows": [
+            "98. Kinnari S R M P S S N D M G S AB"
+          ]
+        },
+        {
+          "name": "Mahathi",
+          "melakarta": 20,
+          "variant": 1,
+          "arohanam": "S P P D N S",
+          "avarohanam": "S N P G R S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            126
+          ],
+          "raw_rows": [
+            "114. Mahathi S P P D N S S N P G R S AV"
+          ]
+        },
+        {
+          "name": "KuvalayanandamS",
+          "melakarta": 21,
+          "variant": 1,
+          "arohanam": "G M P S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            133
+          ],
+          "raw_rows": [
+            "23. KuvalayanandamS R G M P S S N D M G S AV"
+          ]
+        },
+        {
+          "name": "Kannada MallaruS",
+          "melakarta": 22,
+          "variant": 1,
+          "arohanam": "M P D S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            138
+          ],
+          "raw_rows": [
+            "101. Kannada MallaruS G M P D S S N D M G S R"
+          ]
+        },
+        {
+          "name": "Sivasakthi",
+          "melakarta": 22,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "B"
+          ],
+          "pages": [
+            145
+          ],
+          "raw_rows": [
+            "225. Sivasakthi S G M D S S N D M G S B"
+          ]
+        },
+        {
+          "name": "Sameeranan",
+          "melakarta": 23,
+          "variant": 1,
+          "arohanam": "S G N D N S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            148
+          ],
+          "raw_rows": [
+            "36. Sameeranan S G N D N S S N D M G S P"
+          ]
+        },
+        {
+          "name": "Jalajavathi",
+          "melakarta": 25,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N P G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            151
+          ],
+          "raw_rows": [
+            "11. Jalajavathi S G M D S S N P G R S P"
+          ]
+        },
+        {
+          "name": "Gandharva Manohari",
+          "melakarta": 26,
+          "variant": 2,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            153
+          ],
+          "raw_rows": [
+            "2 S R M P S S N D M G S AB"
+          ]
+        },
+        {
+          "name": "Swara Sammodhini",
+          "melakarta": 26,
+          "variant": 1,
+          "arohanam": "G P N S",
+          "avarohanam": "S N P G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "H2"
+          ],
+          "pages": [
+            154
+          ],
+          "raw_rows": [
+            "35. Swara Sammodhini S G P N S S N P G R S H2"
+          ]
+        },
+        {
+          "name": "Suthakara Priya",
+          "melakarta": 27,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N P M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            158
+          ],
+          "raw_rows": [
+            "75. Suthakara Priya S G M D S S N P M R S P"
+          ]
+        },
+        {
+          "name": "Durbar",
+          "melakarta": 28,
+          "variant": 2,
+          "arohanam": "N S R S R S R G",
+          "avarohanam": "S D P M R M R M R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            162
+          ],
+          "raw_rows": [
+            "2 N S R S R S R G S D P M R M R M R S R"
+          ]
+        },
+        {
+          "name": "Jaya Bhavani",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R M D S",
+          "avarohanam": "S D M R S D N R M",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "S"
+          ],
+          "pages": [
+            163
+          ],
+          "raw_rows": [
+            "101. Jaya Bhavani S R M D S S D M R S D N R M S"
+          ]
+        },
+        {
+          "name": "Nagaswarali",
+          "melakarta": 28,
+          "variant": 2,
+          "arohanam": "S G M D S",
+          "avarohanam": "S D P M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "2 S G M D S S D P M G S R"
+          ]
+        },
+        {
+          "name": "Natanavathi",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S D P M R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            167
+          ],
+          "raw_rows": [
+            "167. Natanavathi S R M P S S D P M R S AV"
+          ]
+        },
+        {
+          "name": "Sameeranan",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S G N D N S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            169
+          ],
+          "raw_rows": [
+            "214. Sameeranan S G N D N S S N D M G S AV"
+          ]
+        },
+        {
+          "name": "Bhudha Manohari",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S R G M S M S",
+          "avarohanam": "S P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            174
+          ],
+          "raw_rows": [
+            "28. Bhudha Manohari S R G M S M S S P M G R S P"
+          ]
+        },
+        {
+          "name": "Leelatarangini",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N D P G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            179
+          ],
+          "raw_rows": [
+            "143. Leelatarangini S G P N S S N D P G S P"
+          ]
+        },
+        {
+          "name": "Someswara Priya",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N P M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            183
+          ],
+          "raw_rows": [
+            "237. Someswara Priya S G M D S S N P M R S AB"
+          ]
+        },
+        {
+          "name": "Deepa Kanthi",
+          "melakarta": 46,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N P M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            218
+          ],
+          "raw_rows": [
+            "7. Deepa Kanthi S G P D S S N P M R S AV"
+          ]
+        },
+        {
+          "name": "Abhiru",
+          "melakarta": 47,
+          "variant": 3,
+          "arohanam": "S G R N N S G G R N S",
+          "avarohanam": "D P M P G S S D P G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            220
+          ],
+          "raw_rows": [
+            "3 S G R N N S G D P M P G S S D P G S R",
+            "G R N S"
+          ]
+        },
+        {
+          "name": "Adi Panchamam",
+          "melakarta": 48,
+          "variant": 2,
+          "arohanam": "S G R N N S G R N S",
+          "avarohanam": "S D P M P M G S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            222
+          ],
+          "raw_rows": [
+            "2 S G R N N S G R N S S D P M P M G S P"
+          ]
+        },
+        {
+          "name": "Kanaka Sabhai",
+          "melakarta": 51,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N P M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            229
+          ],
+          "raw_rows": [
+            "31. Kanaka Sabhai S G P D S S N P M R S AB"
+          ]
+        },
+        {
+          "name": "Ayan",
+          "melakarta": 53,
+          "variant": 1,
+          "arohanam": "S R M D S",
+          "avarohanam": "S N P M G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            235
+          ],
+          "raw_rows": [
+            "3. Ayan S R M D S S N P M G S P"
+          ]
+        },
+        {
+          "name": "Thiru Madandai",
+          "melakarta": 56,
+          "variant": 1,
+          "arohanam": "S R G P S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            243
+          ],
+          "raw_rows": [
+            "48. Thiru Madandai S R G P S S N D M G S AB"
+          ]
+        },
+        {
+          "name": "Dhayalan",
+          "melakarta": 59,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D M G S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            248
+          ],
+          "raw_rows": [
+            "14. Dhayalan S R M P S S N D M G S AB"
+          ]
+        },
+        {
+          "name": "Surati Nayaki",
+          "melakarta": 59,
+          "variant": 1,
+          "arohanam": "S R M N S",
+          "avarohanam": "S D P M G S",
+          "aro_distinct": [
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            249
+          ],
+          "raw_rows": [
+            "46. Surati Nayaki S R M N S S D P M G S AE"
+          ]
+        },
+        {
+          "name": "Kuberan",
+          "melakarta": 63,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S D P M R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            257
+          ],
+          "raw_rows": [
+            "29. Kuberan S R M P S S D P M R S AB"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 4,
+      "avarohanam_distinct_count": 6,
+      "records": [
+        {
+          "name": "Gnana Valli",
+          "melakarta": 9,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N P M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            84
+          ],
+          "raw_rows": [
+            "17. Gnana Valli S G P D S S N P M G R S P"
+          ]
+        },
+        {
+          "name": "Shoka Varali",
+          "melakarta": 9,
+          "variant": 2,
+          "arohanam": "S G M N",
+          "avarohanam": "D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            84
+          ],
+          "raw_rows": [
+            "2 S G M N D P M G R S AE"
+          ]
+        },
+        {
+          "name": "Alla Gaathri",
+          "melakarta": 11,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            88
+          ],
+          "raw_rows": [
+            "2. Alla Gaathri S G M D S S N D M G R S P"
+          ]
+        },
+        {
+          "name": "Raubyanayakam",
+          "melakarta": 12,
+          "variant": 2,
+          "arohanam": "S R G P S",
+          "avarohanam": "S D N D M G R S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            90
+          ],
+          "raw_rows": [
+            "2 S R G P S S D N D M G R S R"
+          ]
+        },
+        {
+          "name": "Rupavathi",
+          "melakarta": 12,
+          "variant": 1,
+          "arohanam": "S R M P P S S",
+          "avarohanam": "S N D N P M G S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AC"
+          ],
+          "pages": [
+            90
+          ],
+          "raw_rows": [
+            "15. Rupavathi S R M P P S S S N D N P M G S AC"
+          ]
+        },
+        {
+          "name": "Upendran",
+          "melakarta": 15,
+          "variant": 1,
+          "arohanam": "S G P N S S",
+          "avarohanam": "N D M R G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            109
+          ],
+          "raw_rows": [
+            "206. Upendran S G P N S S N D M R G R S AV"
+          ]
+        },
+        {
+          "name": "Kanchuki",
+          "melakarta": 16,
+          "variant": 1,
+          "arohanam": "S G P N S S",
+          "avarohanam": "D P M G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            111
+          ],
+          "raw_rows": [
+            "32. Kanchuki S G P N S S D P M G R S AV"
+          ]
+        },
+        {
+          "name": "Kanjari",
+          "melakarta": 16,
+          "variant": 1,
+          "arohanam": "S R M D S S",
+          "avarohanam": "N P M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            111
+          ],
+          "raw_rows": [
+            "33. Kanjari S R M D S S N P M G R S AV"
+          ]
+        },
+        {
+          "name": "Sathyavathi",
+          "melakarta": 16,
+          "variant": 1,
+          "arohanam": "G P D S",
+          "avarohanam": "S N D N P D P G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AP"
+          ],
+          "pages": [
+            113
+          ],
+          "raw_rows": [
+            "71. Sathyavathi G P D S S N D N P D P G R S AP"
+          ]
+        },
+        {
+          "name": "Sindhu",
+          "melakarta": 17,
+          "variant": 1,
+          "arohanam": "S M M P M P D S S",
+          "avarohanam": "N D M G M R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            116
+          ],
+          "raw_rows": [
+            "54. Sindhu S M M P M P D S S N D M G M R S R"
+          ]
+        },
+        {
+          "name": "Kallola",
+          "melakarta": 18,
+          "variant": 3,
+          "arohanam": "S P D N S S",
+          "avarohanam": "N D N P M G S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            117
+          ],
+          "raw_rows": [
+            "3 S P D N S S N D N P M G S R"
+          ]
+        },
+        {
+          "name": "Pandi",
+          "melakarta": 20,
+          "variant": 1,
+          "arohanam": "S R P D S",
+          "avarohanam": "P M G R S N P",
+          "aro_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            128
+          ],
+          "raw_rows": [
+            "149. Pandi S R P D S P M G R S N P P"
+          ]
+        },
+        {
+          "name": "Purna Shadjam",
+          "melakarta": 20,
+          "variant": 6,
+          "arohanam": "S P M P D P S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            128
+          ],
+          "raw_rows": [
+            "6 S P M P D P S S N D M G R S AE"
+          ]
+        },
+        {
+          "name": "Suddha TaranginiS",
+          "melakarta": 20,
+          "variant": 1,
+          "arohanam": "M P N S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            130
+          ],
+          "raw_rows": [
+            "200. Suddha TaranginiS G M P N S S N D M G R S AE"
+          ]
+        },
+        {
+          "name": "Kalindhi",
+          "melakarta": 22,
+          "variant": 1,
+          "arohanam": "S M G M P S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            138
+          ],
+          "raw_rows": [
+            "96. Kalindhi S M G M P S S N D M G R S R"
+          ]
+        },
+        {
+          "name": "Gandharva Manohari",
+          "melakarta": 26,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            153
+          ],
+          "raw_rows": [
+            "12. Gandharva Manohari S R M P S S N D M G R S AE"
+          ]
+        },
+        {
+          "name": "Dlnakara Ganthi",
+          "melakarta": 27,
+          "variant": 1,
+          "arohanam": "S M G M P S",
+          "avarohanam": "S N D P M G S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            155
+          ],
+          "raw_rows": [
+            "9. Dlnakara Ganthi S M G M P S S N D P M G S AE"
+          ]
+        },
+        {
+          "name": "Jaya Bharani",
+          "melakarta": 27,
+          "variant": 3,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D P M R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            155
+          ],
+          "raw_rows": [
+            "3 S G M P S S N D P M R S P"
+          ]
+        },
+        {
+          "name": "Rama Manohari",
+          "melakarta": 27,
+          "variant": 3,
+          "arohanam": "S G M N S",
+          "avarohanam": "S N D P M G S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            157
+          ],
+          "raw_rows": [
+            "3 S G M N S S N D P M G S R"
+          ]
+        },
+        {
+          "name": "Manoharan",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D P M G S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "145. Manoharan S R M P S S N D P M G S AB"
+          ]
+        },
+        {
+          "name": "Navarasa Kannada",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            167
+          ],
+          "raw_rows": [
+            "172. Navarasa Kannada S G M P S S N D M G R S AE"
+          ]
+        },
+        {
+          "name": "Pratapa Varali",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S D P M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            168
+          ],
+          "raw_rows": [
+            "190. Pratapa Varali S R M P S S D P M G R S AE"
+          ]
+        },
+        {
+          "name": "Thyagan",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S G M N S",
+          "avarohanam": "S D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            172
+          ],
+          "raw_rows": [
+            "273. Thyagan S G M N S S D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Kokila Gandaruva",
+          "melakarta": 31,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S D P M G R G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            187
+          ],
+          "raw_rows": [
+            "12. Kokila Gandaruva S G M D S S D P M G R G S AE"
+          ]
+        },
+        {
+          "name": "Kokila Gandaruva",
+          "melakarta": 31,
+          "variant": 2,
+          "arohanam": "S G M D S",
+          "avarohanam": "S D P M R G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AJ"
+          ],
+          "pages": [
+            187
+          ],
+          "raw_rows": [
+            "2 S G M D S S D P M R G S AJ"
+          ]
+        },
+        {
+          "name": "Hindola Durbar",
+          "melakarta": 32,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D P M R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            189
+          ],
+          "raw_rows": [
+            "8. Hindola Durbar S G M P S S N D P M R S AE"
+          ]
+        },
+        {
+          "name": "Raga Chudamani",
+          "melakarta": 32,
+          "variant": 5,
+          "arohanam": "S R G M S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            190
+          ],
+          "raw_rows": [
+            "5 S R G M S S N D M G R S P"
+          ]
+        },
+        {
+          "name": "Naga Hindola",
+          "melakarta": 33,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D P M R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            191
+          ],
+          "raw_rows": [
+            "19. Naga Hindola S G M P S S N D P M R S AE"
+          ]
+        },
+        {
+          "name": "Soka Varali",
+          "melakarta": 35,
+          "variant": 1,
+          "arohanam": "S G M N",
+          "avarohanam": "D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            196
+          ],
+          "raw_rows": [
+            "27. Soka Varali S G M N D P M G R S R"
+          ]
+        },
+        {
+          "name": "ThandavollasiniS",
+          "melakarta": 35,
+          "variant": 1,
+          "arohanam": "P D N S",
+          "avarohanam": "S N D P G R S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            196
+          ],
+          "raw_rows": [
+            "34. ThandavollasiniS R G P D N S S N D P G R S AE"
+          ]
+        },
+        {
+          "name": "Varali ThilakamS",
+          "melakarta": 39,
+          "variant": 1,
+          "arohanam": "M D N S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            204
+          ],
+          "raw_rows": [
+            "41. Varali ThilakamS R G M D N S S N D M G R S AE"
+          ]
+        },
+        {
+          "name": "Pratapa Varali",
+          "melakarta": 41,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S D P M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            208
+          ],
+          "raw_rows": [
+            "21. Pratapa Varali S R M P S S D P M G R S R"
+          ]
+        },
+        {
+          "name": "[agadamba",
+          "melakarta": 46,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N P M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            218
+          ],
+          "raw_rows": [
+            "15. [agadamba S G P D S S N P M G R S AB"
+          ]
+        },
+        {
+          "name": "Abhiru",
+          "melakarta": 47,
+          "variant": 1,
+          "arohanam": "S R G N S",
+          "avarohanam": "S D P M P G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            220
+          ],
+          "raw_rows": [
+            "1. Abhiru S R G N S S D P M P G R S AE"
+          ]
+        },
+        {
+          "name": "Deva Sabhai",
+          "melakarta": 51,
+          "variant": 1,
+          "arohanam": "S R G P S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            228
+          ],
+          "raw_rows": [
+            "13. Deva Sabhai S R G P S S N D M G R S AB"
+          ]
+        },
+        {
+          "name": "Navukkarasu",
+          "melakarta": 51,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S D P M G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            229
+          ],
+          "raw_rows": [
+            "48. Navukkarasu S G P N S S D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Guhan",
+          "melakarta": 52,
+          "variant": 1,
+          "arohanam": "S P D N S",
+          "avarohanam": "S D P M G R S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            232
+          ],
+          "raw_rows": [
+            "12. Guhan S P D N S S D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Naga Sarasiruha",
+          "melakarta": 54,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D N P M R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            238
+          ],
+          "raw_rows": [
+            "15. Naga Sarasiruha S G M P S S N D N P M R S AE"
+          ]
+        },
+        {
+          "name": "Naga Priyan",
+          "melakarta": 59,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D P M G S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            249
+          ],
+          "raw_rows": [
+            "33. Naga Priyan S R M P S S N D P M G S AB"
+          ]
+        },
+        {
+          "name": "Vijaya Srikanti",
+          "melakarta": 59,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            249
+          ],
+          "raw_rows": [
+            "51. Vijaya Srikanti S G M P S S N D M G R S AE"
+          ]
+        },
+        {
+          "name": "Deva Kusumavali",
+          "melakarta": 60,
+          "variant": 1,
+          "arohanam": "S M G M P S",
+          "avarohanam": "S N P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            250
+          ],
+          "raw_rows": [
+            "4. Deva Kusumavali S M G M P S S N P M G R S AE"
+          ]
+        },
+        {
+          "name": "Angayarkanni",
+          "melakarta": 62,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S D P M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            254
+          ],
+          "raw_rows": [
+            "3. Angayarkanni S R M P S S D P M G R S AB"
+          ]
+        },
+        {
+          "name": "MangayarkarasiS",
+          "melakarta": 62,
+          "variant": 1,
+          "arohanam": "M P N S",
+          "avarohanam": "S D P M G R S",
+          "aro_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            254
+          ],
+          "raw_rows": [
+            "15. MangayarkarasiS R G M P N S S D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Sri Ratnambari",
+          "melakarta": 64,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D P M R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            261
+          ],
+          "raw_rows": [
+            "52. Sri Ratnambari S G M P S S N D P M R S AB"
+          ]
+        },
+        {
+          "name": "Suddha Kosala",
+          "melakarta": 65,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            265
+          ],
+          "raw_rows": [
+            "104. Suddha Kosala S G M P S S N D M G R S AE"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 4,
+      "avarohanam_distinct_count": 7,
+      "records": [
+        {
+          "name": "Dheera Varali",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            79
+          ],
+          "raw_rows": [
+            "25. Dheera Varali S G M D S S N D P M G R S P"
+          ]
+        },
+        {
+          "name": "Kujhan",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            80
+          ],
+          "raw_rows": [
+            "48. Kujhan S G P N S S N D P M G R S AV"
+          ]
+        },
+        {
+          "name": "Veeravarali",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "S R M D S S",
+          "avarohanam": "N D P M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            82
+          ],
+          "raw_rows": [
+            "103. Veeravarali S R M D S S N D P M G R S P"
+          ]
+        },
+        {
+          "name": "Mangala Kaisika",
+          "melakarta": 15,
+          "variant": 2,
+          "arohanam": "S M G M P M G M S",
+          "avarohanam": "N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            103
+          ],
+          "raw_rows": [
+            "2 S M G M P M G M S N D P M G R S R"
+          ]
+        },
+        {
+          "name": "Villi",
+          "melakarta": 15,
+          "variant": 1,
+          "arohanam": "S G M P S S",
+          "avarohanam": "N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            109
+          ],
+          "raw_rows": [
+            "216. Villi S G M P S S N D P M G R S AV"
+          ]
+        },
+        {
+          "name": "Kujan",
+          "melakarta": 16,
+          "variant": 1,
+          "arohanam": "S G P N S S",
+          "avarohanam": "N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AF"
+          ],
+          "pages": [
+            111
+          ],
+          "raw_rows": [
+            "38. Kujan S G P N S S N D P M G R S AF"
+          ]
+        },
+        {
+          "name": "Vasanthi",
+          "melakarta": 16,
+          "variant": 1,
+          "arohanam": "S M D N S",
+          "avarohanam": "S N D P M G P M R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "S"
+          ],
+          "pages": [
+            113
+          ],
+          "raw_rows": [
+            "89. Vasanthi S M D N S S N D P M G P M R S S"
+          ]
+        },
+        {
+          "name": "Jindu",
+          "melakarta": 17,
+          "variant": 1,
+          "arohanam": "S M M P M D S S",
+          "avarohanam": "N D M P M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AJ"
+          ],
+          "pages": [
+            114
+          ],
+          "raw_rows": [
+            "19. Jindu S M M P M D S S N D M P M G R S AJ"
+          ]
+        },
+        {
+          "name": "Sindhu",
+          "melakarta": 17,
+          "variant": 4,
+          "arohanam": "S M P M D S S",
+          "avarohanam": "N D M P M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AC"
+          ],
+          "pages": [
+            116
+          ],
+          "raw_rows": [
+            "4 S M P M D S S N D M P M G R S AC"
+          ]
+        },
+        {
+          "name": "Desya Begada",
+          "melakarta": 19,
+          "variant": 1,
+          "arohanam": "G M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            119
+          ],
+          "raw_rows": [
+            "10. Desya Begada S G M P S S N D P M G R S AE"
+          ]
+        },
+        {
+          "name": "Abheri",
+          "melakarta": 20,
+          "variant": 4,
+          "arohanam": "S M G M P P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AC"
+          ],
+          "pages": [
+            121
+          ],
+          "raw_rows": [
+            "4 S M G M P P S S N D P M G R S AC"
+          ]
+        },
+        {
+          "name": "Pala Manjari",
+          "melakarta": 22,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            143
+          ],
+          "raw_rows": [
+            "176. Pala Manjari S G P D S S N D P M G R S P"
+          ]
+        },
+        {
+          "name": "Pala Manjari",
+          "melakarta": 22,
+          "variant": 2,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N D P M G M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            143
+          ],
+          "raw_rows": [
+            "2 S G M D S S N D P M G M R S P"
+          ]
+        },
+        {
+          "name": "Veeravasantham",
+          "melakarta": 23,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            148
+          ],
+          "raw_rows": [
+            "52. Veeravasantham S R M P S S N D P M G R S P"
+          ]
+        },
+        {
+          "name": "Vasanthi",
+          "melakarta": 27,
+          "variant": 1,
+          "arohanam": "S M D N S",
+          "avarohanam": "S N D P M G P M R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "S"
+          ],
+          "pages": [
+            158
+          ],
+          "raw_rows": [
+            "77. Vasanthi S M D N S S N D P M G P M R S S"
+          ]
+        },
+        {
+          "name": "Gavathi",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S M P N S",
+          "avarohanam": "S D M P G M R N S",
+          "aro_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "B"
+          ],
+          "pages": [
+            162
+          ],
+          "raw_rows": [
+            "74. Gavathi S M P N S S D M P G M R N S B"
+          ]
+        },
+        {
+          "name": "Palaranjani",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S G P D S",
+          "avarohanam": "S N D P M G M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "-"
+          ],
+          "pages": [
+            168
+          ],
+          "raw_rows": [
+            "184. Palaranjani S G P D S S N D P M G M R S -"
+          ]
+        },
+        {
+          "name": "Sindhu",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S M P D S",
+          "avarohanam": "S N D M P M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            170
+          ],
+          "raw_rows": [
+            "231. Sindhu S M P D S S N D M P M G R S P"
+          ]
+        },
+        {
+          "name": "Sindhu",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S M P D S",
+          "avarohanam": "S N D M P M G R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            170
+          ],
+          "raw_rows": [
+            "233. Sindhu S M P D S S N D M P M G R S P"
+          ]
+        },
+        {
+          "name": "Sochikabaranam",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            170
+          ],
+          "raw_rows": [
+            "239. Sochikabaranam S G P N S S N D P M G R S P"
+          ]
+        },
+        {
+          "name": "Vivardhini",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "L"
+          ],
+          "pages": [
+            172
+          ],
+          "raw_rows": [
+            "287. Vivardhini S R M P S S N D P M G R S L"
+          ]
+        },
+        {
+          "name": "Bala Manjari",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N D M P M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            173
+          ],
+          "raw_rows": [
+            "12. Bala Manjari S G M D S S N D M P M G R S AE"
+          ]
+        },
+        {
+          "name": "Bhuvana SundaraS",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "G M N S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AJ"
+          ],
+          "pages": [
+            174
+          ],
+          "raw_rows": [
+            "30. Bhuvana SundaraS R G M N S S N D P M G R S AJ"
+          ]
+        },
+        {
+          "name": "Phala Manjari",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S G M D S",
+          "avarohanam": "S N D M P M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            181
+          ],
+          "raw_rows": [
+            "180. Phala Manjari S G M D S S N D M P M G R S P"
+          ]
+        },
+        {
+          "name": "Srivivardhini",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            183
+          ],
+          "raw_rows": [
+            "242. Srivivardhini S R M P S S N D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Vivardhini",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D P M G R G S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            184
+          ],
+          "raw_rows": [
+            "272. Vivardhini S R M P S S N D P M G R G S AE"
+          ]
+        },
+        {
+          "name": "Gosha Manjari",
+          "melakarta": 52,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N P D N P M R G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            232
+          ],
+          "raw_rows": [
+            "10. Gosha Manjari S G P N S S N P D N P M R",
+            "G R S AE"
+          ]
+        },
+        {
+          "name": "Suka Kari",
+          "melakarta": 52,
+          "variant": 2,
+          "arohanam": "S P D N S",
+          "avarohanam": "S N D P M G S R S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            234
+          ],
+          "raw_rows": [
+            "2 S P D N S S N D P M G S R S P"
+          ]
+        },
+        {
+          "name": "Naga Sarasiruha",
+          "melakarta": 54,
+          "variant": 2,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D N P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            238
+          ],
+          "raw_rows": [
+            "2 S G M P S S N D N P M G R S R"
+          ]
+        },
+        {
+          "name": "Annal",
+          "melakarta": 59,
+          "variant": 1,
+          "arohanam": "S R M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            248
+          ],
+          "raw_rows": [
+            "2. Annal S R M P S S N D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Suddha Jyotishmathi",
+          "melakarta": 61,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            253
+          ],
+          "raw_rows": [
+            "27. Suddha Jyotishmathi S G M P S S N D P M G R S AE"
+          ]
+        },
+        {
+          "name": "Damayanthi",
+          "melakarta": 64,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            259
+          ],
+          "raw_rows": [
+            "9. Damayanthi S G M P S S N D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Jaganmohini",
+          "melakarta": 64,
+          "variant": 1,
+          "arohanam": "S G P N S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            259
+          ],
+          "raw_rows": [
+            "19. Jaganmohini S G P N S S N D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Kanaka Ranjani",
+          "melakarta": 66,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S D N P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            267
+          ],
+          "raw_rows": [
+            "14. Kanaka Ranjani S G M P S S D N P M G R S AB"
+          ]
+        },
+        {
+          "name": "Gagana Ranjani",
+          "melakarta": 66,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S D N P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            267
+          ],
+          "raw_rows": [
+            "15. Gagana Ranjani S G M P S S D N P M G R S AE"
+          ]
+        },
+        {
+          "name": "Balachandra",
+          "melakarta": 72,
+          "variant": 1,
+          "arohanam": "S G M P S",
+          "avarohanam": "S N D P M G R S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            276
+          ],
+          "raw_rows": [
+            "4. Balachandra S G M P S S N D P M G R S AB"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 5,
+      "avarohanam_distinct_count": 4,
+      "records": [
+        {
+          "name": "Sindhu Saveri",
+          "melakarta": 8,
+          "variant": 1,
+          "arohanam": "R M P D S S",
+          "avarohanam": "N P G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            81
+          ],
+          "raw_rows": [
+            "84. Sindhu Saveri S R M P D S S N P G S P"
+          ]
+        },
+        {
+          "name": "Suddha Samantham",
+          "melakarta": 8,
+          "variant": 5,
+          "arohanam": "D S R M P D D",
+          "avarohanam": "P M R S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            82
+          ],
+          "raw_rows": [
+            "5 D S R M P D D P M R S P"
+          ]
+        },
+        {
+          "name": "Kalakanta Dhwani",
+          "melakarta": 17,
+          "variant": 1,
+          "arohanam": "S R G P D S S",
+          "avarohanam": "N D M S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            114
+          ],
+          "raw_rows": [
+            "20. Kalakanta Dhwani S R G P D S S N D M S AB"
+          ]
+        },
+        {
+          "name": "Kallola",
+          "melakarta": 17,
+          "variant": 4,
+          "arohanam": "S R G P D S S",
+          "avarohanam": "N P M S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            115
+          ],
+          "raw_rows": [
+            "4 S R G P D S S N P M S AV"
+          ]
+        },
+        {
+          "name": "Sanjeeva Karani",
+          "melakarta": 22,
+          "variant": 1,
+          "arohanam": "S R M P N S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            144
+          ],
+          "raw_rows": [
+            "214. Sanjeeva Karani S R M P N S S D P G S P"
+          ]
+        },
+        {
+          "name": "Sangraha Priya",
+          "melakarta": 23,
+          "variant": 1,
+          "arohanam": "R G M D S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            148
+          ],
+          "raw_rows": [
+            "37. Sangraha Priya S R G M D S S N P G S AV"
+          ]
+        },
+        {
+          "name": "Sarojam",
+          "melakarta": 23,
+          "variant": 1,
+          "arohanam": "S G M D N S",
+          "avarohanam": "S N M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            148
+          ],
+          "raw_rows": [
+            "40. Sarojam S G M D N S S N M R S AV"
+          ]
+        },
+        {
+          "name": "Chitrini",
+          "melakarta": 26,
+          "variant": 1,
+          "arohanam": "S R G P D S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            153
+          ],
+          "raw_rows": [
+            "11. Chitrini S R G P D S S N P G S AV"
+          ]
+        },
+        {
+          "name": "Ratna Jwalitha",
+          "melakarta": 27,
+          "variant": 1,
+          "arohanam": "S R P D N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            157
+          ],
+          "raw_rows": [
+            "51. Ratna Jwalitha S R P D N S S N P G S AE"
+          ]
+        },
+        {
+          "name": "Madhya Kokila",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R P D N",
+          "avarohanam": "D P R S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AG"
+          ],
+          "pages": [
+            165
+          ],
+          "raw_rows": [
+            "136. Madhya Kokila S R P D N D P R S AG"
+          ]
+        },
+        {
+          "name": "Mattha Koki",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R P D N",
+          "avarohanam": "D P S R S R",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "150. Mattha Koki S R P D N D P S R S R P"
+          ]
+        },
+        {
+          "name": "Mattha Koki",
+          "melakarta": 28,
+          "variant": 2,
+          "arohanam": "S R P D N",
+          "avarohanam": "D P R S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "2 S R P D N D P R S P"
+          ]
+        },
+        {
+          "name": "Mattha Koki",
+          "melakarta": 28,
+          "variant": 4,
+          "arohanam": "S R P D N S",
+          "avarohanam": "D P S R",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "4 S R P D N S D P S R AV"
+          ]
+        },
+        {
+          "name": "Mattha Kokila",
+          "melakarta": 28,
+          "variant": 3,
+          "arohanam": "S R N D P N",
+          "avarohanam": "D P S R S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            166
+          ],
+          "raw_rows": [
+            "3 S R N D P N D P S R S R"
+          ]
+        },
+        {
+          "name": "Chevvalli",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S R G P N S",
+          "avarohanam": "S D M R S",
+          "aro_distinct": [
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            174
+          ],
+          "raw_rows": [
+            "43. Chevvalli S R G P N S S D M R S AV"
+          ]
+        },
+        {
+          "name": "Dharmalaki",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S M P D N S",
+          "avarohanam": "S N D P S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            175
+          ],
+          "raw_rows": [
+            "53. Dharmalaki S M P D N S S N D P S AV"
+          ]
+        },
+        {
+          "name": "Vasantha Goshi",
+          "melakarta": 29,
+          "variant": 1,
+          "arohanam": "S R P D N S",
+          "avarohanam": "S N D P N S",
+          "aro_distinct": [
+            "D",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            184
+          ],
+          "raw_rows": [
+            "264. Vasantha Goshi S R P D N S S N D P N S AE"
+          ]
+        },
+        {
+          "name": "Mahadevan",
+          "melakarta": 50,
+          "variant": 1,
+          "arohanam": "S R M P N S",
+          "avarohanam": "S D M G S",
+          "aro_distinct": [
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            226
+          ],
+          "raw_rows": [
+            "10. Mahadevan S R M P N S S D M G S AB"
+          ]
+        },
+        {
+          "name": "Rowdra Gandhari",
+          "melakarta": 51,
+          "variant": 2,
+          "arohanam": "S R G M N S",
+          "avarohanam": "S N P M N S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            230
+          ],
+          "raw_rows": [
+            "2 S R G M N S S N P M N S P"
+          ]
+        },
+        {
+          "name": "Bramara Dwani",
+          "melakarta": 53,
+          "variant": 1,
+          "arohanam": "S R G M D S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            235
+          ],
+          "raw_rows": [
+            "11. Bramara Dwani S R G M D S S N P G S AV"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 6,
+      "avarohanam_distinct_count": 4,
+      "records": [
+        {
+          "name": "Chandrika Gowla",
+          "melakarta": 8,
+          "variant": 2,
+          "arohanam": "S R G M P D S",
+          "avarohanam": "S D M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            79
+          ],
+          "raw_rows": [
+            "2 S R G M P D S S D M R S AB"
+          ]
+        },
+        {
+          "name": "Maghadhasri",
+          "melakarta": 10,
+          "variant": 2,
+          "arohanam": "S G R M P D S",
+          "avarohanam": "S N P M S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            86
+          ],
+          "raw_rows": [
+            "2 S G R M P D S S N P M S AE"
+          ]
+        },
+        {
+          "name": "Maragadha Sri",
+          "melakarta": 10,
+          "variant": 1,
+          "arohanam": "S G R M P D S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            86
+          ],
+          "raw_rows": [
+            "28. Maragadha Sri S G R M P D S S N P G S R"
+          ]
+        },
+        {
+          "name": "Meghadha Sri",
+          "melakarta": 10,
+          "variant": 1,
+          "arohanam": "S G R M P D S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            86
+          ],
+          "raw_rows": [
+            "31. Meghadha Sri S G R M P D S S N P G S R"
+          ]
+        },
+        {
+          "name": "Ardha Desika",
+          "melakarta": 15,
+          "variant": 2,
+          "arohanam": "S R G M N D N S S",
+          "avarohanam": "D M S R S R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            98
+          ],
+          "raw_rows": [
+            "2 S R G M N D N S S D M S R S R S R"
+          ]
+        },
+        {
+          "name": "Purna Panchamam",
+          "melakarta": 15,
+          "variant": 3,
+          "arohanam": "S R G M P D P",
+          "avarohanam": "M G R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            106
+          ],
+          "raw_rows": [
+            "3 S R G M P D P M G R S AB"
+          ]
+        },
+        {
+          "name": "Sarasa Nayaki",
+          "melakarta": 23,
+          "variant": 1,
+          "arohanam": "S R G M P N S",
+          "avarohanam": "S D M G S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            148
+          ],
+          "raw_rows": [
+            "39. Sarasa Nayaki S R G M P N S S D M G S AV"
+          ]
+        },
+        {
+          "name": "Chidambujavathi",
+          "melakarta": 26,
+          "variant": 1,
+          "arohanam": "S G M P D N S",
+          "avarohanam": "S D M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "M",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            153
+          ],
+          "raw_rows": [
+            "8. Chidambujavathi S G M P D N S S D M R S AV"
+          ]
+        },
+        {
+          "name": "Bhinna Vikriyam",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "R G M P D S",
+          "avarohanam": "S P M R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            160
+          ],
+          "raw_rows": [
+            "23. Bhinna Vikriyam S R G M P D S S P M R S P"
+          ]
+        },
+        {
+          "name": "Sivachudamani",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R M P D N S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            170
+          ],
+          "raw_rows": [
+            "236. Sivachudamani S R M P D N S S D P G S AV"
+          ]
+        },
+        {
+          "name": "Sruthi Ranjani",
+          "melakarta": 36,
+          "variant": 1,
+          "arohanam": "S R G P D N S",
+          "avarohanam": "S P M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            198
+          ],
+          "raw_rows": [
+            "29. Sruthi Ranjani S R G P D N S S P M G S AE"
+          ]
+        },
+        {
+          "name": "Kokila Panchamam",
+          "melakarta": 39,
+          "variant": 3,
+          "arohanam": "S G R S S P D N S",
+          "avarohanam": "S N D P P D N S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            204
+          ],
+          "raw_rows": [
+            "3 S G R S S P D N S S N D P P D N S R"
+          ]
+        },
+        {
+          "name": "Kokila Panchamam",
+          "melakarta": 39,
+          "variant": 5,
+          "arohanam": "P D N S R G R",
+          "avarohanam": "S N D P D N S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            204
+          ],
+          "raw_rows": [
+            "5 P D N S R G R S N D P D N S P"
+          ]
+        },
+        {
+          "name": "Tharaka Pathi Priya",
+          "melakarta": 45,
+          "variant": 1,
+          "arohanam": "S R G M P D S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            217
+          ],
+          "raw_rows": [
+            "62. Tharaka Pathi Priya S R G M P D S S N P G S AV"
+          ]
+        },
+        {
+          "name": "Sarvangi",
+          "melakarta": 57,
+          "variant": 2,
+          "arohanam": "S R M P D N S",
+          "avarohanam": "S N G M G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "M",
+            "N",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            245
+          ],
+          "raw_rows": [
+            "2 S R M P D N S S N G M G S R"
+          ]
+        },
+        {
+          "name": "Chera Kurinji",
+          "melakarta": 59,
+          "variant": 1,
+          "arohanam": "S R G M P D S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            248
+          ],
+          "raw_rows": [
+            "8. Chera Kurinji S R G M P D S S N P G S AV"
+          ]
+        },
+        {
+          "name": "Chola Kurinji",
+          "melakarta": 59,
+          "variant": 1,
+          "arohanam": "S R G M P N S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AV"
+          ],
+          "pages": [
+            248
+          ],
+          "raw_rows": [
+            "10. Chola Kurinji S R G M P N S S D P G S AV"
+          ]
+        },
+        {
+          "name": "Sivanayaki",
+          "melakarta": 62,
+          "variant": 2,
+          "arohanam": "S R M P D N S",
+          "avarohanam": "S D P G S",
+          "aro_distinct": [
+            "D",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "P"
+          ],
+          "pages": [
+            255
+          ],
+          "raw_rows": [
+            "2 S R M P D N S S D P G S P"
+          ]
+        }
+      ]
+    },
+    {
+      "arohanam_distinct_count": 7,
+      "avarohanam_distinct_count": 4,
+      "records": [
+        {
+          "name": "Guha Priya",
+          "melakarta": 16,
+          "variant": 3,
+          "arohanam": "S R G M S P D N S S",
+          "avarohanam": "D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "source_codes": [
+            "AJ"
+          ],
+          "pages": [
+            111
+          ],
+          "raw_rows": [
+            "3 S R G M S P D N S S D M G S AJ"
+          ]
+        },
+        {
+          "name": "Sambari Priya",
+          "melakarta": 23,
+          "variant": 1,
+          "arohanam": "R G M P D N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            148
+          ],
+          "raw_rows": [
+            "35. Sambari Priya S R G M P D N S S N P G S AB"
+          ]
+        },
+        {
+          "name": "Bhanu DeepakamS",
+          "melakarta": 24,
+          "variant": 2,
+          "arohanam": "S R G M P D N S",
+          "avarohanam": "S N P R S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "source_codes": [
+            "R"
+          ],
+          "pages": [
+            149
+          ],
+          "raw_rows": [
+            "2 S R G M P D N S S N P R S R"
+          ]
+        },
+        {
+          "name": "Jushan Gada",
+          "melakarta": 28,
+          "variant": 1,
+          "arohanam": "S R G M P N D S",
+          "avarohanam": "S D M G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "D",
+            "G",
+            "M",
+            "S"
+          ],
+          "source_codes": [
+            "AE"
+          ],
+          "pages": [
+            164
+          ],
+          "raw_rows": [
+            "107. Jushan Gada S R G M P N D S S D M G S AE"
+          ]
+        },
+        {
+          "name": "Dhurjathi Priya",
+          "melakarta": 47,
+          "variant": 1,
+          "arohanam": "S R G M P D N S",
+          "avarohanam": "S N P G S",
+          "aro_distinct": [
+            "D",
+            "G",
+            "M",
+            "N",
+            "P",
+            "R",
+            "S"
+          ],
+          "ava_distinct": [
+            "G",
+            "N",
+            "P",
+            "S"
+          ],
+          "source_codes": [
+            "AB"
+          ],
+          "pages": [
+            220
+          ],
+          "raw_rows": [
+            "10. Dhurjathi Priya S R G M P D N S S N P G S AB"
+          ]
+        }
+      ]
+    }
+  ]
+}

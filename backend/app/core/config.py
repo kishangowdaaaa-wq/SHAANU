@@ -181,6 +181,18 @@ class Settings(BaseSettings):
         env_file_encoding="utf-8",
         extra="ignore",
     )
+    research_admin_emails: list[str] = Field(default_factory=list) 
+    @field_validator("research_admin_emails")
+    @classmethod
+    def normalize_research_admin_emails(
+       cls,
+       emails: list[str],
+    ) -> list[str]:
+       return list(dict.fromkeys(
+         email.strip().lower()
+         for email in emails
+         if email.strip()
+        ))
 
 
 @lru_cache

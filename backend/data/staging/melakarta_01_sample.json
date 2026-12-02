@@ -1,0 +1,1367 @@
+{
+  "source": "Raga Pravaham, English edition",
+  "melakarta_number": 1,
+  "pdf_pages": [
+    64,
+    65
+  ],
+  "entries": [
+    {
+      "entry_number": 1,
+      "name": "Bhanupriya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P S",
+          "avarohanam": "S P M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 229.37,
+          "notes": [],
+          "raw_rows": [
+            "1. Bhanupriya S R G M P S S P M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "1. Bhanupriya S R G M P S S P M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 2,
+      "name": "Bhoga Chintamani",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R P M P D N S",
+          "avarohanam": "S D P M G R G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 248.57,
+          "notes": [],
+          "raw_rows": [
+            "2. Bhoga Chintamani S R P M P D N S S D P M G R G R S AE"
+          ]
+        },
+        {
+          "variant_number": 2,
+          "arohanam": "S R P M P D N S",
+          "avarohanam": "S D P M G R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 64,
+          "row_y": 267.65,
+          "notes": [],
+          "raw_rows": [
+            "2 S R P M P D N S S D P M G R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "2. Bhoga Chintamani S R P M P D N S S D P M G R G R S AE",
+        "2 S R P M P D N S S D P M G R S P"
+      ]
+    },
+    {
+      "entry_number": 3,
+      "name": "Dhoka",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G P D N S",
+          "avarohanam": "S N D P G S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 286.73,
+          "notes": [],
+          "raw_rows": [
+            "3. Dhoka S G P D N S S N D P G S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "3. Dhoka S G P D N S S N D P G S AE"
+      ]
+    },
+    {
+      "entry_number": 4,
+      "name": "Dhowlika",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P N D S",
+          "avarohanam": "S N D M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 305.93,
+          "notes": [],
+          "raw_rows": [
+            "4. Dhowlika S R G M P N D S S N D M G R S AE"
+          ]
+        },
+        {
+          "variant_number": 2,
+          "arohanam": "S R M P D N S",
+          "avarohanam": "S N D M G R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 64,
+          "row_y": 325.01,
+          "notes": [],
+          "raw_rows": [
+            "2 S R M P D N S S N D M G R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "4. Dhowlika S R G M P N D S S N D M G R S AE",
+        "2 S R M P D N S S N D M G R S P"
+      ]
+    },
+    {
+      "entry_number": 5,
+      "name": "Gaganambari",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G R G M P D N D S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 64,
+          "row_y": 344.09,
+          "notes": [],
+          "raw_rows": [
+            "5. Gaganambari S G R G M P D N D S S N D P M G R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "5. Gaganambari S G R G M P D N D S S N D P M G R S P"
+      ]
+    },
+    {
+      "entry_number": 6,
+      "name": "Gowthami",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G P D N S",
+          "avarohanam": "S N D P G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 363.17,
+          "notes": [],
+          "raw_rows": [
+            "6. Gowthami S R G P D N S S N D P G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "6. Gowthami S R G P D N S S N D P G R S AE"
+      ]
+    },
+    {
+      "entry_number": 7,
+      "name": "Hemangi",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M D N S",
+          "avarohanam": "S N D M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 382.37,
+          "notes": [],
+          "raw_rows": [
+            "7. Hemangi S R G M D N S S N D M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "7. Hemangi S R G M D N S S N D M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 8,
+      "name": "Indrapriya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G M D N S",
+          "avarohanam": "S N D M G S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 401.45,
+          "notes": [],
+          "raw_rows": [
+            "8. Indrapriya S G M D N S S N D M G S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "8. Indrapriya S G M D N S S N D M G S AE"
+      ]
+    },
+    {
+      "entry_number": 9,
+      "name": "Kanakambari",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P D S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 64,
+          "row_y": 420.53,
+          "notes": [],
+          "raw_rows": [
+            "9. Kanakambari S R G M P D S S N D P M G R S P"
+          ]
+        },
+        {
+          "variant_number": 2,
+          "arohanam": "S R G M P D N D S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 439.73,
+          "notes": [],
+          "raw_rows": [
+            "2 S R G M P D N D S S N D P M G R S AE"
+          ]
+        },
+        {
+          "variant_number": 3,
+          "arohanam": "S G R G M P D N D S",
+          "avarohanam": "S N D M P G R G R S",
+          "source_codes": [
+            "R"
+          ],
+          "pdf_page": 64,
+          "row_y": 458.81,
+          "notes": [],
+          "raw_rows": [
+            "3 S G R G M P D N D S S N D M P G R",
+            "G R S R"
+          ]
+        },
+        {
+          "variant_number": 4,
+          "arohanam": "S G R G M P N S D S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "R"
+          ],
+          "pdf_page": 64,
+          "row_y": 496.97,
+          "notes": [],
+          "raw_rows": [
+            "4 S G R G M P N S D S S N D P M G R S R"
+          ]
+        },
+        {
+          "variant_number": 5,
+          "arohanam": "S R M P D S",
+          "avarohanam": "S N D M G R S",
+          "source_codes": [
+            "AC"
+          ],
+          "pdf_page": 64,
+          "row_y": 516.17,
+          "notes": [],
+          "raw_rows": [
+            "5 S R M P D S S N D M G R S AC"
+          ]
+        },
+        {
+          "variant_number": 6,
+          "arohanam": "S R G M P D N S",
+          "avarohanam": "S N D P M G R G R S",
+          "source_codes": [
+            "R"
+          ],
+          "pdf_page": 64,
+          "row_y": 535.25,
+          "notes": [],
+          "raw_rows": [
+            "6 S R G M P D N S S N D P M G R",
+            "G R S R"
+          ]
+        },
+        {
+          "variant_number": 7,
+          "arohanam": "S G R G M P D N D S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 64,
+          "row_y": 573.53,
+          "notes": [],
+          "raw_rows": [
+            "7 S G R G M P D N D S S N D P M G R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "9. Kanakambari S R G M P D S S N D P M G R S P",
+        "2 S R G M P D N D S S N D P M G R S AE",
+        "3 S G R G M P D N D S S N D M P G R",
+        "G R S R",
+        "4 S G R G M P N S D S S N D P M G R S R",
+        "5 S R M P D S S N D M G R S AC",
+        "6 S R G M P D N S S N D P M G R",
+        "G R S R",
+        "7 S G R G M P D N D S S N D P M G R S P"
+      ]
+    },
+    {
+      "entry_number": 10,
+      "name": "Kamalini",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P N S",
+          "avarohanam": "S N P M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 592.61,
+          "notes": [],
+          "raw_rows": [
+            "10. Kamalini S R G M P N S S N P M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "10. Kamalini S R G M P N S S N P M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 11,
+      "name": "Khatgapriya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G RG M P D P NS",
+          "avarohanam": "S D P D M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 611.69,
+          "notes": [],
+          "raw_rows": [
+            "11. Khatgapriya S G RG M P D P NS S D P D M G R S AE"
+          ]
+        },
+        {
+          "variant_number": 2,
+          "arohanam": "S R G M P N S",
+          "avarohanam": "S D M G R S",
+          "source_codes": [
+            "L"
+          ],
+          "pdf_page": 64,
+          "row_y": 630.77,
+          "notes": [],
+          "raw_rows": [
+            "2 S R G M P N S S D M G R S L"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "11. Khatgapriya S G RG M P D P NS S D P D M G R S AE",
+        "2 S R G M P N S S D M G R S L"
+      ]
+    },
+    {
+      "entry_number": 12,
+      "name": "(Karnataka) Sudda",
+      "aliases": [
+        "Saveri"
+      ],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M P D S",
+          "avarohanam": "S D P M R S",
+          "source_codes": [
+            "AC"
+          ],
+          "pdf_page": 64,
+          "row_y": 649.97,
+          "notes": [],
+          "raw_rows": [
+            "12. (Karnataka) Sudda S R M P D S S D P M R S AC"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "12. (Karnataka) Sudda S R M P D S S D P M R S AC",
+        "Saveri"
+      ]
+    },
+    {
+      "entry_number": 13,
+      "name": "Kantarakapani",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G M P N S",
+          "avarohanam": "S N P M G S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 64,
+          "row_y": 682.97,
+          "notes": [],
+          "raw_rows": [
+            "13. Kantarakapani S G M P N S S N P M G S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 64,
+      "raw_rows": [
+        "13. Kantarakapani S G M P N S S N P M G S AE"
+      ]
+    },
+    {
+      "entry_number": 14,
+      "name": "Keerthi Priya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P D S",
+          "avarohanam": "S N D PM G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 101.93,
+          "notes": [],
+          "raw_rows": [
+            "14. Keerthi Priya 1 S R G M P D S S N D PM G R S AE"
+          ]
+        },
+        {
+          "variant_number": 2,
+          "arohanam": "S R M P D S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "R"
+          ],
+          "pdf_page": 65,
+          "row_y": 118.25,
+          "notes": [],
+          "raw_rows": [
+            "2 S R M P D S S N D P M G R S R"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "14. Keerthi Priya 1 S R G M P D S S N D PM G R S AE",
+        "2 S R M P D S S N D P M G R S R"
+      ]
+    },
+    {
+      "entry_number": 15,
+      "name": "Kolangasha",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M D N S",
+          "avarohanam": "S N D M R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 133.85,
+          "notes": [],
+          "raw_rows": [
+            "15. Kolangasha S R M D N S S N D M R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "15. Kolangasha S R M D N S S N D M R S AE"
+      ]
+    },
+    {
+      "entry_number": 16,
+      "name": "Kshanapriya",
+      "aliases": [
+        "(Kshanaprabha)"
+      ],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G M P D S",
+          "avarohanam": "S D P M G S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 150.29,
+          "notes": [],
+          "raw_rows": [
+            "16. Kshanapriya S G M P D S S D P M G S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "16. Kshanapriya S G M P D S S D P M G S AE",
+        "(Kshanaprabha)"
+      ]
+    },
+    {
+      "entry_number": 17,
+      "name": "Latantapriya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M P D S",
+          "avarohanam": "S D P M R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 180.29,
+          "notes": [],
+          "raw_rows": [
+            "17. Latantapriya S R M P D S S D P M R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "17. Latantapriya S R M P D S S D P M R S AE"
+      ]
+    },
+    {
+      "entry_number": 18,
+      "name": "Lavangi",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M D S",
+          "avarohanam": "S D M R S",
+          "source_codes": [
+            "A"
+          ],
+          "pdf_page": 65,
+          "row_y": 196.49,
+          "notes": [],
+          "raw_rows": [
+            "18. Lavangi S R M D S S D M R S A"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "18. Lavangi S R M D S S D M R S A"
+      ]
+    },
+    {
+      "entry_number": 19,
+      "name": "Mandakini",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M N S",
+          "avarohanam": "S N M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 212.81,
+          "notes": [],
+          "raw_rows": [
+            "19. Mandakini S R G M N S S N M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "19. Mandakini S R G M N S S N M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 20,
+      "name": "Malayamarutham",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G P D N S",
+          "avarohanam": "S N D P G R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 65,
+          "row_y": 229.25,
+          "notes": [],
+          "raw_rows": [
+            "20. Malayamarutham S R G P D N S S N D P G R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "20. Malayamarutham S R G P D N S S N D P G R S P"
+      ]
+    },
+    {
+      "entry_number": 21,
+      "name": "Manya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G M P D N S",
+          "avarohanam": "S N D P M G S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 245.69,
+          "notes": [],
+          "raw_rows": [
+            "21. Manya S G M P D N S S N D P M G S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "21. Manya S G M P D N S S N D P M G S AE"
+      ]
+    },
+    {
+      "entry_number": 22,
+      "name": "Mega",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M P N D P S",
+          "avarohanam": "S N D P M R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 65,
+          "row_y": 261.89,
+          "notes": [],
+          "raw_rows": [
+            "22. Mega S R M P N D P S S N D P M R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "22. Mega S R M P N D P S S N D P M R S P"
+      ]
+    },
+    {
+      "entry_number": 23,
+      "name": "Mukthambari",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P N S",
+          "avarohanam": "S N D M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 278.21,
+          "notes": [],
+          "raw_rows": [
+            "23. Mukthambari S R G M P N S S N D M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "23. Mukthambari S R G M P N S S N D M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 24,
+      "name": "Mohanamallaru",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M D N D S",
+          "avarohanam": "S D N D P M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 294.65,
+          "notes": [],
+          "raw_rows": [
+            "24. Mohanamallaru S R G M D N D S S D N D P M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "24. Mohanamallaru S R G M D N D S S D N D P M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 25,
+      "name": "Oushadeesa Priya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G D N S",
+          "avarohanam": "S N D G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 311.09,
+          "notes": [],
+          "raw_rows": [
+            "25. Oushadeesa Priya S R G D N S S N D G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "25. Oushadeesa Priya S R G D N S S N D G R S AE"
+      ]
+    },
+    {
+      "entry_number": 26,
+      "name": "Ourya Sripriya",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R P D N S",
+          "avarohanam": "S N D P R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 327.29,
+          "notes": [],
+          "raw_rows": [
+            "26. Ourya Sripriya S R P D N S S N D P R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "26. Ourya Sripriya S R P D N S S N D P R S AE"
+      ]
+    },
+    {
+      "entry_number": 27,
+      "name": "Ratnapurna",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P D N S",
+          "avarohanam": "S N D M G R M G S",
+          "source_codes": [
+            "R"
+          ],
+          "pdf_page": 65,
+          "row_y": 343.61,
+          "notes": [],
+          "raw_rows": [
+            "27. Ratnapurna S R G M P D N S S N D M G R M G S R"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "27. Ratnapurna S R G M P D N S S N D M G R M G S R"
+      ]
+    },
+    {
+      "entry_number": 28,
+      "name": "Ranganayaki",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G P D S",
+          "avarohanam": "S D PG R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 360.05,
+          "notes": [],
+          "raw_rows": [
+            "28. Ranganayaki S R G P D S S D PG R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "28. Ranganayaki S R G P D S S D PG R S AE"
+      ]
+    },
+    {
+      "entry_number": 29,
+      "name": "Rasagucha",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G P N S",
+          "avarohanam": "S N P GR S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 376.49,
+          "notes": [],
+          "raw_rows": [
+            "29. Rasagucha S R G P N S S N P GR S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "29. Rasagucha S R G P N S S N P GR S AE"
+      ]
+    },
+    {
+      "entry_number": 30,
+      "name": "Rishabavilas",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M P D S",
+          "avarohanam": "S D P M R M R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 65,
+          "row_y": 392.69,
+          "notes": [],
+          "raw_rows": [
+            "30. Rishabavilas S R M P D S S D P M R M R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "30. Rishabavilas S R M P D S S D P M R M R S P"
+      ]
+    },
+    {
+      "entry_number": 31,
+      "name": "Saravasri",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S M P S",
+          "avarohanam": "S P M S",
+          "source_codes": [
+            "A"
+          ],
+          "pdf_page": 65,
+          "row_y": 409.01,
+          "notes": [],
+          "raw_rows": [
+            "31. Saravasri S M P S S P M S A"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "31. Saravasri S M P S S P M S A"
+      ]
+    },
+    {
+      "entry_number": 32,
+      "name": "Sri Binnapanchamam",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G M P D N S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "AB"
+          ],
+          "pdf_page": 65,
+          "row_y": 425.45,
+          "notes": [],
+          "raw_rows": [
+            "32. Sri Binnapanchamam S G M P D N S S N D P M G R S AB"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "32. Sri Binnapanchamam S G M P D N S S N D P M G R S AB"
+      ]
+    },
+    {
+      "entry_number": 33,
+      "name": "Subhasri",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M M D N S",
+          "avarohanam": "S N D M M G R S",
+          "source_codes": [
+            "Q"
+          ],
+          "pdf_page": 65,
+          "row_y": 458.81,
+          "notes": [],
+          "raw_rows": [
+            "33. Subhasri S R G M M D N S S N D M M G R S Q"
+          ]
+        }
+      ],
+      "notes": [
+        "(M - PRATI MADHYAMA)"
+      ],
+      "pdf_page": 65,
+      "raw_rows": [
+        "33. Subhasri S R G M M D N S S N D M M G R S Q",
+        "(M - PRATI MADHYAMA)"
+      ]
+    },
+    {
+      "entry_number": 34,
+      "name": "Suddha Mukari",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S G R G M P N D S",
+          "avarohanam": "S N D M G R S",
+          "source_codes": [
+            "R"
+          ],
+          "pdf_page": 65,
+          "row_y": 495.65,
+          "notes": [],
+          "raw_rows": [
+            "34. Suddha Mukari S G R G M P N D S S N D M G R S R"
+          ]
+        },
+        {
+          "variant_number": 2,
+          "arohanam": "S R G M P D N S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "R"
+          ],
+          "pdf_page": 65,
+          "row_y": 511.85,
+          "notes": [],
+          "raw_rows": [
+            "2 S R G M P D N S S N D P M G R S R"
+          ]
+        },
+        {
+          "variant_number": 3,
+          "arohanam": "S R M P D S",
+          "avarohanam": "S N D P M G R S",
+          "source_codes": [
+            "AC"
+          ],
+          "pdf_page": 65,
+          "row_y": 531.41,
+          "notes": [],
+          "raw_rows": [
+            "3 S R M P D S S N D P M G R S AC"
+          ]
+        },
+        {
+          "variant_number": 4,
+          "arohanam": "S R G M P D N S",
+          "avarohanam": "S N D M R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 65,
+          "row_y": 549.53,
+          "notes": [],
+          "raw_rows": [
+            "4 S R G M P D N S S N D M R S P"
+          ]
+        },
+        {
+          "variant_number": 5,
+          "arohanam": "S R G R M P D N D S",
+          "avarohanam": "S N D M P M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 567.89,
+          "notes": [],
+          "raw_rows": [
+            "5 S R G R M P D N D S S N D M P M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "34. Suddha Mukari S G R G M P N D S S N D M G R S R",
+        "2 S R G M P D N S S N D P M G R S R",
+        "3 S R M P D S S N D P M G R S AC",
+        "4 S R G M P D N S S N D M R S P",
+        "5 S R G R M P D N D S S N D M P M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 35,
+      "name": "Suddha Satva",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M D S",
+          "avarohanam": "S D M G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 583.97,
+          "notes": [],
+          "raw_rows": [
+            "35. Suddha Satva S R G M D S S D M G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "35. Suddha Satva S R G M D S S D M G R S AE"
+      ]
+    },
+    {
+      "entry_number": 36,
+      "name": "Tapollasini",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S M R G M P D N S",
+          "avarohanam": "S D P G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 604.25,
+          "notes": [],
+          "raw_rows": [
+            "36. Tapollasini S M R G M P D N S S D P G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "36. Tapollasini S M R G M P D N S S D P G R S AE"
+      ]
+    },
+    {
+      "entry_number": 37,
+      "name": "T atillatika",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M P D S",
+          "avarohanam": "S D P M R S",
+          "source_codes": [
+            "P"
+          ],
+          "pdf_page": 65,
+          "row_y": 622.49,
+          "notes": [],
+          "raw_rows": [
+            "37. T atillatika S R M P D S S D P M R S P"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "37. T atillatika S R M P D S S D P M R S P"
+      ]
+    },
+    {
+      "entry_number": 38,
+      "name": "Tripureeswari",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M D N S",
+          "avarohanam": "S N D P M D M G R S",
+          "source_codes": [
+            "L"
+          ],
+          "pdf_page": 65,
+          "row_y": 640.73,
+          "notes": [],
+          "raw_rows": [
+            "38. Tripureeswari S R G M D N S S N D P M D M G R S L"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "38. Tripureeswari S R G M D N S S N D P M D M G R S L"
+      ]
+    },
+    {
+      "entry_number": 39,
+      "name": "Vagheeswari",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P D S",
+          "avarohanam": "S D P M P G R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 659.09,
+          "notes": [],
+          "raw_rows": [
+            "39. Vagheeswari S R G M P D S S D P M P G R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "39. Vagheeswari S R G M P D S S D P M P G R S AE"
+      ]
+    },
+    {
+      "entry_number": 40,
+      "name": "Vamalochana",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M P N S",
+          "avarohanam": "S N P M R S",
+          "source_codes": [
+            "AE"
+          ],
+          "pdf_page": 65,
+          "row_y": 677.21,
+          "notes": [],
+          "raw_rows": [
+            "40. Vamalochana S R M P N S S N P M R S AE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "40. Vamalochana S R M P N S S N P M R S AE"
+      ]
+    },
+    {
+      "entry_number": 41,
+      "name": "Vattambari",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R G M P N S",
+          "avarohanam": "S N D M G R S",
+          "source_codes": [
+            "L"
+          ],
+          "pdf_page": 65,
+          "row_y": 695.33,
+          "notes": [],
+          "raw_rows": [
+            "41. Vattambari S R G M P N S S N D M G R S L"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "41. Vattambari S R G M P N S S N D M G R S L"
+      ]
+    },
+    {
+      "entry_number": 42,
+      "name": "Vrushbaadri",
+      "aliases": [],
+      "melakarta_number": 1,
+      "variants": [
+        {
+          "variant_number": 1,
+          "arohanam": "S R M R M P D N S",
+          "avarohanam": "S N D P M R S",
+          "source_codes": [
+            "BE"
+          ],
+          "pdf_page": 65,
+          "row_y": 716.69,
+          "notes": [],
+          "raw_rows": [
+            "42 Vrushbaadri S R M R M P D N S S N D P M R S BE"
+          ]
+        }
+      ],
+      "notes": [],
+      "pdf_page": 65,
+      "raw_rows": [
+        "42 Vrushbaadri S R M R M P D N S S N D P M R S BE"
+      ]
+    }
+  ]
+}

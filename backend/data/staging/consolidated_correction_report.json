@@ -1,0 +1,891 @@
+{
+  "mode": "apply",
+  "input": "data\\staging\\all_melakarta_ragas_normalized.json",
+  "output": "data\\staging\\all_melakarta_ragas_corrected_draft.json",
+  "total_entries": 4112,
+  "total_variants": 5379,
+  "manual_corrections_applied": 1,
+  "automatic_boundary_candidates": 41,
+  "ambiguous_or_unmatched_skipped": 17,
+  "results": [
+    {
+      "name": "Sama Vasantham",
+      "page": 81,
+      "variant_number": 1,
+      "status": "manually_verified_applied",
+      "before": {
+        "arohanam": "S",
+        "avarohanam": "R G M P N S S N D P M",
+        "source_codes": [
+          "G R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P N S",
+        "avarohanam": "S N D P M G R S",
+        "source_codes": []
+      }
+    },
+    {
+      "name": "Raubyanayakam",
+      "melakarta_number": 12,
+      "page": 90,
+      "variant_number": 3,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S M P D N S",
+        "avarohanam": "S N D N D P M G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S M P D N S",
+        "avarohanam": "S N D N D P M G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Deerga Tarangini",
+      "melakarta_number": 20,
+      "page": 122,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N D P M G M R G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N D P M G M R G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Manavali",
+      "melakarta_number": 20,
+      "page": 126,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M N D N S",
+        "avarohanam": "S D P M G R S N D N",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M N D N S",
+        "avarohanam": "S D P M G R S N D N S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Veera Gantaravam",
+      "melakarta_number": 20,
+      "page": 131,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S M P D N S",
+        "avarohanam": "S N D P M G R G M G",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S M P D N S",
+        "avarohanam": "S N D P M G R G M G S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Bhagae Sri Kannada",
+      "melakarta_number": 22,
+      "page": 134,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M D N S",
+        "avarohanam": "S N D D N P M G M R",
+        "source_codes": [
+          "S M"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M D N S",
+        "avarohanam": "S N D D N P M G M R S",
+        "source_codes": [
+          "M"
+        ]
+      }
+    },
+    {
+      "name": "Bhoga Kannada",
+      "melakarta_number": 22,
+      "page": 135,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "R G M P D P N S",
+        "avarohanam": "S N D N P M G M R G",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "R G M P D P N S",
+        "avarohanam": "S N D N P M G M R G S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Chaya Sopitha",
+      "melakarta_number": 22,
+      "page": 135,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S N D P M D M R G R",
+        "source_codes": [
+          "S P"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S N D P M D M R G R S",
+        "source_codes": [
+          "P"
+        ]
+      }
+    },
+    {
+      "name": "Deva Mukhari",
+      "melakarta_number": 22,
+      "page": 136,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D M P M R G M R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D M P M R G M R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Hanokaha",
+      "melakarta_number": 22,
+      "page": 137,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G R M P M D N S",
+        "avarohanam": "S N D N P M R G M R",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G R M P M D N S",
+        "avarohanam": "S N D N P M R G M R S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Huseni",
+      "melakarta_number": 22,
+      "page": 137,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P N D N S",
+        "avarohanam": "S N D P M D P M G R",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P N D N S",
+        "avarohanam": "S N D P M D P M G R S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Rithi Gaula",
+      "melakarta_number": 22,
+      "page": 144,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G R G M N D N S",
+        "avarohanam": "S N D M G P M G R",
+        "source_codes": [
+          "S P"
+        ]
+      },
+      "after": {
+        "arohanam": "S G R G M N D N S",
+        "avarohanam": "S N D M G P M G R S",
+        "source_codes": [
+          "P"
+        ]
+      }
+    },
+    {
+      "name": "Sri",
+      "melakarta_number": 22,
+      "page": 145,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "R M P N S",
+        "avarohanam": "S N P D N P M R G R",
+        "source_codes": [
+          "S AC"
+        ]
+      },
+      "after": {
+        "arohanam": "R M P N S",
+        "avarohanam": "S N P D N P M R G R S",
+        "source_codes": [
+          "AC"
+        ]
+      }
+    },
+    {
+      "name": "Suddha Madhyamam",
+      "melakarta_number": 22,
+      "page": 146,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R M P D N S",
+        "avarohanam": "S D P D N D P M G R",
+        "source_codes": [
+          "S P"
+        ]
+      },
+      "after": {
+        "arohanam": "S R M P D N S",
+        "avarohanam": "S D P D N D P M G R S",
+        "source_codes": [
+          "P"
+        ]
+      }
+    },
+    {
+      "name": "Gamakyam",
+      "melakarta_number": 23,
+      "page": 147,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "R M P D N S",
+        "avarohanam": "S N D P M G P M G R",
+        "source_codes": [
+          "S P"
+        ]
+      },
+      "after": {
+        "arohanam": "R M P D N S",
+        "avarohanam": "S N D P M G P M G R S",
+        "source_codes": [
+          "P"
+        ]
+      }
+    },
+    {
+      "name": "Kamakya",
+      "melakarta_number": 23,
+      "page": 147,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "R M P D N S",
+        "avarohanam": "S N D P M G P M R G",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "R M P D N S",
+        "avarohanam": "S N D P M G P M R G S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Veera Vasantham",
+      "melakarta_number": 24,
+      "page": 150,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G R M P S",
+        "avarohanam": "S N D N P M G R G R",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "S G R M P S",
+        "avarohanam": "S N D N P M G R G R S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Mahurin",
+      "melakarta_number": 28,
+      "page": 165,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R M G R M P D S",
+        "avarohanam": "S N D P M G R S G R",
+        "source_codes": [
+          "S AC"
+        ]
+      },
+      "after": {
+        "arohanam": "S R M G R M P D S",
+        "avarohanam": "S N D P M G R S G R S",
+        "source_codes": [
+          "AC"
+        ]
+      }
+    },
+    {
+      "name": "Nayaki",
+      "melakarta_number": 28,
+      "page": 167,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M P D S",
+        "avarohanam": "S D P D N D P M G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M P D S",
+        "avarohanam": "S D P D N D P M G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Varna Deepika",
+      "melakarta_number": 28,
+      "page": 172,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N D N P M R G M R",
+        "source_codes": [
+          "S P"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N D N P M R G M R S",
+        "source_codes": [
+          "P"
+        ]
+      }
+    },
+    {
+      "name": "Varna Dhwaja",
+      "melakarta_number": 28,
+      "page": 172,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R M P D S",
+        "avarohanam": "S N P D P M G R M G",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R M P D S",
+        "avarohanam": "S N P D P M G R M G S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Ahiri Nata",
+      "melakarta_number": 29,
+      "page": 173,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S M G M P D N S",
+        "avarohanam": "S N P D N P G M M G",
+        "source_codes": [
+          "S P"
+        ]
+      },
+      "after": {
+        "arohanam": "S M G M P D N S",
+        "avarohanam": "S N P D N P G M M G S",
+        "source_codes": [
+          "P"
+        ]
+      }
+    },
+    {
+      "name": "Agama Priya",
+      "melakarta_number": 29,
+      "page": 173,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P M D N S",
+        "avarohanam": "S N P D N P M G R G",
+        "source_codes": [
+          "S L"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P M D N S",
+        "avarohanam": "S N P D N P M G R G S",
+        "source_codes": [
+          "L"
+        ]
+      }
+    },
+    {
+      "name": "Kurinji",
+      "melakarta_number": 29,
+      "page": 179,
+      "variant_number": 4,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M G M P N N S",
+        "avarohanam": "S N P N D D P M G R",
+        "source_codes": [
+          "S AC"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M G M P N N S",
+        "avarohanam": "S N P N D D P M G R S",
+        "source_codes": [
+          "AC"
+        ]
+      }
+    },
+    {
+      "name": "Narayani",
+      "melakarta_number": 29,
+      "page": 180,
+      "variant_number": 3,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S N P N D P M G R G",
+        "source_codes": [
+          "S AJ"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S N P N D P M G R G S",
+        "source_codes": [
+          "AJ"
+        ]
+      }
+    },
+    {
+      "name": "Satkavitha",
+      "melakarta_number": 29,
+      "page": 183,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M P N S",
+        "avarohanam": "S N D P M G R M G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M P N S",
+        "avarohanam": "S N D P M G R M G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Sudha Manohari",
+      "melakarta_number": 29,
+      "page": 183,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M G R M P D N S",
+        "avarohanam": "S D N P M G M R G R",
+        "source_codes": [
+          "S L"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M G R M P D N S",
+        "avarohanam": "S D N P M G M R G R S",
+        "source_codes": [
+          "L"
+        ]
+      }
+    },
+    {
+      "name": "Mandha Krantha",
+      "melakarta_number": 35,
+      "page": 195,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M P N S",
+        "avarohanam": "S D N D M P M G R",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M P N S",
+        "avarohanam": "S D N D M P M G R S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Chitanandi",
+      "melakarta_number": 36,
+      "page": 197,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D N P M G M R",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D N P M G M R S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Agama Priya",
+      "melakarta_number": 45,
+      "page": 215,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P M D N S",
+        "avarohanam": "S N P D N P M G R G",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P M D N S",
+        "avarohanam": "S N P D N P M G R G S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Subra Varali",
+      "melakarta_number": 45,
+      "page": 217,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N P D P M G R M G",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M P D N S",
+        "avarohanam": "S N P D P M G R M G S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Niga Manasa",
+      "melakarta_number": 48,
+      "page": 223,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S D N P M R G M G R",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S D N P M R G M G R S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Prabhasa",
+      "melakarta_number": 48,
+      "page": 223,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S N D P M G R G M G",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D S",
+        "avarohanam": "S N D P M G R G M G S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Bramara Tarangini",
+      "melakarta_number": 51,
+      "page": 228,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S P D N P M R G M R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S P D N P M R G M R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Dheepakam",
+      "melakarta_number": 51,
+      "page": 228,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G M P D P S",
+        "avarohanam": "S N D N P G P M G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S G M P D P S",
+        "avarohanam": "S N D N P G P M G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Nishadam",
+      "melakarta_number": 60,
+      "page": 250,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S G R M P S",
+        "avarohanam": "S N D M P N P M G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S G R M P S",
+        "avarohanam": "S N D M P N P M G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Saranga",
+      "melakarta_number": 64,
+      "page": 260,
+      "variant_number": 2,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P N S",
+        "avarohanam": "S N D P M R G M R",
+        "source_codes": [
+          "S P"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P N S",
+        "avarohanam": "S N D P M R G M R S",
+        "source_codes": [
+          "P"
+        ]
+      }
+    },
+    {
+      "name": "Vilamburi",
+      "melakarta_number": 64,
+      "page": 261,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G P D S",
+        "avarohanam": "S N D N P M P G R",
+        "source_codes": [
+          "S AE"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G P D S",
+        "avarohanam": "S N D N P M P G R S",
+        "source_codes": [
+          "AE"
+        ]
+      }
+    },
+    {
+      "name": "Dhara Pallavam",
+      "melakarta_number": 65,
+      "page": 263,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R M G M P N S",
+        "avarohanam": "S N D P M G M R G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R M G M P N S",
+        "avarohanam": "S N D P M G M R G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Gana Suprabhata",
+      "melakarta_number": 65,
+      "page": 263,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R M P D S",
+        "avarohanam": "S D P D N D P M G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R M P D S",
+        "avarohanam": "S D P D N D P M G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Karnamanjari",
+      "melakarta_number": 65,
+      "page": 264,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M N S",
+        "avarohanam": "S D N D P M R M G R",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M N S",
+        "avarohanam": "S D N D P M R M G R S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    },
+    {
+      "name": "Suprasvini",
+      "melakarta_number": 65,
+      "page": 266,
+      "variant_number": 1,
+      "status": "boundary_candidate_created",
+      "before": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D N P D M G R G",
+        "source_codes": [
+          "S R"
+        ]
+      },
+      "after": {
+        "arohanam": "S R G M P D N S",
+        "avarohanam": "S N D N P D M G R G S",
+        "source_codes": [
+          "R"
+        ]
+      }
+    }
+  ]
+}

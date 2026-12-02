@@ -10,6 +10,13 @@ from app.models import (
     Conversation,
     Message,
     KnowledgeEmbedding,
+    UserProfile,
+    PracticeSession,
+    LibraryItem,
+    Raga,
+    RagaSource,
+    RagaVariant,
+    ResearchReview,
 )
 
 config = context.config

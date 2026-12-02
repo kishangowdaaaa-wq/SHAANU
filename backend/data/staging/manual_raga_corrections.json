@@ -1,0 +1,38 @@
+{
+  "corrections": [
+    {
+     "name": "Sama Vasantham",
+     "melakarta_number": 8,
+     "pdf_page": 81,
+     "variant_number": 1,
+     "arohanam": "S R G M P N S",
+     "avarohanam": "S N D P M G R S",
+     "source_codes": [],
+     "verification_status": "manually_verified"
+    },
+    {
+      "name": "Mahurin",
+      "pdf_page": 165,
+      "arohanam": "S R M G R M P D S",
+      "avarohanam": "S N D P M G R S G R S",
+      "source_codes": ["AC"],
+      "verification_status": "needs_review"
+    },
+    {
+      "name": "Chitanandi",
+      "pdf_page": 197,
+      "arohanam": "S R G M P D N S",
+      "avarohanam": "S N D N P M G M R S",
+      "source_codes": ["AE"],
+      "verification_status": "needs_review"
+    },
+    {
+      "name": "Pratapa Saranga",
+      "pdf_page": 275,
+      "arohanam": "S R G M P D S",
+      "avarohanam": "S N D P M G S",
+      "source_codes": [],
+      "verification_status": "needs_review"
+    }
+  ]
+}
